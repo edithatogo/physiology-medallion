@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "review_id": "source-census-independent-agent-review-20261230",
+  "reviewed_at_utc": "2026-12-30T11:24:21.066304+00:00",
+  "reviewer_role": "independent_agent_reviewer",
+  "reviewer_authored_target_files": false,
+  "target_repository": "edithatogo/physiology-medallion",
+  "provider_repository": "edithatogo/searchright",
+  "provider_revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+  "verdict": "accepted_for_bounded_live_execution_and_receiving_CI",
+  "scope": "Frozen-input identity, bounded provider invocation, candidate projection, explicit partial/failure states, evidence retention, and workflow event/permission separation. No source-rights, institutional, clinical or scientific-performance certification. Workflow delta review covers hash-locked metadata-validator installation and invocation only; it is not independent adjudication of primary-source claims.",
+  "files": [
+    {
+      "path": "discovery/plan.json",
+      "sha256": "25097254d2e89e89b6791f7de42ee8e1ac41cceef8e13efac79a8c917c255511",
+      "bytes": 18914
+    },
+    {
+      "path": "discovery/README.md",
+      "sha256": "dd39ee24f730baa2f7314698b3193b8273b9ed6382adbfdce4530f898de5c9fb",
+      "bytes": 4380
+    },
+    {
+      "path": "scripts/source_census.py",
+      "sha256": "80456063fb803df395ff30949ed68df96270bf703e03aba8225c8b1b9a93504d",
+      "bytes": 28965
+    },
+    {
+      "path": "tests/test_source_census.py",
+      "sha256": "9cb6f153e0a29d84a8ded10b4b8db1f4c709a0179d488d1ca3a0b55bda6ad5c2",
+      "bytes": 12615
+    },
+    {
+      "path": "conductor/tracks/public-source-discovery_20261230/index.md",
+      "sha256": "efc78453b277c519a67173b6c99b6fb8aad49c22b0ff52ea5e6bf3a156482b5b",
+      "bytes": 2468
+    },
+    {
+      "path": ".github/workflows/source-census.yml",
+      "sha256": "c80347188eed28e5e4e9489bcc22d83eb4b6678c9133471f87d3b2a8a2698d3c",
+      "bytes": 7989
+    }
+  ],
+  "findings": {
+    "resolved": [
+      {
+        "id": "CENSUS-R01",
+        "severity": "medium",
+        "path": "scripts/source_census.py",
+        "finding": "DataCite returned request page size and initial cursor were not bound to the frozen manifest.",
+        "resolution": "Exact page-size, cursor=None and source-label checks added with regression subcases.",
+        "independent_recheck": "Unchanged synthetic control accepted; changed page size and non-null resume cursor rejected."
+      },
+      {
+        "id": "CENSUS-R02",
+        "severity": "low",
+        "path": ".github/workflows/source-census.yml",
+        "finding": "Preservation creation receipt was initially retained only on the runner.",
+        "resolution": "Workflow now uploads preservation-receipt.json as a release asset. Independent archive byte readback remains separate."
+      }
+    ],
+    "unresolved_blocking": []
+  },
+  "tests_actually_executed": [
+    {
+      "command": "python -m unittest discover -s tests -p test_source_census.py -v",
+      "origin": "synthetic_only",
+      "tests": 8,
+      "exit_code": 0,
+      "original_output_file": "source-census-final-synthetic-output.txt",
+      "original_output_sha256": "b7bc4ebc3f4b80929a19e14548d59a33e684af0719ca0fc42b36e67bbf88a879"
+    },
+    {
+      "command": "Independent synthetic DataCite frozen-page-size and initial-cursor binding probes",
+      "origin": "synthetic_only",
+      "valid_control_accepted": true,
+      "changed_page_size_rejected": true,
+      "unplanned_cursor_rejected": true
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    },
+    {
+      "command": "python -m pip install --require-hashes -r discovery/primary-evidence/requirements.lock",
+      "origin": "fresh isolated review virtual environment",
+      "exit_code": 0,
+      "original_output_file": "source-census-metadata-install-output.txt",
+      "original_output_sha256": "dc9e25367a2b751dad25d608b59a6e0c5f9eeff94eb437ba1d3f4f0925794dd4"
+    },
+    {
+      "command": "python discovery/primary-evidence/validate.py",
+      "origin": "copied metadata-only package; pre-timestamp-repair snapshot",
+      "exit_code": 0,
+      "validator_snapshot_sha256": "994a748372612d59a877a3d0ed7478b499027fefd3e75d250d5b523916942564",
+      "sources_validated": 12,
+      "catalogued_query_log_entries": 40,
+      "original_metadata_receipts_verified": 14,
+      "manifest_objects_verified": 23,
+      "physiological_analysis": false,
+      "original_output_file": "source-census-metadata-validated-output.txt",
+      "original_output_sha256": "70018a9280179bf3f355282259c3c624c9765487644e791dafeb517c499c798a"
+    }
+  ],
+  "execution_observed": {
+    "live_provider_queries": false,
+    "physiological_analysis": false,
+    "receiving_CI": false,
+    "protected_merge": false,
+    "durable_archive_readback": false
+  },
+  "limits": [
+    "Thirty native queries define a bounded discovery tranche, not validated comprehensive recall. Direct source routes remain complementary.",
+    "Returned observations and exact typed identifiers are not counts of independent datasets, studies or participants. Null slots and failed/partial outcomes remain visible.",
+    "Reference projection excludes full source text; DataCite uses the pinned allowlisted dataset-metadata route. No physiological recordings or trained models are produced.",
+    "All leads remain metadata candidates; acquisition, analysis and publication admission are not granted.",
+    "Provider hashes/receipts are preserved within their stated scope; no raw-response replay, binary-source attestation or method certification is inferred.",
+    "GitHub release assets are a durable destination design, not demonstrated immutability. Independent checksum readback and immutable Hugging Face revision evidence are still required.",
+    "The metadata-validator execution did not re-execute the forty logged source queries, independently adjudicate source rights, acquire physiological files or qualify scientific analyses."
+  ],
+  "receiving_condition": "Integrator must verify these file hashes in the committed candidate, preserve original test output with this receipt, observe required CI and actual query outcomes, and use ordinary protected integration.",
+  "review_revision": 2,
+  "post_review_workflow_delta": {
+    "changes": [
+      "Install fastjsonschema 2.21.2 using --require-hashes and the supplied two-hash lockfile.",
+      "Invoke the metadata-only primary-evidence validator after synthetic Census contracts."
+    ],
+    "assessment": "No change to live-query eligibility, collection permissions, provider pin, admission boundaries or preservation separation.",
+    "primary_evidence_scope": "Metadata validator checks schema, byte identity and non-admission conditions; this review does not independently adjudicate every substantive primary-source claim.",
+    "separate_primary_evidence_issue": {
+      "id": "CENSUS-R03",
+      "severity": "low",
+      "path": "discovery/primary-evidence/validate.py",
+      "finding": "The reviewed metadata validator snapshot fixed executed_on to 2026-12-30. Runtime timestamp repair is being handled separately by its owner.",
+      "blocking_for_six_target_acceptance": false,
+      "repair_independently_rechecked": false
+    }
+  },
+  "validation_environment_note": "An initial metadata-validator invocation in the base interpreter failed because fastjsonschema was not installed; a fresh isolated virtual environment with the exact hash-locked dependency resolved that environment prerequisite. The source workspace was not modified."
+}

@@ -1,0 +1,178 @@
+name: Public source census
+
+on:
+  pull_request:
+  push:
+    branches: [main, work/public-source-census]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 19 * * 0' # Monday 05:23 Australia/Brisbane
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-census-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  SEARCHRIGHT_REVISION: 631703abf3313c4bd2608c3c67fe0c90942dfc64
+
+jobs:
+  contracts:
+    name: Census contracts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Verify discovery contracts using synthetic inputs
+        run: python -m unittest discover -s tests -p test_source_census.py -v
+      - name: Install the pinned metadata-schema validator
+        run: python -m pip install --require-hashes -r discovery/primary-evidence/requirements.lock
+      - name: Verify primary evidence identities and admission boundaries
+        run: python discovery/primary-evidence/validate.py
+
+  collect:
+    name: Pinned SearchRight public discovery
+    needs: contracts
+    if: >-
+      github.repository == 'edithatogo/physiology-medallion' &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'push' && github.ref == 'refs/heads/work/public-source-census'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: platform
+    env:
+      CARGO_BUILD_JOBS: '2'
+      CARGO_PROFILE_DEV_DEBUG: '0'
+      CARGO_INCREMENTAL: '0'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: platform
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: edithatogo/searchright
+          ref: 631703abf3313c4bd2608c3c67fe0c90942dfc64
+          path: provider
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Install the producer's pinned compiler
+        run: rustup toolchain install 1.97.1 --profile minimal
+      - name: Cache only exact producer build outputs
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25
+        with:
+          path: provider/target
+          key: census-build-${{ runner.os }}-${{ runner.arch }}-ubuntu2404-rust1971-${{ env.SEARCHRIGHT_REVISION }}-${{ hashFiles('provider/Cargo.lock') }}
+      - name: Build the existing SearchRight CLI with its lockfile
+        id: build
+        working-directory: provider
+        run: cargo +1.97.1 build --locked -p searchright-cli --features searchright/live
+      - name: Execute the frozen bounded public metadata queries
+        id: collection
+        run: >-
+          python scripts/source_census.py
+          --provider-checkout ../provider
+          --searchright-bin ../provider/target/debug/searchright
+          --output "$RUNNER_TEMP/census-attempt"
+          --live
+      - name: Retain the original workflow terminal state
+        if: always()
+        env:
+          BUILD_OUTCOME: ${{ steps.build.outcome }}
+          COLLECTION_OUTCOME: ${{ steps.collection.outcome }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          record = {
+              "schema_version": "physiology.discovery-workflow.v1",
+              "repository": os.environ["GITHUB_REPOSITORY"],
+              "source_commit": os.environ["GITHUB_SHA"],
+              "provider_commit": os.environ["SEARCHRIGHT_REVISION"],
+              "run_id": os.environ["GITHUB_RUN_ID"],
+              "run_attempt": os.environ["GITHUB_RUN_ATTEMPT"],
+              "run_url": f'{os.environ["GITHUB_SERVER_URL"]}/{os.environ["GITHUB_REPOSITORY"]}/actions/runs/{os.environ["GITHUB_RUN_ID"]}',
+              "build_outcome": os.environ["BUILD_OUTCOME"],
+              "collection_outcome": os.environ["COLLECTION_OUTCOME"],
+              "scientific_admission": False,
+              "scope": "Public bibliographic and dataset metadata only; no physiological data acquired or analysed."
+          }
+          Path(os.environ["RUNNER_TEMP"], "workflow-execution.json").write_text(json.dumps(record, indent=2, allow_nan=False) + "\n")
+          PY
+      - name: Transfer original attempt for independent review and preservation
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: source-census-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/census-attempt/
+            ${{ runner.temp }}/workflow-execution.json
+          if-no-files-found: error
+          retention-days: 14
+
+  preserve:
+    name: Preserve discovery attempt
+    needs: [contracts, collect]
+    if: >-
+      always() && needs.contracts.result == 'success' && needs.collect.result != 'skipped' &&
+      github.repository == 'edithatogo/physiology-medallion' && github.event_name != 'pull_request'
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          name: source-census-${{ github.run_id }}-${{ github.run_attempt }}
+          path: attempt
+      - name: Create the durable metadata snapshot without overwriting prior attempts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CENSUS_TAG: census-run-${{ github.run_id }}-attempt-${{ github.run_attempt }}
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, zipfile
+          root = pathlib.Path("attempt")
+          files = sorted(root.rglob("*"))
+          if any(p.is_symlink() for p in files):
+              raise SystemExit("symlinks are not permitted in discovery evidence")
+          with zipfile.ZipFile("source-census.zip", "w", compression=zipfile.ZIP_DEFLATED) as archive:
+              for path in files:
+                  if path.is_file():
+                      archive.write(path, path.relative_to(root).as_posix())
+          raw = pathlib.Path("source-census.zip").read_bytes()
+          pathlib.Path("source-census.zip.sha256").write_text(hashlib.sha256(raw).hexdigest() + "  source-census.zip\n")
+          pathlib.Path("release-notes.md").write_text(
+              "Original public-source discovery attempt. This snapshot preserves executed queries, "
+              "partial/failed outcomes and review candidates. It does not admit sources for acquisition, "
+              "analysis or publication and does not establish a completed systematic census. "
+              "No physiological recordings or trained models are included.\n"
+          )
+          PY
+          gh release create "$CENSUS_TAG" source-census.zip source-census.zip.sha256 \
+            --target "$GITHUB_SHA" --prerelease --title "Public-source discovery attempt $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT" \
+            --notes-file release-notes.md
+          gh release view "$CENSUS_TAG" --json url,tagName,targetCommitish,assets > preservation-receipt.json
+          gh release upload "$CENSUS_TAG" preservation-receipt.json
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          record = json.loads(Path("preservation-receipt.json").read_text())
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              summary.write(f'Preserved original discovery attempt: {record["url"]}\n\n')
+              summary.write("Independent checksum readback and Hugging Face canonical registration remain separate gates.\n")
+          PY

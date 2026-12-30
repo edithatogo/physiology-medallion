@@ -1,0 +1,122 @@
+{
+  "schema_version": "0.1.0",
+  "assembled_on": "2026-12-30",
+  "scope": "Primary metadata and assessment only; no physiological or full scholarly objects",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 5458,
+      "sha256": "9587861a9cc1d423cb86130b265b35a620da64c2e237833be6c62282c21e295e"
+    },
+    {
+      "path": "additional-sources.json",
+      "bytes": 69104,
+      "sha256": "2497bb1773f81ae1e3e014436e5bf130765c093da5bcd62eea7eb9f2c8b3b807"
+    },
+    {
+      "path": "age-balanced-zenodo-metadata.json",
+      "bytes": 9995,
+      "sha256": "e2c9fbb3f6d077e24e710dbfd5d98a3e5667bd48efbea5d37eaca0d0a9fee797"
+    },
+    {
+      "path": "catalogue-reconciliation.json",
+      "bytes": 4678,
+      "sha256": "204bc4e08a80a89355ddb4b72c9896bd174be13aae7d10339f440174c45a3fbe"
+    },
+    {
+      "path": "cebsdb-README.txt",
+      "bytes": 2820,
+      "sha256": "074b0845543842d59126f19a1584bf1c1b8db03973a21089a31195e0c4c7a717"
+    },
+    {
+      "path": "cebsdb-RECORDS.txt",
+      "bytes": 2150,
+      "sha256": "93b2a11eb738403f295fe4d47de84c22437446f80d2150ec730e7187ca5762c7"
+    },
+    {
+      "path": "mobivital-datacite-metadata.json",
+      "bytes": 10852,
+      "sha256": "9012ade06625add7398ff06fceb37d2ef002b4f736db97c975990eec93c6d512"
+    },
+    {
+      "path": "mobivital-zenodo-metadata.json",
+      "bytes": 5771,
+      "sha256": "ec90ab57917352521ff72e07fa41b1061edbf6cc1ba70b1984d68c9d5cb12448"
+    },
+    {
+      "path": "omusense-gitlab-tree.json",
+      "bytes": 895,
+      "sha256": "edb5406d3b85cda74876e33707ef7cbbdb31b3343748492a74cd0dba975f703a"
+    },
+    {
+      "path": "omusense-source-contract-evidence.json",
+      "bytes": 11554,
+      "sha256": "fb647b515398a34aa427baf202ffe8f0ca588a4baaa9db851aac8ec46679e07d"
+    },
+    {
+      "path": "omusense23-zenodo-metadata.json",
+      "bytes": 6191,
+      "sha256": "7168f15f7810ebef9908af9e457b256cf95347faaed44cd94f42c0c3219af4af"
+    },
+    {
+      "path": "picsdb-RECORDS",
+      "bytes": 252,
+      "sha256": "8904842b9b16130b2fe44cb21f81568954ef7286d2236cc4dd816a5b0f57171a"
+    },
+    {
+      "path": "psg-ipa-LICENSE.txt",
+      "bytes": 14842,
+      "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2"
+    },
+    {
+      "path": "psg-ipa-RECORDS",
+      "bytes": 754,
+      "sha256": "4957da17f9c2dd4a160d6f199ce8dc84128e5184e93811c494c20f56b4348d2a"
+    },
+    {
+      "path": "requirements.lock",
+      "bytes": 276,
+      "sha256": "4f171b7aeb3df2b8343eb7a1c521b0075c4979404e28e4ee3e6f81d921a4eae6"
+    },
+    {
+      "path": "retrieval-receipts.json",
+      "bytes": 17618,
+      "sha256": "5cc2a56cd44ca957b4fa7217ebed4c1033e1e984500da4f21d5e35272eda4cfe"
+    },
+    {
+      "path": "scamps-LICENSE.txt",
+      "bytes": 3789,
+      "sha256": "4ca5e434d1faf7e964b14e4a2508ae33ef5447ecd84a9a9f6e25767a64498595"
+    },
+    {
+      "path": "smcs-datacite-metadata.json",
+      "bytes": 17798,
+      "sha256": "7a5e704cb6e1aeef934b1849af354361139ff77dc7060af22468b9836e09ca5c"
+    },
+    {
+      "path": "smcs-zenodo-metadata.json",
+      "bytes": 9098,
+      "sha256": "48d8543bb604bd9cad072c810768dcf399febe57e3107434a6519618eb9c9709"
+    },
+    {
+      "path": "source-census.schema.json",
+      "bytes": 4649,
+      "sha256": "0dfbb1b3e83f60eb5c1918a37414021a861433a87f63e8bc88f6312d1efaddfc"
+    },
+    {
+      "path": "systematic-search-log.json",
+      "bytes": 8970,
+      "sha256": "8380de5d488dcd3ef16a1ac10f440a772a85ffff508735da99a5e47ffbbdc795"
+    },
+    {
+      "path": "validate.py",
+      "bytes": 4737,
+      "sha256": "54f5981bf0825540ccbf51e8c08d6d000592f8813a16c8c14c4c6cc9f6611a11"
+    },
+    {
+      "path": "wifi-csi-zenodo-metadata.json",
+      "bytes": 7313,
+      "sha256": "bf196d95dd66aeca41705aeb64ebe30e9f3e6c0ec4ae4254c843dec7c48fec01"
+    }
+  ]
+}

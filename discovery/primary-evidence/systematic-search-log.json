@@ -1,0 +1,290 @@
+{
+  "schema_version": "0.1.0",
+  "run_id": "2026-12-30-source-census-extension-1",
+  "executed_on": "2026-12-30",
+  "timezone": "Australia/Brisbane",
+  "scope": "Bounded targeted discovery and primary verification;not an exhaustive systematic review",
+  "search_tool": "mcp__codex_apps__search_service_web_run",
+  "query_transcription": "Executed queries transcribed from tool context;whitespace normalised;complete ranked results not preserved",
+  "queries": [
+    {
+      "batch": "seed-verification",
+      "engine": "system1",
+      "q": "site.zenodo.org/records/12705176 OMuSense"
+    },
+    {
+      "batch": "seed-verification",
+      "engine": "system1",
+      "q": "site.zenodo.org/records/18599983 age radar"
+    },
+    {
+      "batch": "seed-verification",
+      "engine": "system1",
+      "q": "site.figshare.com 12186516 radar"
+    },
+    {
+      "batch": "seed-verification",
+      "engine": "system1",
+      "q": "\"10.1038/s41597-026-07016-6\""
+    },
+    {
+      "batch": "seed-rights",
+      "engine": "system2",
+      "q": "\"CapnoBase\" dataset download license 42"
+    },
+    {
+      "batch": "seed-rights",
+      "engine": "system2",
+      "q": "\"OMuSense-23\" \"12705176\""
+    },
+    {
+      "batch": "seed-rights",
+      "engine": "system2",
+      "q": "\"12186516\" \"License\""
+    },
+    {
+      "batch": "seed-rights",
+      "engine": "system2",
+      "q": "\"18599983\" \"License\""
+    },
+    {
+      "batch": "primary-repositories",
+      "engine": "system1",
+      "q": "site.zenodo.org/records/12705176 \"License\""
+    },
+    {
+      "batch": "primary-repositories",
+      "engine": "system1",
+      "q": "site.zenodo.org/records/18599983 \"Files\""
+    },
+    {
+      "batch": "primary-repositories",
+      "engine": "system1",
+      "q": "site.figshare.com/articles/dataset/12186516 \"Licence\" OR \"License\""
+    },
+    {
+      "batch": "primary-repositories",
+      "engine": "system1",
+      "q": "site.dataverse.csuc.cat \"data2962\""
+    },
+    {
+      "batch": "neonatal-simulation-thermal",
+      "engine": "system2",
+      "q": "site.physionet.org contactless radar respiration dataset"
+    },
+    {
+      "batch": "neonatal-simulation-thermal",
+      "engine": "system2",
+      "q": "site.physionet.org infant respiratory acoustic dataset"
+    },
+    {
+      "batch": "neonatal-simulation-thermal",
+      "engine": "system2",
+      "q": "site.zenodo.org \"thermal\" \"respiration\" dataset"
+    },
+    {
+      "batch": "neonatal-simulation-thermal",
+      "engine": "system2",
+      "q": "site.github.com \"SCAMPS\" dataset license"
+    },
+    {
+      "batch": "seed-followup",
+      "engine": "system1",
+      "q": "\"A dataset of clinically recorded radar vital signs\""
+    },
+    {
+      "batch": "seed-followup",
+      "engine": "system1",
+      "q": "\"Extensive Age-Balanced and Subject-Varied mmWave Radar Dataset\""
+    },
+    {
+      "batch": "seed-followup",
+      "engine": "system1",
+      "q": "site.borealisdata.ca \"NLB8IT\""
+    },
+    {
+      "batch": "seed-followup",
+      "engine": "system1",
+      "q": "site.zenodo.org \"OMuSense-23-Zenodo.tar.gz\" \"Creative\""
+    },
+    {
+      "batch": "rppg-thermal-wifi",
+      "engine": "system1",
+      "q": "site.ubfc.fr \"UBFC-rPPG\" \"Dataset\""
+    },
+    {
+      "batch": "rppg-thermal-wifi",
+      "engine": "system1",
+      "q": "site.tu-ilmenau.de \"PURE\" \"dataset\""
+    },
+    {
+      "batch": "rppg-thermal-wifi",
+      "engine": "system1",
+      "q": "\"iBVP\" \"Dataset\" \"license\""
+    },
+    {
+      "batch": "rppg-thermal-wifi",
+      "engine": "system1",
+      "q": "\"Wi-Fi\" \"respiration\" \"dataset\" \"Zenodo\""
+    },
+    {
+      "batch": "mechanical-wifi-uwb",
+      "engine": "system1",
+      "q": "\"ballistocardiography\" \"dataset\" \"PhysioNet\""
+    },
+    {
+      "batch": "mechanical-wifi-uwb",
+      "engine": "system1",
+      "q": "\"bed\" \"pressure\" \"respiration\" \"dataset\" \"Zenodo\""
+    },
+    {
+      "batch": "mechanical-wifi-uwb",
+      "engine": "system1",
+      "q": "\"Wi-Fi\" \"respiration\" \"dataset\" \"ground truth\""
+    },
+    {
+      "batch": "mechanical-wifi-uwb",
+      "engine": "system1",
+      "q": "\"ultra-wideband\" \"respiration\" \"dataset\" \"open\""
+    },
+    {
+      "batch": "author-repository-followup",
+      "engine": "system2",
+      "q": "\"iBVP-Dataset\" Joshi Cho github"
+    },
+    {
+      "batch": "author-repository-followup",
+      "engine": "system2",
+      "q": "\"Bed-Based Ballistocardiography Dataset\" Carlson download"
+    },
+    {
+      "batch": "author-repository-followup",
+      "engine": "system2",
+      "q": "\"Non-Contact Wi-Fi Sensing of Respiration Rate\" dataset github"
+    },
+    {
+      "batch": "author-repository-followup",
+      "engine": "system2",
+      "q": "\"MobiVital\" github dataset"
+    },
+    {
+      "batch": "object-license-followup",
+      "engine": "system2",
+      "q": "site.zenodo.org/records/15022885 \"Files\""
+    },
+    {
+      "batch": "object-license-followup",
+      "engine": "system2",
+      "q": "site.zenodo.org/records/17176531 \"License\""
+    },
+    {
+      "batch": "remaining-rights",
+      "engine": "system1",
+      "q": "\"MobiVital\" \"15022885\" \"CC\""
+    },
+    {
+      "batch": "remaining-rights",
+      "engine": "system1",
+      "q": "\"Bed-Based Ballistocardiography Dataset\" \"77hc\""
+    },
+    {
+      "batch": "remaining-rights",
+      "engine": "system1",
+      "q": "\"Wi-Fi\" \"Respiration\" \"10380607\" \"dataset\" \"github\""
+    },
+    {
+      "batch": "omusense-schema",
+      "engine": "system1",
+      "q": "\"OMuSense-23\" github dataset"
+    },
+    {
+      "batch": "omusense-schema",
+      "engine": "system1",
+      "q": "\"OMuSense-23\" \"reference\""
+    },
+    {
+      "batch": "omusense-schema",
+      "engine": "system1",
+      "q": "\"OmuSense\" \"waveforms\""
+    }
+  ],
+  "selection_rules": [
+    "Relevant physiological modalities or explicit synthetic observations",
+    "Primary creator/repository/publication evidence",
+    "Restricted records remain metadata-only",
+    "Deduplicate using version DOI and cohort,not title alone",
+    "Acquisition protocol is not release manifest",
+    "Manoeuvres are not clinical events"
+  ],
+  "direct_primary_source_urls": [
+    "https://api.datacite.org/dois/10.5281/zenodo.15022885",
+    "https://api.datacite.org/dois/10.5281/zenodo.17176531",
+    "https://data.mendeley.com/datasets/9fmfn6kfn7/1",
+    "https://github.com/PhysiologicAILab/iBVP-Dataset",
+    "https://github.com/danmcduff/scampsdataset",
+    "https://github.com/nesl/MobiVital-dataset",
+    "https://gitlab.com/Manulainen/omusense_23",
+    "https://oulurepo.oulu.fi/server/api/core/bitstreams/a152854c-5491-4d3c-ab69-0b75b9f98b29/content",
+    "https://physionet.org/content/cebsdb/1.0.0/",
+    "https://physionet.org/content/picsdb/1.0.0/",
+    "https://physionet.org/content/psg-ipa/1.0.0/",
+    "https://physionet.org/content/respiratory-dataset/1.0.0/",
+    "https://physionet.org/files/cebsdb/1.0.0/README.txt",
+    "https://physionet.org/files/cebsdb/1.0.0/RECORDS.txt",
+    "https://physionet.org/files/picsdb/1.0.0/RECORDS",
+    "https://physionet.org/files/psg-ipa/1.0.0/LICENSE.txt",
+    "https://physionet.org/files/psg-ipa/1.0.0/RECORDS",
+    "https://raw.githubusercontent.com/danmcduff/scampsdataset/main/LICENSE.txt",
+    "https://www.mdpi.com/1424-8220/21/1/156",
+    "https://www.tu-ilmenau.de/neurob/data-sets-code/pulse-rate-detection-dataset-pure",
+    "https://youngjuncho.com/datasets/",
+    "https://zenodo.org/api/records/15022885",
+    "https://zenodo.org/api/records/17176531",
+    "https://zenodo.org/api/records/20122379"
+  ],
+  "retrieval_receipts": "retrieval-receipts.json",
+  "not_executed_by_this_agent": [
+    "SearchRight",
+    "Crossref API",
+    "exhaustive PubMed query",
+    "complete IEEE DataPort search",
+    "complete Hugging Face search"
+  ],
+  "incomplete_leads": [
+    {
+      "title": "CIRSense",
+      "url": "https://github.com/Oriseven/CIRSense",
+      "status": "lead_only",
+      "unresolved": [
+        "physiological reference",
+        "licence",
+        "objects"
+      ]
+    },
+    {
+      "title": "Monostatic Wi-Fi human sensing",
+      "url": "https://zenodo.org/records/20147649",
+      "status": "lead_only",
+      "finding": "Zenodo README pointer is not a waveform release",
+      "linked_distribution": "https://huggingface.co/datasets/JessicaSanson/Wi-Fi_Monostatic_Human_Sensing_CSI_Intel"
+    },
+    {
+      "title": "Wi-Fi respiration in older adults",
+      "url": "https://doi.org/10.1109/ACCESS.2024.3349700",
+      "status": "lead_only",
+      "unresolved": [
+        "canonical release",
+        "rights",
+        "objects"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "RFID",
+    "public active-ultrasound waveforms",
+    "radiometric thermal object manifests",
+    "paediatric raw acoustic object manifests",
+    "ventilator-asynchrony labels",
+    "event-camera data beyond EMPD"
+  ]
+}
