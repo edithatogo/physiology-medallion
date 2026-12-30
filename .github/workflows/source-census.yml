@@ -5,6 +5,24 @@ on:
   push:
     branches: [main, work/public-source-census]
   workflow_dispatch:
+    inputs:
+      plan:
+        description: Frozen discovery or diagnostic protocol
+        type: choice
+        options: [census, datacite-diagnostic]
+        default: census
+        required: true
+      partition:
+        description: Execute all providers or a declared route
+        type: choice
+        options: [all, references, datasets]
+        default: all
+        required: true
+      request_id:
+        description: Optional exact request ID from the selected frozen plan
+        type: string
+        default: ''
+        required: false
   schedule:
     - cron: '23 19 * * 0' # Monday 05:23 Australia/Brisbane
 
@@ -43,8 +61,7 @@ jobs:
     needs: contracts
     if: >-
       github.repository == 'edithatogo/physiology-medallion' &&
-      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'push' && github.ref == 'refs/heads/work/public-source-census'))
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     defaults:
@@ -81,12 +98,21 @@ jobs:
         run: cargo +1.97.1 build --locked -p searchright-cli --features searchright/live
       - name: Execute the frozen bounded public metadata queries
         id: collection
-        run: >-
-          python scripts/source_census.py
-          --provider-checkout ../provider
-          --searchright-bin ../provider/target/debug/searchright
-          --output "$RUNNER_TEMP/census-attempt"
-          --live
+        env:
+          DISCOVERY_PLAN: ${{ github.event.inputs.plan == 'datacite-diagnostic' && 'discovery/diagnostics/datacite-20261230.json' || 'discovery/plan.json' }}
+          DISCOVERY_PARTITION: ${{ github.event.inputs.partition || 'all' }}
+          DISCOVERY_REQUEST_ID: ${{ github.event.inputs.request_id || '' }}
+        run: |
+          args=(--provider-checkout ../provider
+                --searchright-bin ../provider/target/debug/searchright
+                --plan "$DISCOVERY_PLAN"
+                --partition "$DISCOVERY_PARTITION"
+                --output "$RUNNER_TEMP/census-attempt"
+                --live)
+          if [[ -n "$DISCOVERY_REQUEST_ID" ]]; then
+            args+=(--request-id "$DISCOVERY_REQUEST_ID")
+          fi
+          python scripts/source_census.py "${args[@]}"
       - name: Retain the original workflow terminal state
         if: always()
         env:
