@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "failed_run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52739774280",
+  "source_revision": "20673de0e53ca777929332c39e8d041ffa721b8d",
+  "scope": "workflow_syntax_before_any_research_job",
+  "finding": "Unquoted colon-space within pip --only-binary=:all: argument made YAML invalid",
+  "repair": "Quote all three pip command scalar strings",
+  "verification": "Both workflow files parsed with the available local YAML parser; original failed run retained",
+  "research_executed": false
+}
