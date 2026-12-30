@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "scope": "Two independently authored synthetic command-line receiving probes; both remote metadata and archive transfer mocked. Static workflow boundary checks only.",
+  "started_at_utc": "2026-12-30T12:42:57.353003+00:00",
+  "finished_at_utc": "2026-12-30T12:42:57.503186+00:00",
+  "returncode": 0,
+  "script": {
+    "path": "research-preservation-independent-cli-probes.py",
+    "sha256": "b492c0891d8cd018801d5748877ee746b8ce104c5fe367f86086b778b50a8409"
+  },
+  "original_output": {
+    "path": "research-preservation-independent-cli-output.txt",
+    "sha256": "9f0e2e57b41a21af008d32f324287196e89817e5558ec7c460df9c09d1b60c0d",
+    "bytes": 450
+  },
+  "workflow": {
+    "sha256": "a0dc0908fbc6b2d9a555aae575cda4aaadf09f8b690acfc89cc8ef4424ab79bb",
+    "yaml_parser": "PyYAML 6.0.3 BaseLoader",
+    "manual_trusted_main_only": true,
+    "read_only_permissions": true,
+    "only_receiving_json_outputs_uploaded": true,
+    "all_actions_pinned": true
+  },
+  "real_archives_opened": 0,
+  "candidate_edits": false
+}

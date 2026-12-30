@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "reviewer": "root_integrator_independent_of_pages_candidate_author",
+  "reviewed_base": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "patch_sha256": "61af1bc0abd5ba5501df074cb60d9403079c502c5aefaad8288acad0eb5b0ffb",
+  "scope": "Metadata-only Pages publication boundary, same-run build/deploy lineage, least-privilege trusted-main deployment and unqualified-state presentation",
+  "started_at": "2026-12-30T13:11:39.191112+00:00",
+  "finished_at": "2026-12-30T13:11:39.419517+00:00",
+  "test_execution": {
+    "command": [
+      "/workspace/scratch/ac2afa90f0c3/repository-standards-registry/.venv/bin/python",
+      "/workspace/scratch/ac2afa90f0c3/pages-validation-20261230/validate_publication.py"
+    ],
+    "exit_code": 0,
+    "original_output_file": "root-review-original-test-output.txt",
+    "sha256": "00cae88dd741730fc92551da00d3ab98025fd94af9654e667ae7ff4c75b44c91",
+    "provided_synthetic_boundary_tests": 6,
+    "new_independent_tests_authored": 0
+  },
+  "static_findings": [
+    "Build command omits results inputs and permits only the canonical catalogue/readiness/generator inputs.",
+    "Generated source/readiness copies and HTML digest are verified before upload; extra files, links, unexpected inputs and revision mismatch fail.",
+    "Public output includes a separate build receipt; successful build does not claim deployment or scientific validity.",
+    "PR build uses exact event merge SHA and records separate head/base identities.",
+    "Deployment requires successful same-run build and canonical main push/manual event.",
+    "Only deployment receives pages:write and id-token:write; build retains contents:read and no persisted credentials.",
+    "Future benchmark aggregate publication requires a separate reviewed change and admitted immutable input."
+  ],
+  "disposition": "accepted_for_receiving_ci",
+  "remaining_gates": [
+    "Current integrated CI",
+    "Ordinary protected integration",
+    "Pages GitHub Actions source and protected-main environment configuration",
+    "Actual deployment and public receipt/hash readback"
+  ],
+  "scientific_qualification": false,
+  "durable_research_preservation": false
+}

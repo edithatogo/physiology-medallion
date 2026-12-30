@@ -1,0 +1,28 @@
+{
+  "observed_at_utc": "2026-12-30T12:41:06.879674+00:00",
+  "immutable_revision": "35a693e46ae13d62764e27045ec5070b5e634499",
+  "files": [
+    {
+      "path": "discovery/runs/52746644607/attempt-1/README.md",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/README.md",
+      "bytes": 791,
+      "sha256": "f9bfdbd6f7058bec7b7f3b6bef0008c38168a4f99f28e8c13003f999611c55df",
+      "readback": "matched"
+    },
+    {
+      "path": "discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip",
+      "bytes": 17050,
+      "sha256": "425392e6b08c592a8f8386a35d0357a7afdc16280b824ef29af493f922ee7833",
+      "readback": "matched"
+    },
+    {
+      "path": "discovery/runs/52746644607/attempt-1/preservation-manifest.json",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/preservation-manifest.json",
+      "bytes": 2578,
+      "sha256": "1f36c933917e6516551bc0bbd1efe62ddf3989a8e68fba3d86b90c981a7b8112",
+      "readback": "matched"
+    }
+  ],
+  "all_original_bytes_matched": true
+}

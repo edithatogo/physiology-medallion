@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-12-30",
+  "actions": [
+    {
+      "repository": "actions/checkout",
+      "release_tag": "v7.0.1",
+      "release_url": "https://github.com/actions/checkout/releases/tag/v7.0.1",
+      "release_published_at": "2026-07-20T15:10:05Z",
+      "tag_api_url": "https://api.github.com/repos/actions/checkout/git/refs/tags/v7.0.1",
+      "tag_object": {
+        "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "type": "commit",
+        "url": "https://api.github.com/repos/actions/checkout/git/commits/3d3c42e5aac5ba805825da76410c181273ba90b1"
+      },
+      "manifest_url": "https://raw.githubusercontent.com/actions/checkout/3d3c42e5aac5ba805825da76410c181273ba90b1/action.yml",
+      "manifest_utf8_bytes": 5144,
+      "manifest_sha256": "d59219cb79590abdb877deaa14e3b65a00c05318bf5a6f3b989b9162b5d08c35"
+    },
+    {
+      "repository": "actions/setup-python",
+      "release_tag": "v7.1.0",
+      "release_url": "https://github.com/actions/setup-python/releases/tag/v7.1.0",
+      "release_published_at": "2026-10-22T02:56:04Z",
+      "tag_api_url": "https://api.github.com/repos/actions/setup-python/git/refs/tags/v7.1.0",
+      "tag_object": {
+        "sha": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+        "type": "commit",
+        "url": "https://api.github.com/repos/actions/setup-python/git/commits/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
+      },
+      "manifest_url": "https://raw.githubusercontent.com/actions/setup-python/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0/action.yml",
+      "manifest_utf8_bytes": 3141,
+      "manifest_sha256": "0829b3f54d769f8b25cefd4d856c735bc8e097d6597835b838ebb4da497c838d"
+    },
+    {
+      "repository": "actions/upload-pages-artifact",
+      "release_tag": "v5.0.1",
+      "release_url": "https://github.com/actions/upload-pages-artifact/releases/tag/v5.0.1",
+      "release_published_at": "2026-12-17T06:33:19Z",
+      "tag_api_url": "https://api.github.com/repos/actions/upload-pages-artifact/git/refs/tags/v5.0.1",
+      "tag_object": {
+        "sha": "184611a949513b20f61dfa428290541c8711cfdf",
+        "type": "commit",
+        "url": "https://api.github.com/repos/actions/upload-pages-artifact/git/commits/184611a949513b20f61dfa428290541c8711cfdf"
+      },
+      "manifest_url": "https://raw.githubusercontent.com/actions/upload-pages-artifact/184611a949513b20f61dfa428290541c8711cfdf/action.yml",
+      "manifest_utf8_bytes": 2895,
+      "manifest_sha256": "e8ce828a4f2a0e500dc506bc03c706881dab7dc4b7cd527c7ea175c6c0ca6741"
+    },
+    {
+      "repository": "actions/deploy-pages",
+      "release_tag": "v5.0.1",
+      "release_url": "https://github.com/actions/deploy-pages/releases/tag/v5.0.1",
+      "release_published_at": "2026-09-01T21:31:19Z",
+      "tag_api_url": "https://api.github.com/repos/actions/deploy-pages/git/refs/tags/v5.0.1",
+      "tag_object": {
+        "sha": "368f82528645a54fb793d4d04e342629a3f51346",
+        "type": "commit",
+        "url": "https://api.github.com/repos/actions/deploy-pages/git/commits/368f82528645a54fb793d4d04e342629a3f51346"
+      },
+      "manifest_url": "https://raw.githubusercontent.com/actions/deploy-pages/368f82528645a54fb793d4d04e342629a3f51346/action.yml",
+      "manifest_utf8_bytes": 1244,
+      "manifest_sha256": "64c44539fba53559a157b5de16c01d3ab91dbc999c1b98b5c0b2fc3528d5d059"
+    }
+  ],
+  "nested_upload_tag": {
+    "ref": "refs/tags/v7.0.1",
+    "node_id": "MDM6UmVmMTkyNjI1OTU1OnJlZnMvdGFncy92Ny4wLjE=",
+    "url": "https://api.github.com/repos/actions/upload-artifact/git/refs/tags/v7.0.1",
+    "object": {
+      "sha": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
+      "type": "commit",
+      "url": "https://api.github.com/repos/actions/upload-artifact/git/commits/043fb46d1a93c77aae656e7c1c64a875d1fc6a0a"
+    }
+  },
+  "pages_documentation_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages",
+  "deployment_documentation_url": "https://github.com/actions/deploy-pages/blob/368f82528645a54fb793d4d04e342629a3f51346/README.md",
+  "recorded_at_utc": "2026-12-30T13:07:35.331273+00:00"
+}

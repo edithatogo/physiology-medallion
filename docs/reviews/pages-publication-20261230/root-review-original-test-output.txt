@@ -1,0 +1,12 @@
+test_altered_readiness_copy_is_rejected (__main__.PublicationChecks.test_altered_readiness_copy_is_rejected) ... ok
+test_event_revision_mismatch_is_rejected (__main__.PublicationChecks.test_event_revision_mismatch_is_rejected) ... ok
+test_extra_synthetic_participant_payload_is_rejected (__main__.PublicationChecks.test_extra_synthetic_participant_payload_is_rejected) ... ok
+test_result_input_is_rejected_even_without_extra_output (__main__.PublicationChecks.test_result_input_is_rejected_even_without_extra_output) ... ok
+test_symbolic_link_cannot_substitute_a_generated_file (__main__.PublicationChecks.test_symbolic_link_cannot_substitute_a_generated_file) ... ok
+test_valid_metadata_keeps_failed_states_and_separate_merge_head_lineage (__main__.PublicationChecks.test_valid_metadata_keeps_failed_states_and_separate_merge_head_lineage) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.027s
+
+OK
+PASS: YAML structure, shell syntax, exact official action pins, permissions, same-run dependency, metadata-only command and trusted-main deployment gate.

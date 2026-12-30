@@ -1,0 +1,159 @@
+{
+  "schema_version": "0.1.0",
+  "review_id": "cora120-intake-52740064312-source-review",
+  "reviewed_at_utc": "2026-12-30T11:38:05.594450Z",
+  "reviewer_role": "independent_source_census_agent",
+  "read_only": true,
+  "scope": "Original intake metadata, rights, source code/documentation and artifact identity; no local physiological analysis or signal-array loading",
+  "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312",
+  "run_id": "52740064312",
+  "run_attempt": "1",
+  "artifact_id": 18236890971,
+  "artifact_zip_sha256": "ee12a96d7a624502a5c9ab993c3845b6e656d293a87b1788d3b5192d33304303",
+  "artifact_zip_sha256_independently_rechecked": true,
+  "artifact_zip_bytes": 60278590,
+  "input_metadata": {
+    "attempt.json": {
+      "sha256": "d88e44dd99093dbb4250596add9dfc6634b6317c181a83a3cc0a6425c1e2a14d",
+      "bytes": 1414
+    },
+    "freeze.json": {
+      "sha256": "d032588a6068f7af04e1dc1dcf6fc09cd8a4bc65142c267141b0ea95d2343c10",
+      "bytes": 1063
+    },
+    "intake-receipt.json": {
+      "sha256": "803c7a46d107196105ae24c87927dba32dc9875f8658d910b0abb6f9b2a1c2d1",
+      "bytes": 77885
+    },
+    "mat-inspection.json": {
+      "sha256": "41235da762e716bae18c67f4dcf52e07af11a29c170d61dffdc6e951bddd2c6e",
+      "bytes": 176837
+    },
+    "source-manifest.json": {
+      "sha256": "2ceca481ed5ab36dee8c1ead4eb26faae8f1f02e320a4b26cb2430280326b436",
+      "bytes": 38482
+    },
+    "source-primary-metadata.json": {
+      "sha256": "2130c3c40a112f4fed094ea98a6cbdb5577dccd7ea491f96f5cd956c95b15b52",
+      "bytes": 77748
+    }
+  },
+  "source_commit": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "trigger_commit": "d800471674597d61945b217b97b7e8a79dac221e",
+  "definition_id": "sha256:a91b5664f8fe5c10ce47a0fa143ebec9d912814705b5396eb60dfefec3638c0a",
+  "definition_digest_recomputed_and_matched": true,
+  "intake_manifest_receipt_bindings_checked": true,
+  "individual_signal_object_bytes_rehashed_locally": false,
+  "summary": {
+    "objects": 98,
+    "native_bytes": 32448215,
+    "mat_objects": 96,
+    "reported_inspection_issues": 0,
+    "participants": 24,
+    "roles": {
+      "radar": 48,
+      "reference": 48
+    },
+    "source_version": "1.3",
+    "rights": "CC0-1.0",
+    "all_source_objects_unrestricted": true
+  },
+  "decision": {
+    "next_implementation": "supported_with_fail_closed_timing_and_reference_gates",
+    "scientific_benchmark_execution": "held_until_task_specific_gates_pass_in_Actions",
+    "scientific_qualification": "not_assessed",
+    "clinical_claims": "unsupported"
+  },
+  "rights_review": {
+    "primary_source": "https://dataverse.csuc.cat/api/datasets/:persistentId/?persistentId=doi:10.34810/data2962",
+    "version_id": 7090,
+    "edition": "1.3",
+    "source_license": "CC0-1.0",
+    "README_license_field": "Unfilled recommendation template;not an independent grant or contradiction",
+    "workbook_representation": "Uploaded XLSX original verified by intake;not Dataverse default TSV",
+    "publication_scope": "Dataset grant does not replace participant privacy review or scientific publication gates"
+  },
+  "findings": [
+    {
+      "id": "F1_scope",
+      "severity": "qualification_boundary",
+      "finding": "Zero reported issues means documented fields, positive sampling scalars and radar shape/period checks passed. The inspector does not call full record/clock loader and does not assess waveform values,reference quality or interdevice alignment."
+    },
+    {
+      "id": "F2_respiration_extent",
+      "severity": "task_specific_hold",
+      "source_path": "VS24/VS24_Resting_Mindray.mat",
+      "finding": "respiration shape30600x1 versus30720x1 in47 other reference files,all Fs_resp256Hz. Metadata alone cannot identify cause or location of missing time."
+    },
+    {
+      "id": "F3_author_metric_defect",
+      "severity": "do_not_reuse_as_quality_metric",
+      "source_url": "https://github.com/Rc-W024/VS_DATASET/blob/main/TechValidation.m",
+      "verified_git_blob_sha1": "c3a62d384570e9b582f275dd78790f12c2db88de",
+      "verified_sha256": "63510bf7bddd69cc4a70d7d76119fd9409dd8ee9b771817a1236d683f15241d1",
+      "finding": "Line67 assigns lag_max to results.maxCorr. This field is not a correlation coefficient;source script must not provide SQI or correlation evidence. No source code executed."
+    },
+    {
+      "id": "F4_timing",
+      "severity": "scientific_boundary",
+      "finding": "Retrospective full-record cross-correlation after2kHz resampling is not independent clock accuracy, physiological timing validation or a causal deployment operation."
+    },
+    {
+      "id": "F5_quantity_semantics",
+      "severity": "required_contract",
+      "finding": "VitalSig is author-derived mechanical displacement,ECG is source-preprocessed electrical activity,respiration is relative impedance effort,and pleth is peripheral pulse. BPM is mean blood pressure here,not beats/minute. BPS/BPD/BPM are scalar cuff quantities."
+    }
+  ],
+  "next_gates": [
+    {
+      "id": "G1_identity_and_pairing",
+      "scope": "each participant/scenario pair",
+      "require": "Bind radar and Mindray bytes to original manifest hashes; reconcile MeasurementInfo subject, timestamp and scenario with file identity; preserve both scenarios in one participant group before windowing.",
+      "current": "48 complete radar/reference filename pairs; MeasurementInfo content not inspected by this run"
+    },
+    {
+      "id": "G2_native_clock_QC",
+      "scope": "each channel",
+      "require": "Actions-only finite, monotone, duplicate/gap/jitter/time-origin checks for Radar.t_frame; verify nominal fs against actual deltas without replacing native timestamps. Preserve reference sample-index/Fs clocks as derived, with declared origin and unknown absolute offset.",
+      "current": "Radar sample count and fs*T_frame consistency checked; waveform clock-value QC not executed"
+    },
+    {
+      "id": "G3_overlap_and_missingness",
+      "scope": "each task interval",
+      "require": "Use independently justified common support, no stretching/padding to equal duration. Investigate VS24 Resting respiration length and distinguish truncation, missing samples and sampling-metadata disagreement; do not assume missing samples occurred at the tail. Preserve HR eligibility separately from RR holds.",
+      "current": "47 respiration arrays have30720 samples; VS24 Resting has30600 at declared256Hz"
+    },
+    {
+      "id": "G4_alignment_provenance",
+      "scope": "each paired recording",
+      "require": "Record source-authored alignment separately from transformations applied here; preserve any available offset/correction evidence. Do not choose test-window shifts to minimise target error. Freeze plausible timing-sensitivity scenarios and label them assumptions, not measured timing bounds.",
+      "current": "Source reports NTP residual up to3s before post-alignment; no per-record correction/uncertainty receipt reviewed"
+    },
+    {
+      "id": "G5_reference_qualification",
+      "scope": "HR and respiratory effort-rate separately",
+      "require": "Reference-only QC for finite values, flat segments, clipping/missingness and detector reliability; freeze ECG lead selection and independent beat/event rules without radar-error-based selection. Impedance is effort,not airflow. Treat pleth pulse as secondary physiology. Monitor HR/RR cadence, smoothing and latency need explicit validation before use.",
+      "current": "Three ECG leads500Hz,pleth60Hz,impedance256Hz present; HR/RR120 values and scalar BPS/BPD/BPM are metadata only"
+    },
+    {
+      "id": "G6_frozen_gold_definition",
+      "scope": "new benchmark definition before execution",
+      "require": "Resting-only primary scope is proportionate; predeclare windows, filters, estimators, endpoints, QC and abstention rules, coverage denominators, participant-separated splits, participant-level uncertainty and negative controls. Keep breath-hold analyses secondary and explicitly nonclinical.",
+      "current": "No CORA physiological benchmark defined or executed in this attempt"
+    },
+    {
+      "id": "G7_receiving_and_preservation",
+      "scope": "published capability",
+      "require": "Archive eligible originals and outputs durably at immutable revisions with readback; preserve original attempts; independent numerical/method review and receiving CI precede status promotion.",
+      "current": "Original attempt says durable preservation not_received, publication not_admitted, scientific qualification not_assessed"
+    }
+  ],
+  "primary_publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13184033/",
+  "limitations": [
+    "No waveform arrays were opened by this reviewer",
+    "No rate,beat,quality,correlation or accuracy result computed locally",
+    "Original source-code and format-contract hashes match the reviewed local source files; source commits were not available in the receiving checkout git object store",
+    "Current Hub state and protected receiving were outside this bounded review",
+    "Healthy adult laboratory data do not establish ICU,paediatric,neonatal,arrhythmia or clinical apnoea validity"
+  ]
+}

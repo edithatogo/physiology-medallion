@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "review_kind": "independent_fixed_revision_preservation_readback",
+  "reviewed_at_utc": "2026-12-30T12:56:34.331375+00:00",
+  "repository": "edithatogo/physiology-medallion",
+  "hf_revision": "056a039f4be2a2c71fc4791e222904b55d057015",
+  "scope": "New failure archive byte readback and fixed-revision metadata-only Bronze/research preservation reconciliation; no physiological payload access or analysis.",
+  "tree_evidence": {
+    "filename": "hf-preservation-056a039f-tree-evidence.json",
+    "sha256": "e32c3d05beec5e4939b9e3c2ca55377c5db52492387672b790fa5f5e2c4ee7e7",
+    "complete_listing": true,
+    "entries": 41,
+    "files": 22
+  },
+  "new_failure_archive": {
+    "run_id": 52747252860,
+    "run_attempt": 1,
+    "artifact_id": 18241140741,
+    "source_revision": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+    "verdict": "exact_original_zip_and_two_companions_independently_read_back",
+    "files": [
+      {
+        "path": "receiving/original-failures/bidmc-52747252860-attempt-1/README.md",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52747252860-attempt-1/README.md",
+        "retrieved_at_utc": "2026-12-30T12:56:31.635581+00:00",
+        "request_started_at_utc": "2026-12-30T12:56:21.816523+00:00",
+        "http_status": 200,
+        "bytes": 804,
+        "sha256": "c81e440b141c5ddd328f3e9aa01800ff7e8d7a0e7887b87c7902e58d5171be16",
+        "exact_match_to_local_original": true,
+        "local_original_filename": "preservation-README.md",
+        "remote_git_oid": "44dc4058f4e14f4100b1dcc6838b6ebcf23ea32e",
+        "lfs": false,
+        "git_blob_oid_verified": true
+      },
+      {
+        "path": "receiving/original-failures/bidmc-52747252860-attempt-1/preservation-manifest.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52747252860-attempt-1/preservation-manifest.json",
+        "retrieved_at_utc": "2026-12-30T12:56:31.640357+00:00",
+        "request_started_at_utc": "2026-12-30T12:56:21.817530+00:00",
+        "http_status": 200,
+        "bytes": 1720,
+        "sha256": "29fd56070ff091008be23c351dfc8e2b5e6622842808d342d8dfe37d5fc9231c",
+        "exact_match_to_local_original": true,
+        "local_original_filename": "preservation-manifest.json",
+        "remote_git_oid": "cb8e7cb3aed386a4195d1c881d0f98c4f439a559",
+        "lfs": false,
+        "git_blob_oid_verified": true
+      },
+      {
+        "path": "receiving/original-failures/bidmc-52747252860-attempt-1/bidmc-failed-run-52747252860.zip",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52747252860-attempt-1/bidmc-failed-run-52747252860.zip",
+        "retrieved_at_utc": "2026-12-30T12:56:34.327875+00:00",
+        "request_started_at_utc": "2026-12-30T12:56:21.818206+00:00",
+        "http_status": 200,
+        "bytes": 76477,
+        "sha256": "cd8f65e7a8ad590831591616f7714980112dafc2a84fc53c6c81968c99e45b29",
+        "exact_match_to_local_original": true,
+        "local_original_filename": "bidmc-failed-run-52747252860.zip",
+        "remote_git_oid": "9e1e8aecee0834ed83e2dd7a040e7ff607b7523b",
+        "lfs": true
+      }
+    ],
+    "replay_completeness": {
+      "verdict": "incomplete_original_preserved_unchanged",
+      "zip_members": 26,
+      "declared_inventory_members": 19,
+      "present_and_hash_verified": 18,
+      "mismatches": [],
+      "missing": [
+        {
+          "path": "frozen/.python-version",
+          "sha256": "a05e0074505ce29f25abf3aebe4f7218d28e98411822f199e3272740be4e363c",
+          "size_bytes": 8
+        }
+      ],
+      "inventory_sha256": "8ac76bff4fafc5a41663eed281f8590298743a6523c42421d086403c218fe1a6"
+    },
+    "execution": {
+      "receipt_sha256": "4f41c3da22db8fb041f691bf6b155dc4d3c3058f463dc0977b289188852ff6df",
+      "status": "failed",
+      "failure": {
+        "message": "LICENSE failed after 3 download attempt(s): URLError: <urlopen error timed out>",
+        "stage": "acquisition",
+        "type": "AcquisitionError"
+      },
+      "records_processed": 0,
+      "comparison_rows": 0,
+      "source_objects_preserved": 0,
+      "scientific_status": "not_assessed"
+    },
+    "interpretation": "Successful independent byte preservation does not complete the original replay inventory or establish successful acquisition, analysis or scientific qualification."
+  },
+  "bronze": {
+    "listed_objects": [
+      {
+        "path": "bronze/cora-vitalsense120/1.3/README.txt",
+        "bytes": 8486,
+        "git_oid": "53b85710957a18ba65eb01f80d7bf588bf6f5515",
+        "lfs": false,
+        "source_file_id": 403817,
+        "source_expected_checksum": {
+          "type": "MD5",
+          "value": "5bfe5cdf1dbdeb379fde075cd7331ec8"
+        },
+        "source_manifest_path_and_size_match": true,
+        "payload_readback_performed": false
+      },
+      {
+        "path": "bronze/cora-vitalsense120/1.3/Subject Information.xlsx",
+        "bytes": 35069,
+        "git_oid": "59f202629d99e550962c0ed8e78f8425762907e7",
+        "lfs": false,
+        "source_file_id": 403509,
+        "source_expected_checksum": {
+          "type": "MD5",
+          "value": "4c6d26dbdb42c0dac85eeb64a0fcac57"
+        },
+        "source_manifest_path_and_size_match": true,
+        "payload_readback_performed": false
+      },
+      {
+        "path": "bronze/cora-vitalsense120/1.3/VS01/VS01_Apnea.mat",
+        "bytes": 421073,
+        "git_oid": "268737b39861e8188f48c4f1791a0dd771d62179",
+        "lfs": true,
+        "source_file_id": 403514,
+        "source_expected_checksum": {
+          "type": "MD5",
+          "value": "62e65033397c5d300def599820d589a5"
+        },
+        "source_manifest_path_and_size_match": true,
+        "payload_readback_performed": false
+      },
+      {
+        "path": "bronze/cora-vitalsense120/1.3/VS01/VS01_Apnea_Mindray.mat",
+        "bytes": 232688,
+        "git_oid": "9124de6033dff45c6bd2a63570a6c88809073a59",
+        "lfs": true,
+        "source_file_id": 403463,
+        "source_expected_checksum": {
+          "type": "MD5",
+          "value": "4c8c94bb045b6a2bab5903216c3336fc"
+        },
+        "source_manifest_path_and_size_match": true,
+        "payload_readback_performed": false
+      }
+    ],
+    "listed_object_count": 4,
+    "listed_bytes": 697316,
+    "source_manifest_sha256": "2ceca481ed5ab36dee8c1ead4eb26faae8f1f02e320a4b26cb2430280326b436",
+    "source_manifest_objects": 98,
+    "source_manifest_bytes": 32448215,
+    "last_commit": "4fb5244a3fc97411b56849772368266dbb048d56",
+    "source_payload_readback_performed": false,
+    "immutable_source_byte_verification_receipt_located": false,
+    "interpretation": "Four listed CORA source files match expected manifest paths and sizes. No source checksum was independently verified from remote native bytes in this review. No CORA preservation manifest or immutable source-byte readback receipt was located in the complete fixed-revision tree. Commit message and pointer identifiers do not establish that verification."
+  },
+  "older_bidmc_attempt": {
+    "run_id": 52740064312,
+    "artifact_id": 18237346150,
+    "archive_paths": [
+      "research/bidmc-rates-v1/runs/52740064312/attempt-1/original-artifact.zip",
+      "receiving/original-failures/bidmc-52740064312-attempt-1/bidmc-failed-run-52740064312.zip"
+    ],
+    "bytes": 75407,
+    "declared_sha256": "3d18dcfc202136fc72591274d10975e0acaa453c7d47769d40306af0874ffaed",
+    "same_lfs_pointer_git_oid": "09f366bacdf44cb4e4f4a39782418d05a865412a",
+    "research_manifest_independent_readback": "pending",
+    "receiving_addendum_reports": {
+      "original_byte_preservation": "verified",
+      "inventory_members": 18,
+      "present_and_hash_verified": 17,
+      "missing": "frozen/.python-version"
+    },
+    "new_payload_readback_performed": false,
+    "interpretation": "Two paths describe the same original failed attempt; do not count or upload them as separate experiments. Existing receiving addendum reports byte verification and replay incompleteness; the research-path manifest still says independent readback pending."
+  },
+  "metadata_content_bindings": [
+    {
+      "path": "research/bidmc-rates-v1/runs/52740064312/attempt-1/preservation-manifest.json",
+      "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/research/bidmc-rates-v1/runs/52740064312/attempt-1/preservation-manifest.json",
+      "bytes": 882,
+      "sha256": "3e76beb5e2d4fd0143867b3591bff8c5fd0fa8cc754649c18aeb5811275ea012",
+      "git_blob_oid": "bb05a5c39dd6dae3124cd654436e0f08e8f7f05e",
+      "git_blob_oid_verified": true
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52740064312-attempt-1/preservation-manifest.json",
+      "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52740064312-attempt-1/preservation-manifest.json",
+      "bytes": 632,
+      "sha256": "c5055977edf7efda6a11928c8c6482cfa0c3dd04d9026592d7f2a1460ce530f1",
+      "git_blob_oid": "b5c3bbfec393ba4538cfda54142c78a0ed37c5b5",
+      "git_blob_oid_verified": true
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52740064312-attempt-1/replay-completeness-addendum.json",
+      "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52740064312-attempt-1/replay-completeness-addendum.json",
+      "bytes": 1466,
+      "sha256": "43cf769a83f3a8cd39260d64f23eb8fa3c39645859fb5180032bba9c0382985b",
+      "git_blob_oid": "220c6913220e970a05f095a0e7ee9126734c4ecc",
+      "git_blob_oid_verified": true
+    },
+    {
+      "path": "README.md",
+      "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/README.md",
+      "bytes": 1954,
+      "sha256": "c413d9461014bbb4f81aa76eeda6458fad356adcdd5433df2dfb299fbb43e3cb",
+      "git_blob_oid": "445eb469c0ab47f0717b0dbf9010a04b008967a5",
+      "git_blob_oid_verified": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "preservation-056a039f-01",
+      "status": "verified",
+      "finding": "All three newly appended failure files match local originals exactly at the fixed HF revision."
+    },
+    {
+      "id": "preservation-056a039f-02",
+      "status": "known_limitation_preserved",
+      "finding": "New original failure ZIP retains 18 of 19 declared inventory files; hidden runtime file absent. No reconstruction or archive modification occurred."
+    },
+    {
+      "id": "preservation-056a039f-03",
+      "status": "source_byte_verification_not_located",
+      "finding": "Four CORA source entries are present, but a completed immutable source-byte verification receipt is absent from the fixed-revision tree."
+    },
+    {
+      "id": "preservation-056a039f-04",
+      "status": "duplicate_identity",
+      "finding": "Older BIDMC research and receiving paths identify one original failed attempt."
+    },
+    {
+      "id": "preservation-056a039f-05",
+      "status": "card_reconciliation_needed",
+      "finding": "The root dataset card current-state sentence does not describe the four listed Bronze files or the preserved failed-attempt archives; formal receiving status should be reconciled without treating file listings as qualification. The card explicitly is not a preservation receipt."
+    }
+  ],
+  "actions_taken": {
+    "remote_writes": false,
+    "archive_mutations": false,
+    "physiological_payload_downloads": 0,
+    "physiological_analyses": 0
+  },
+  "review_scope_limit": "This review does not establish source acquisition rights, scientific admission, platform-enforced release immutability, clinical validity or preservation beyond the fixed HF revision."
+}

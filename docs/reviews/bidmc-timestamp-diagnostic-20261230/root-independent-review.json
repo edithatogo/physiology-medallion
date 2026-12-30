@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-30T13:29:46.718893+00:00",
+  "reviewer": "root_independent_of_candidate_author",
+  "verdict": "accepted_for_hosted_read_only_diagnostic",
+  "base_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "candidate_revision": "21e5d963d46b644d335f86ea0bc4e271f99faf31",
+  "files": {
+    ".github/workflows/bidmc-timestamp-diagnostic.yml": {
+      "sha256": "9190500690b5d0cf51b8ae9ac41ae4dd1cb55df8a8daaa7e453691b6ecfb0594",
+      "bytes": 2919
+    },
+    "experiments/bidmc-rates-v1/timestamp-diagnostic-v1.json": {
+      "sha256": "7a7ff6216add2cfba449bbb91841df4e57e9868637fdc9417a5a5f0b5c97bd8b",
+      "bytes": 7865
+    },
+    "scripts/bidmc_timestamp_diagnostic.py": {
+      "sha256": "bf89fc97211c888b4048be66ea401e975d97bc7ffa87fd73a4b3643272cc2cd8",
+      "bytes": 25141
+    },
+    "tests/test_bidmc_timestamp_diagnostic.py": {
+      "sha256": "264dfa5de29f977614a9ed9dc259cc57d1a30ad85658e09b94ff39ac03a4ca4a",
+      "bytes": 18419
+    }
+  },
+  "scope": "Static implementation/protocol/workflow review and independent replay of20synthetic tests only. No real source timing analysis.",
+  "checks": [
+    "Fixed formatting rule is declared before source inspection and compared against an independent Decimal representation.",
+    "All218sourceidentities and both cache representations must verify before inspection. No acquisition path is invoked.",
+    "Waveform and numeric columns stay separate; original bytes are not changed.",
+    "Only bounded time strings and JSON diagnostic receipts are retained; no physiological channel values.",
+    "Actions-only live entry, same-repository pull-request head checkout, contents-read-only, no publish permission.",
+    "Original source timing and analytical admission remain unchanged."
+  ],
+  "resolved_findings": [
+    {
+      "finding": "adjacency classification shadowed waveform/numerics kind in preliminary code",
+      "resolution": "renamed adjacency_kind; final20tests pass and correctly cover106outputs and fixed rule"
+    }
+  ],
+  "independent_test_execution": {
+    "test_count": 20,
+    "exit_code": 0,
+    "elapsed_test_seconds": 3.331,
+    "runtime": "Python3.12.16 existing hash-locked consumer environment",
+    "output": "root-original-test-output.txt",
+    "output_sha256": "0717d4bd77cb079985a1e0fcba61f361041ced795d7646f084533057ed4817e2"
+  },
+  "remaining": [
+    "Execute against the original verified cache in GitHub Actions",
+    "Independently review original diagnostic evidence before any adapter change"
+  ],
+  "scientific_qualification": "not_assessed",
+  "source_payloads_analysed_locally": false
+}

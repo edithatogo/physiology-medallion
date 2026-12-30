@@ -1,0 +1,178 @@
+{
+  "record_type": "independent_negative_metadata_diagnostic_review",
+  "reviewed_at_utc": "2026-12-30T12:47:07.559272Z",
+  "source_assessment_date": "2026-12-30",
+  "workflow_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52746644607",
+  "workflow_run_id": 52746644607,
+  "workflow_attempt": 1,
+  "artifact_id": 18238479886,
+  "original_zip_sha256": "425392e6b08c592a8f8386a35d0357a7afdc16280b824ef29af493f922ee7833",
+  "original_zip_bytes": 17050,
+  "zip_members": 13,
+  "declared_payload_members_verified": 11,
+  "source_revision": "8cd55fc30834c3a49b0ada436793eca26ea48bf2",
+  "producer_revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+  "definition_id": "a10a109a668d5684cf094eca8cef49ec6b06d106138427ce1511ad3e089c2933",
+  "artifact_hashes": {
+    "artifacts.json": "152057604e6178f4c12eb097a9ee55b7fc4b281c3c741920c8f48593d19d55f7",
+    "attempt-start.json": "e69385579fd9c7081e25a15ca768a2289597ce28906141082d779e5f873c3bc1",
+    "attempt.json": "4f49322ad18d44363782e7bfdf040bc1d66ec802e402e93f83bcf75f4d0acd88",
+    "candidates.json": "228bf7bc462731f7dde6c98c087a8d39ccc445cc96fcffb7efe100f72aa2a451",
+    "datasets.live.json": "25b91d155bd07e34d93ae44cf84c8e60d0fa3010e8c747f60236bd84d0bfc3cf",
+    "datasets.live.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "datasets.manifest.json": "e6bffe4e210114942fe7815c25bebc09ca41cc76e5eab416618f67ed44c770d0",
+    "datasets.preview.json": "9275ef9293c643ef21e6dc221c6b78520ec81e929f8825e5b281f9ee8f0f3672",
+    "datasets.preview.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definition.json": "fd7404ab89bdb7ceeeb2d9b90eef90d5f8364f7a733dd2773e20acfc65540697",
+    "plan.json": "5a11e8637a2a6ac70bcf0f52e8344d3481c70dacff587cac9027d878e3312ace",
+    "report.html": "6a73b128d047a2c02a4509a8c6762f3df15b978cace6d81cbeed9649b5149185",
+    "workflow-execution.json": "8665f1e9afd66bdbec20b30b62adaff6d639653a94ec5ee1a9004ea54a3b4a94"
+  },
+  "consumer_sha256": "80456063fb803df395ff30949ed68df96270bf703e03aba8225c8b1b9a93504d",
+  "provider_files": [
+    {
+      "path": "crates/searchright/src/collection.rs",
+      "sha256": "4366ca287194cce9a885b1fd022023bbbf34775604a9f96593d90a0a30540410"
+    },
+    {
+      "path": "crates/searchright-connectors/src/datasets.rs",
+      "sha256": "18ef8401b9acdf5655f45ad6f58a7f0b7712ff015292c730781978a77b5e757a"
+    },
+    {
+      "path": "crates/searchright-connectors/src/dataset_live.rs",
+      "sha256": "b503f92bf185ad03e8a0d3144ccb3e64e31eb82e29f8e1ce31970a1a7237143a"
+    },
+    {
+      "path": "crates/searchright-connectors/src/lib.rs",
+      "sha256": "0260135c859ad473077a64808c18dae43ed1ccdb38779e320572af2218466207"
+    },
+    {
+      "path": "crates/evidence-search-core/src/provider.rs",
+      "sha256": "783da7122344f78c6be9bc6612d8c24e018214ad62e7e7eb2c2bb35e77245828"
+    },
+    {
+      "path": "crates/evidence-search-contracts/src/collection.rs",
+      "sha256": "0f079ba66072e692d6354b229203f210df8ef4937257f94d6f99cfa0641c2dc4"
+    }
+  ],
+  "verification": {
+    "original_inventory_complete": true,
+    "definition_id_recomputed": true,
+    "frozen_manifest_reproduced_without_execution": true,
+    "native_queries_unchanged_across_plan_preview_export": true,
+    "native_query_and_compilation_sha256_recomputed": true,
+    "candidate_projection_reproduced_exactly": true,
+    "all_candidates_remain_unadmitted": true,
+    "provider_blake3_receipt_digests_independently_recomputed": false,
+    "provider_binary_rebuilt": false
+  },
+  "query_outcomes": [
+    {
+      "request_id": "datacite.control-mobivital",
+      "provider_id": "datacite",
+      "status": "failed",
+      "query_sha256": "f89537359e1ed39185fd1f53cc1d8e576a4298d9d06aed0db66504496d5dc058",
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.radar",
+      "provider_id": "datacite",
+      "status": "failed",
+      "query_sha256": "503235d289ff2b32b9d2f8081af531d143a3e1edb1a93ec8523b29b621d6d540",
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.optical",
+      "provider_id": "datacite",
+      "status": "partial",
+      "query_sha256": "4767f0fa2f8d4b45213cf4bb14b1244e62a580d70d830ea7d8cae100b2862866",
+      "records": 5,
+      "pages": 1,
+      "receipt_id": "01a2c6e9-1c5a-7892-8a6f-9cdc735dfacc",
+      "warnings": 1
+    }
+  ],
+  "positive_control": {
+    "request_id": "datacite.control-mobivital",
+    "expected_exact_identifier": "doi:10.5281/zenodo.15022885",
+    "criterion": "A successful provider outcome must retain the exact expected DOI, bound to the control request receipt. A related/version DOI, a result from another query, a process exit code of zero, or an empty complete result cannot satisfy this criterion.",
+    "observed_status": "failed",
+    "error_code": "budget_exceeded.total_timeout_seconds",
+    "receipt": null,
+    "exact_identifier_returned_under_control_receipt": false,
+    "success": false,
+    "interpretation": "Failed positive control; no evidence of source absence or qualified known-source recall."
+  },
+  "optical_screening": [
+    {
+      "doi": "10.11582/2014.00005",
+      "title": "NorESM1-M CMIP5 historical (3.2) r2 raw output",
+      "receipt_id": "01a2c6e9-1c5a-7892-8a6f-9cdc735dfacc",
+      "disposition": "No physiological relevance established by retained metadata; outside intended scope at title screening"
+    },
+    {
+      "doi": "10.11582/2014.00006",
+      "title": "NorESM1-M CMIP5 piControl (3.1) r1 raw output",
+      "receipt_id": "01a2c6e9-1c5a-7892-8a6f-9cdc735dfacc",
+      "disposition": "No physiological relevance established by retained metadata; outside intended scope at title screening"
+    },
+    {
+      "doi": "10.11582/2014.00007",
+      "title": "NorESM1-M CMIP5 historical (3.2) r1 raw output",
+      "receipt_id": "01a2c6e9-1c5a-7892-8a6f-9cdc735dfacc",
+      "disposition": "No physiological relevance established by retained metadata; outside intended scope at title screening"
+    },
+    {
+      "doi": "10.11582/2014.00008",
+      "title": "NorESM1-M CMIP5 historicalExt (3.2) r2 raw output",
+      "receipt_id": "01a2c6e9-1c5a-7892-8a6f-9cdc735dfacc",
+      "disposition": "No physiological relevance established by retained metadata; outside intended scope at title screening"
+    },
+    {
+      "doi": "10.11582/2014.00010",
+      "title": "NorESM1-M CMIP5 abrupt4xCO2 (6.3) r1 raw output",
+      "receipt_id": "01a2c6e9-1c5a-7892-8a6f-9cdc735dfacc",
+      "disposition": "No physiological relevance established by retained metadata; outside intended scope at title screening"
+    }
+  ],
+  "request_construction_review": {
+    "finding": "No demonstrable request-construction defect in the inspected pinned path; retrieval precision remains unresolved.",
+    "inspected_path": [
+      "dataset_search_request copies native_query to strategy.query",
+      "DataCiteProvider copies strategy.query into DataCiteRequest",
+      "DataCiteRequest appends query unchanged through url::Url query_pairs_mut",
+      "Fixed endpoint https://api.datacite.org/dois with resource-type-id=dataset, page[size]=5, page[cursor]=1",
+      "fetch_json delegates the same URL to fetch_bytes; reqwest GET consumes that endpoint"
+    ],
+    "evidence_boundary": "Static pinned-code and retained request-object review, not a captured wire request or raw response replay.",
+    "limits": [
+      "Original export omits complete HTTP request/response bytes, full query-result matching fields and timeout-phase traces.",
+      "Normalized titles/identifiers alone cannot isolate why the service returned these records.",
+      "No timeout-phase explanation or shared-budget contamination is inferred.",
+      "Reduced page size/page count/record cap and changed request selection/time cannot isolate a causal repair.",
+      "A single partial page cannot establish overall provider precision, recall, reliability or census completeness."
+    ]
+  },
+  "preservation": {
+    "hf_revision": "35a693e46ae13d62764e27045ec5070b5e634499",
+    "hf_path": "discovery/runs/52746644607/attempt-1",
+    "independent_full_byte_readback_files": 3,
+    "hf_readback_receipt": "datacite-diagnostic-52746644607-hf-readback.json",
+    "hf_readback_receipt_sha256": "4e8fc674c40a6251b6d28d269e2f8ff122db790c25a8ca2868222cb6589edb5f",
+    "github_release": "https://github.com/edithatogo/physiology-medallion/releases/tag/census-run-52746644607-attempt-1",
+    "github_release_immutable": false,
+    "github_release_zip_is_original_actions_zip": false,
+    "github_repacked_zip": {
+      "id": 971563838,
+      "name": "source-census.zip",
+      "size": 16936,
+      "digest": "sha256:b9e3b27b668998915d5cfc7115df8564e0271b802d09c301c40ba0de40f519ad"
+    }
+  },
+  "review_disposition": "Original integrity and lineage verified; negative diagnostic conclusion retained; public-data discovery capability not qualified by this attempt.",
+  "admissions_granted": false,
+  "new_live_queries_executed": false,
+  "provider_or_consumer_modified": false,
+  "physiological_analysis_executed": false,
+  "follow_up": "Retain this failed/partial attempt and original failed census independently. Any further provider diagnostic must be separately frozen and authorised; do not relax budgets or admission guards on this evidence."
+}

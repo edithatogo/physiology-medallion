@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-30T13:27:33.687925+00:00",
+  "reviewer_role": "independent_of_readiness_update_author",
+  "scope": "Read-only reconciliation of the frozen readiness update and evidence links. Pages implementation assurance relies on the root review independent of its author. Subsequently added timing-diagnostic implementation is outside this review.",
+  "repository_head": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "reviewed_working_tree_readiness": {
+    "path": "conductor/readiness.json",
+    "sha256": "ae4dc0a84f8c8760dc7a7d8688ef3dc55f9cd36f091eadbefafd53e15fea9c1f",
+    "bytes": 22416,
+    "unchanged_at_review_completion": true
+  },
+  "disposition": "accepted_for_receiving_integration_with_existing_gates_retained",
+  "blocking_findings": [],
+  "readiness_evidence_references": {
+    "unique_existing_references": 41,
+    "missing": [],
+    "local_original_control_copies_verified": [
+      "conductor/evidence/bidmc-attempt-52751104684/execution.json",
+      "conductor/evidence/bidmc-attempt-52751104684/execution-receipt.json",
+      "conductor/evidence/bidmc-attempt-52751104684/verification.json",
+      "conductor/evidence/bidmc-attempt-52751104684/environment.json",
+      "conductor/evidence/bidmc-attempt-52751104684/start-receipt.json"
+    ],
+    "remaining_original_controls_resolved_by_immutable_readback": [
+      {
+        "path": "acquisition-events.jsonl",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/acquisition-events.jsonl",
+        "sha256": "1c085d03d179d4c871332be680912d8ac2ae34900910f2e3c7c01fe5f9b5925a"
+      },
+      {
+        "path": "artifact-manifest.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/artifact-manifest.json",
+        "sha256": "929207a3292a2dce9e7d8180aa5bda03cd6297c48820ea64003349dc5e677658"
+      },
+      {
+        "path": "definition.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/definition.json",
+        "sha256": "208a5ef9d1caee1548cc6c14f7aa7483979628833576593f21f178822c13481d"
+      },
+      {
+        "path": "envelope.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/envelope.json",
+        "sha256": "8bd5ac0b0049cebb1e4f6cb3070f1aac26e851ed2fc9f239cf796bdf54dfc21c"
+      }
+    ],
+    "three_independent_review_copies_match_original_hashes": true
+  },
+  "observed_status_checks": [
+    {
+      "area": "BIDMC acquisition and analysis",
+      "result": "passed",
+      "source_objects": 218,
+      "source_bytes": 153419014,
+      "released_waveform_record_files": 53,
+      "records_processed": 0,
+      "comparison_rows": 0,
+      "assessment": "Recorded acquisition success is distinguished from the Silver/Gold strictly-increasing-timestamp failure. No adapter, rounding explanation, benchmark result or scientific qualification is promoted."
+    },
+    {
+      "area": "BIDMC preservation",
+      "result": "passed",
+      "control_files_read_back_at_fixed_revision": 11,
+      "control_revision": "58d8b9f98a93d264bec0401f0804a11695c75dd8",
+      "assessment": "Exact control-file preservation is distinguished from the full original ZIP and source-payload preservation gate, which remains not established. Original failed execution/control bytes remain unchanged."
+    },
+    {
+      "area": "CORA intake versus durable preservation",
+      "result": "passed",
+      "acquired_objects_recorded": 98,
+      "acquired_bytes_recorded": 32448215,
+      "fixed_revision_bronze_files_listed": 4,
+      "fixed_revision_bronze_bytes_listed": 697316,
+      "assessment": "Hosted source intake is not represented as complete durable remote preservation or independently rehashed native bytes. Analysis, publication and scientific qualification remain held."
+    },
+    {
+      "area": "Catalogue identity and admission",
+      "result": "passed",
+      "entries": 42,
+      "dataset_descriptions": 39,
+      "publication_only_entries": 3,
+      "new_metadata_additions": 12,
+      "new_acquisition_conditional": 8,
+      "new_acquisition_blocked": 4,
+      "new_analysis_admitted": 0,
+      "new_publication_admitted": 0,
+      "assessment": "Counts are source descriptions rather than independent cohorts, participants or acquired datasets. Synthetic-source and participant-overlap limitations remain explicit in the integration evidence."
+    },
+    {
+      "area": "Pages configuration versus publication",
+      "result": "passed",
+      "configuration": "configured",
+      "configuration_evidence_sha256": "6302c58e57c6a23272a3811647b8f2765c1b6c6199496207520ca1d0be3c2896",
+      "deployment": "not_observed",
+      "public_receipt_readback": "not_performed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "assessment": "The current configuration statement follows the supplied authenticated UI observation. The earlier Pages review retains its historical configuration gate; the later observation does not promote build, protected integration, deployment or scientific readiness."
+    },
+    {
+      "area": "Programme status isolation",
+      "result": "passed",
+      "work_packages_checked": 13,
+      "changed_work_package_ids": [
+        "WP-P0-FIRST-SLICE",
+        "WP-P0-CENSUS",
+        "WP-P1-DASHBOARD"
+      ],
+      "assessment": "All work-package scientific qualification remains not assessed and operation remains not operational. Unrelated work-package records are unchanged from the base."
+    }
+  ],
+  "metadata_checks_executed": "Reference existence, original/copy hashes, canonical catalogue counts and admission counts, source/control receipt consistency, Pages candidate and review-output hashes, historical hosted software observation, and before/after frozen readiness hash.",
+  "evidence_bindings": {
+    ".github/workflows/pages.yml": {
+      "bytes": 6172,
+      "sha256": "e0a7250abdf852360cb4163fb750d12912bac9046a02eacb0da4193ce1dd2df9"
+    },
+    ".github/workflows/preserve-research.yml": {
+      "bytes": 3846,
+      "sha256": "a0dc0908fbc6b2d9a555aae575cda4aaadf09f8b690acfc89cc8ef4424ab79bb"
+    },
+    "catalogue/primary-evidence-integration-20261230.json": {
+      "bytes": 6482,
+      "sha256": "fb24d24875b61d28a7df488d4f9e5e19add17554c68e3bfcf9241d650b3fb909"
+    },
+    "catalogue/search-log.json": {
+      "bytes": 11198,
+      "sha256": "5d3b7edb755310910cb010b13674bc36e50760235cf5a9b6cf17662f48d1a7a3"
+    },
+    "catalogue/sources.json": {
+      "bytes": 228855,
+      "sha256": "38c6f96e9cdaa4818611fbbce7922dd12846f77101749fb317281b323afc76dd"
+    },
+    "catalogue/validation-receipt.json": {
+      "bytes": 132,
+      "sha256": "49891b3da9283ac085a12431f6405f3f8d8abac615edd0f58f74a1b64f4d5480"
+    },
+    "conductor/evidence/bidmc-acquisition-recovery-20261230/recovery-record-v1.json": {
+      "bytes": 2498,
+      "sha256": "d9fd63d7bbefb39c352076d147c20431a13edebc8be0d6cd6df2d1afb49aa025"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/diagnosis.json": {
+      "bytes": 6666,
+      "sha256": "5aab7c19520c83f0cff25af33add3e4560cc6151b22f923666177ade9f2b6769"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/preservation-index.json": {
+      "bytes": 754,
+      "sha256": "8781829931404c722dfd51d45467dbf1f3ab02eedafbfce255c03782b029a80f"
+    },
+    "conductor/evidence/bidmc-attempt-52751104684/control-preservation-manifest.json": {
+      "bytes": 2923,
+      "sha256": "9606a5c36aa2d171758740b2076b8956ee17d89be17483c94e71ccb3d9c9a998"
+    },
+    "conductor/evidence/bidmc-attempt-52751104684/execution.json": {
+      "bytes": 2206,
+      "sha256": "994e53350daca0ca09a11233e0cb644155284963f2ca73b8dec8ea8a8ae319ed"
+    },
+    "conductor/evidence/current-receiving-20261230/observation-receipt.json": {
+      "bytes": 1305,
+      "sha256": "232a7814bd8d19aea10b94cac85dcda3a1d07cdeb888bca1df4368925798d0ba"
+    },
+    "conductor/evidence/current-receiving-20261230/pages-configuration-observation.json": {
+      "bytes": 1101,
+      "sha256": "6302c58e57c6a23272a3811647b8f2765c1b6c6199496207520ca1d0be3c2896"
+    },
+    "conductor/evidence/infrastructure-validation-20261230.json": {
+      "bytes": 3040,
+      "sha256": "ef1f09ed3f42b113b78ac0c5320e5f33b99bbc10ef60a2d3b4ca3e5f343c27b9"
+    },
+    "conductor/pipeline.json": {
+      "bytes": 1936,
+      "sha256": "c7796862751ecea338323adb5552a630df3b9009df30f7ca57ce9445882ad1f0"
+    },
+    "conductor/tracks/public-source-discovery_20261230/index.md": {
+      "bytes": 2468,
+      "sha256": "efc78453b277c519a67173b6c99b6fb8aad49c22b0ff52ea5e6bf3a156482b5b"
+    },
+    "conductor/work-packages.json": {
+      "bytes": 7771,
+      "sha256": "9f06ffeb2d02175789d849020fd364cdba4981f32775a8efd859d6e7ff87da3d"
+    },
+    "discovery/assurance/datacite-diagnostic-52746644607/hf-readback.json": {
+      "bytes": 2072,
+      "sha256": "4e8fc674c40a6251b6d28d269e2f8ff122db790c25a8ca2868222cb6589edb5f"
+    },
+    "discovery/assurance/datacite-diagnostic-52746644607/independent-review.json": {
+      "bytes": 9359,
+      "sha256": "63c6df0edbca67583324cd4aed08dbc67c0b6ecab101440d8324083f28ffe1f3"
+    },
+    "discovery/assurance/source-census-hf-independent-readback.json": {
+      "bytes": 3762,
+      "sha256": "bc57acb5a2cfb190441e2122a76707681050f7a347cffd772d555d4309157060"
+    },
+    "docs/publication.md": {
+      "bytes": 7519,
+      "sha256": "fa70a0b5e2cd5c2a0ad590c859a20f9ab87521cf48c1c934f941a2595da9e729"
+    },
+    "docs/reviews/bidmc-third-attempt-20261230/bidmc-attempt3-metadata-rights-inspection.json": {
+      "bytes": 3920,
+      "sha256": "95b0fee6b1232c4e88c5bc7c231e67b38a6ae6bd4374a45bfefa44660921b719"
+    },
+    "docs/reviews/bidmc-third-attempt-20261230/bidmc-attempt3-timing-and-bronze-review.json": {
+      "bytes": 14587,
+      "sha256": "6c041719b6cc6f2f0c6c56e75d43928c730e75eb418d3312c5115ec8d64087f8"
+    },
+    "docs/reviews/bidmc-third-attempt-20261230/bidmc-controls-52751104684-independent-readback.json": {
+      "bytes": 14845,
+      "sha256": "0cb233b4bd35660be804c1778e49ac5df4be390f0f2df19f5a68aed48975c050"
+    },
+    "docs/reviews/cora120-intake-source-review.json": {
+      "bytes": 9152,
+      "sha256": "bc5d58bbd5a10855856f12a210438b6b32018b434049e412583dd45c0a3a14fe"
+    },
+    "docs/reviews/hf-preservation-056a039f/independent-review.json": {
+      "bytes": 12124,
+      "sha256": "3ffa09d74d7043f1398853922f8797538c56671bc79c294a136c738372f32eee"
+    },
+    "docs/reviews/pages-publication-20261230/root-independent-review.json": {
+      "bytes": 2176,
+      "sha256": "49154997f5a2cb6d009ce8edee17a6d827108ab31f5499e0b630fc1ec739d173"
+    },
+    "docs/reviews/research-preservation-independent-cli-execution.json": {
+      "bytes": 1042,
+      "sha256": "6c3e50ca9365603eea08745900b2461716f4fb044ed6ff35581101c336ec6a9a"
+    },
+    "docs/reviews/research-preservation-independent-review.json": {
+      "bytes": 8299,
+      "sha256": "beaad5a365b4a97662e513fe1e66276693378f9d46bea19e1edf82241da7e9a7"
+    },
+    "docs/reviews/research-preservation-independent-test-execution.json": {
+      "bytes": 1766,
+      "sha256": "303cd5b513c54cdf73182e36e2d92493cf25261454e30c2c73ba593437c63811"
+    },
+    "docs/reviews/research-preservation-validation.json": {
+      "bytes": 4502,
+      "sha256": "00c89bd42117d2e6d5aa0fc67219831cbc25e90b63cd7bc4278cf5861480e873"
+    },
+    "docs/source-census.md": {
+      "bytes": 10076,
+      "sha256": "19fba12127f7c4547c1e3a6139ed26c35462d929b7014c0d47bc798f4f51cb99"
+    },
+    "experiments/bidmc-rates-v1/admission.json": {
+      "bytes": 1487,
+      "sha256": "f92901b7110a8ea631ccb648b15d76b92923b68f3ba3b33c9fb9fa7f8b74152a"
+    },
+    "experiments/bidmc-rates-v1/inputs.json": {
+      "bytes": 83309,
+      "sha256": "d2bcf38570f5866eb30e27b82b01f415ef17a57343ec9ea67e3eb1fbcdd96391"
+    },
+    "experiments/bidmc-rates-v1/protocol.md": {
+      "bytes": 7610,
+      "sha256": "78bcd549a54ba57a709753f8d471fe6a77743ba5603d279c0d0d87ea92fafb09"
+    },
+    "schemas/recording.schema.json": {
+      "bytes": 13066,
+      "sha256": "ca222b2e17b05fb6de027a4a964e2a2e516f84115f8a68cfee91338de6abf879"
+    },
+    "scripts/build_site.py": {
+      "bytes": 11121,
+      "sha256": "167dce8282f6e931c1de9c61f8aea51cc4cbdb70a4b728d3fe28d38c6bb55cb9"
+    },
+    "scripts/research_preservation.py": {
+      "bytes": 23820,
+      "sha256": "880bfdb1509fbb27ec82a1c6651c6bf09d56672a03578d6a54d4489bda62e6c5"
+    },
+    "tests/test_research_preservation.py": {
+      "bytes": 17176,
+      "sha256": "baf9d2ec8763a19274f06067f7f9702c917fbe431af68dd9f4ab1b899dde3b57"
+    },
+    "tests/test_site.py": {
+      "bytes": 1554,
+      "sha256": "53b2f5b940d5120562e3e1a52b92bac792e894248d1cb4ff6857847a8e04e79d"
+    },
+    "vendor/repository_standards/provenance.json": {
+      "bytes": 2096,
+      "sha256": "acffab54142539706e74297cec61033ad1daae13daf8695142288c509de37b8c"
+    },
+    "conductor/evidence/bidmc-attempt-52751104684/execution-receipt.json": {
+      "bytes": 1698,
+      "sha256": "885534261208160e77f92306bd1847401a39f8e139144df466e2856220dee58f"
+    },
+    "conductor/evidence/bidmc-attempt-52751104684/verification.json": {
+      "bytes": 3808,
+      "sha256": "c765eceb085bb91866c02cc7f7f227a5058d9756ea4192d7fc0ed2447c360b32"
+    },
+    "conductor/evidence/bidmc-attempt-52751104684/environment.json": {
+      "bytes": 588,
+      "sha256": "7b10483eb9f19694531c97a94fdbdfb58aa3988c153a3ebf691fb38f786f88d5"
+    },
+    "conductor/evidence/bidmc-attempt-52751104684/start-receipt.json": {
+      "bytes": 730,
+      "sha256": "e5c1a3300a472bb1418ffcafb77d789b30e12eae818f9e3d3ea08f42c31fe29a"
+    },
+    "docs/reviews/pages-publication-20261230/root-review-original-test-output.txt": {
+      "bytes": 1100,
+      "sha256": "00cae88dd741730fc92551da00d3ab98025fd94af9654e667ae7ff4c75b44c91"
+    },
+    "conductor/evidence/current-receiving-20261230/original-jobs-52751104684.json": {
+      "bytes": 8361,
+      "sha256": "0c946810f52c2e2c6eccf2112ab8ebb74559a98affadc874e08171d1e7326e17"
+    },
+    "conductor/evidence/current-receiving-20261230/original-pr1.json": {
+      "bytes": 20190,
+      "sha256": "7cb18309569a8f037302c37c7f7ae83c01c68d47305bf3643184f77196904486"
+    }
+  },
+  "scope_limits": [
+    "UI settings were reviewed through the supplied hash-bound observation receipt; this reviewer did not independently repeat the live settings interaction.",
+    "The historical job snapshot recorded the benchmark in progress; later original failed execution and independently read-back controls govern the final outcome.",
+    "Pages source configuration is not observed deployment.",
+    "Full native-payload integrity, durable source preservation, protected integration, current receiving CI and public Pages receipt readback remain separate gates.",
+    "No physiological payload was downloaded, parsed or analysed; no source timing hypothesis was qualified."
+  ],
+  "writes": {
+    "shared_checkout": false,
+    "remote": false,
+    "archives": false,
+    "review_receipt_only": true
+  }
+}

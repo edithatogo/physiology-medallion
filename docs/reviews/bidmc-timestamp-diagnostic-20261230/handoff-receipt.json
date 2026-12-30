@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "candidate_revision": "21e5d963d46b644d335f86ea0bc4e271f99faf31",
+  "base_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "checkout": "/workspace/scratch/ac2afa90f0c3/physiology-zip-candidate",
+  "status": "implemented_and_synthetic_tests_executed_pending_hosted_diagnostic",
+  "owned_paths": [
+    ".github/workflows/bidmc-timestamp-diagnostic.yml",
+    "experiments/bidmc-rates-v1/timestamp-diagnostic-v1.json",
+    "scripts/bidmc_timestamp_diagnostic.py",
+    "tests/test_bidmc_timestamp_diagnostic.py"
+  ],
+  "candidate_files": {
+    ".github/workflows/bidmc-timestamp-diagnostic.yml": {
+      "sha256": "9190500690b5d0cf51b8ae9ac41ae4dd1cb55df8a8daaa7e453691b6ecfb0594",
+      "bytes": 2919
+    },
+    "experiments/bidmc-rates-v1/timestamp-diagnostic-v1.json": {
+      "sha256": "7a7ff6216add2cfba449bbb91841df4e57e9868637fdc9417a5a5f0b5c97bd8b",
+      "bytes": 7865
+    },
+    "scripts/bidmc_timestamp_diagnostic.py": {
+      "sha256": "bf89fc97211c888b4048be66ea401e975d97bc7ffa87fd73a4b3643272cc2cd8",
+      "bytes": 25141
+    },
+    "tests/test_bidmc_timestamp_diagnostic.py": {
+      "sha256": "264dfa5de29f977614a9ed9dc259cc57d1a30ad85658e09b94ff39ac03a4ca4a",
+      "bytes": 18419
+    }
+  },
+  "patch": {
+    "path": "/workspace/scratch/ac2afa90f0c3/standards-research/bidmc-timestamp-diagnostic-validation/bidmc-timestamp-diagnostic.patch",
+    "sha256": "6eb3d87dae58cb1b44a33d912e88bbdab8fd0b52f6d8e7432fda2edf2da3e9c9",
+    "bytes": 56947
+  },
+  "test_receipt": {
+    "path": "/workspace/scratch/ac2afa90f0c3/standards-research/bidmc-timestamp-diagnostic-validation/synthetic-test-receipt.json",
+    "sha256": "d2ddbc5c41aed2920adfe7a95b553f5fe3b31f70303a53ea8738dce6eb764700",
+    "bytes": 2054
+  },
+  "tests": {
+    "count": 20,
+    "exit_code": 0,
+    "scope": "synthetic_only"
+  },
+  "independent_root_replay": "Parent reports20tests passed in3.331s and reviewed4-filebundle; original root receipt remains with parent",
+  "unchanged_existing_paths": {
+    "src/physiology_medallion/intake.py": {
+      "sha256": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d",
+      "bytes": 21423
+    },
+    "src/physiology_medallion/pipeline.py": {
+      "sha256": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184",
+      "bytes": 35304
+    },
+    "experiments/bidmc-rates-v1/inputs.json": {
+      "sha256": "d2bcf38570f5866eb30e27b82b01f415ef17a57343ec9ea67e3eb1fbcdd96391",
+      "bytes": 83309
+    },
+    "experiments/bidmc-rates-v1/admission.json": {
+      "sha256": "f92901b7110a8ea631ccb648b15d76b92923b68f3ba3b33c9fb9fa7f8b74152a",
+      "bytes": 1487
+    },
+    ".github/workflows/research.yml": {
+      "sha256": "ab3592a0d36d65d844ccd5d2f9fe315c8468de62b62ffbe22b7fb2210315312c",
+      "bytes": 4645
+    },
+    "conductor/readiness.json": {
+      "sha256": "8732aa20476a202e78ded941d2824150aa6b76e9a6d3484a5031b57e75009946",
+      "bytes": 12040
+    }
+  },
+  "source_payload_acquired_or_analysed_locally": false,
+  "remote_writes_or_workflow_dispatches": false,
+  "zip_route_implemented_or_activated": false,
+  "observed_source_time_findings": "not_yet_executed",
+  "scientific_qualification": "not_assessed",
+  "implementation_notes": [
+    "Complete existing 218-object cache is verified before any time column is inspected; no acquisition path is invoked.",
+    "53 waveform and 53 numeric time columns are assessed separately.",
+    "Fixed five-significant-digit zero-origin row/125 rule is a predeclared exporter hypothesis; zero unexplained mismatches is necessary but insufficient for later independently reviewed adapter admission.",
+    "Corrected the preliminary adjacency-kind shadowing error identified by root and detected by the newly added synthetic tests; final tests verify all106 outputs and waveform/numeric separation.",
+    "No existing intake, pipeline, numerical, readiness or acquisition workflow path changed.",
+    "The pinned cache input-hash prefix is reused; missing/corrupt/partial cache produces failure evidence without recovery.",
+    "Only bounded JSON diagnostic evidence is uploaded; hosted cache availability and original timestamp observations remain unverified."
+  ]
+}

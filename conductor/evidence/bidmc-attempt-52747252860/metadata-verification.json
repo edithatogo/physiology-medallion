@@ -1,0 +1,84 @@
+{
+  "artifact_sha256": "cd8f65e7a8ad590831591616f7714980112dafc2a84fc53c6c81968c99e45b29",
+  "artifact_bytes": 76477,
+  "archive_member_count": 26,
+  "manifest_declared_members": 19,
+  "manifest_verified_members": 18,
+  "missing_members": [
+    "frozen/.python-version"
+  ],
+  "mismatched_present_members": [],
+  "control_receipt_hashes": {
+    "artifact-manifest.json": true,
+    "envelope.json": true,
+    "execution-receipt.json": true,
+    "verification.json": true
+  },
+  "frozen_implementation_binding": {
+    "src/physiology_medallion/intake.py": {
+      "expected": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d",
+      "observed": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d",
+      "matches": true
+    },
+    "src/physiology_medallion/pipeline.py": {
+      "expected": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184",
+      "observed": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184",
+      "matches": true
+    }
+  },
+  "current_intake_identical": true,
+  "object": {
+    "cached": false,
+    "dataset_id": "physionet:bidmc",
+    "event": "started",
+    "max_attempts": 3,
+    "observed_at": "2026-12-30T12:29:14.525280Z",
+    "path": "LICENSE",
+    "sha256": "76576a17b505dce71773415a18e965982bc8c0c9a60da71f1adb9df7644332a0",
+    "url": "https://physionet.org/files/bidmc/1.0.0/LICENSE"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "observed_event": "retrying",
+      "event_at": "2026-12-30T12:30:14.719253Z",
+      "interval_since_prior_event_seconds": 60.193973,
+      "preceding_declared_backoff_seconds": 0,
+      "approx_request_elapsed_seconds": 60.193973,
+      "duration_caveat": "Derived from journal event timestamps minus declared preceding backoff; not instrumented request-start or socket timing.",
+      "http_status": null,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "attempt": 2,
+      "observed_event": "retrying",
+      "event_at": "2026-12-30T12:31:16.774155Z",
+      "interval_since_prior_event_seconds": 62.054902,
+      "preceding_declared_backoff_seconds": 2,
+      "approx_request_elapsed_seconds": 60.054902,
+      "duration_caveat": "Derived from journal event timestamps minus declared preceding backoff; not instrumented request-start or socket timing.",
+      "http_status": null,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "attempt": 3,
+      "observed_event": "failed",
+      "event_at": "2026-12-30T12:32:20.849269Z",
+      "interval_since_prior_event_seconds": 64.075114,
+      "preceding_declared_backoff_seconds": 4,
+      "approx_request_elapsed_seconds": 60.075114,
+      "duration_caveat": "Derived from journal event timestamps minus declared preceding backoff; not instrumented request-start or socket timing.",
+      "http_status": null,
+      "error_type": "AcquisitionError",
+      "error": "LICENSE failed after 3 download attempt(s): URLError: <urlopen error timed out>"
+    }
+  ],
+  "journal_total_seconds": 186.323989,
+  "execution_duration_seconds": 186.463746924,
+  "verified_objects": 0,
+  "verified_bytes": 0,
+  "records_processed": 0,
+  "archive_contains_physiological_payload": false
+}

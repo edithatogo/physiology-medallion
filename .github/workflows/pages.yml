@@ -1,0 +1,130 @@
+name: Public metadata Pages
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: public-metadata-pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Public metadata build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+      PAGES_SITE: ${{ runner.temp }}/public-metadata-site
+    steps:
+      - name: Check out the event revision
+        id: source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version-file: .python-version
+      - name: Install the existing hash-locked environment
+        run: 'python -m pip install --require-hashes --only-binary=:all: -r requirements.lock'
+      - name: Validate catalogue and generate public metadata
+        run: |
+          python scripts/validate_catalogue.py
+          python scripts/build_site.py --output "$PAGES_SITE"
+      - name: Enforce the publication boundary and record build lineage
+        env:
+          CHECKED_OUT_SHA: ${{ steps.source.outputs.commit }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import platform
+
+          root = Path.cwd()
+          site = Path(os.environ["PAGES_SITE"])
+          allowed = {"index.html", "sources.json", "readiness.json", "build-manifest.json"}
+          assert {p.name for p in site.iterdir()} == allowed, "Unexpected publication output"
+          assert all(p.is_file() and not p.is_symlink() and p.stat().st_nlink == 1
+                     for p in site.iterdir()), "Only regular generated files may be published"
+          digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+          manifest = json.loads((site / "build-manifest.json").read_text())
+          expected_inputs = {"catalogue/sources.json", "conductor/readiness.json", "scripts/build_site.py"}
+          assert len(manifest["inputs"]) == len(expected_inputs)
+          assert {item["path"] for item in manifest["inputs"]} == expected_inputs, "Results inputs are not admitted"
+          assert manifest["research_analysis_performed"] is False
+          assert manifest["generator"] == "scripts/build_site.py"
+          for item in manifest["inputs"]:
+              assert digest(root / item["path"]) == item["sha256"], "Input digest mismatch"
+          assert digest(site / "index.html") == manifest["index_sha256"]
+          for source, exported in (("catalogue/sources.json", "sources.json"),
+                                   ("conductor/readiness.json", "readiness.json")):
+              assert (root / source).read_bytes() == (site / exported).read_bytes(), "Canonical metadata changed"
+          assert "No completed result supplied to this build." in (site / "index.html").read_text()
+          assert platform.python_version() == (root / ".python-version").read_text().strip()
+          assert os.environ["CHECKED_OUT_SHA"] == os.environ["GITHUB_SHA"], "Event and checkout revisions differ"
+          receipt = {
+              "schema_version": 1,
+              "scope": "public_catalogue_and_readiness_only",
+              "built_at_utc": datetime.now(timezone.utc).isoformat(),
+              "repository": os.environ["GITHUB_REPOSITORY"],
+              "source_revision": os.environ["CHECKED_OUT_SHA"],
+              "event_name": os.environ["GITHUB_EVENT_NAME"],
+              "event_ref": os.environ["GITHUB_REF"],
+              "event_sha": os.environ["GITHUB_SHA"],
+              "pull_request_head_sha": os.environ.get("PR_HEAD_SHA") or None,
+              "pull_request_base_sha": os.environ.get("PR_BASE_SHA") or None,
+              "run_id": os.environ["GITHUB_RUN_ID"],
+              "run_attempt": os.environ["GITHUB_RUN_ATTEMPT"],
+              "run_url": (f'{os.environ["GITHUB_SERVER_URL"]}/{os.environ["GITHUB_REPOSITORY"]}'
+                          f'/actions/runs/{os.environ["GITHUB_RUN_ID"]}/attempts/{os.environ["GITHUB_RUN_ATTEMPT"]}'),
+              "python_version": platform.python_version(),
+              "environment_inputs": {name: digest(root / name) for name in
+                                     (".python-version", "requirements.lock", ".github/workflows/pages.yml")},
+              "public_files": {name: digest(site / name) for name in sorted(allowed)},
+              "benchmark_results_included": False,
+              "research_analysis_performed": False,
+              "deployment_status": "not_asserted_by_build_receipt",
+          }
+          (site / "publication-receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
+          print(json.dumps({"publication_boundary": "passed", "scope": receipt["scope"],
+                            "source_revision": receipt["source_revision"], "result_supplied": False}))
+          PY
+      - name: Upload the validated metadata site
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ env.PAGES_SITE }}
+          retention-days: 7
+
+  deploy:
+    name: Publish public metadata
+    needs: build
+    if: >-
+      github.repository == 'edithatogo/physiology-medallion' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy this run's validated Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

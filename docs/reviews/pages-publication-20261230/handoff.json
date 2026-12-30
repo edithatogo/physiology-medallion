@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-30T13:07:35.704533+00:00",
+  "base_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "candidate_checkout": "/workspace/scratch/ac2afa90f0c3/physiology-pages",
+  "owned_changes": {
+    ".github/workflows/pages.yml": "e0a7250abdf852360cb4163fb750d12912bac9046a02eacb0da4193ce1dd2df9",
+    "docs/publication.md": "fa70a0b5e2cd5c2a0ad590c859a20f9ab87521cf48c1c934f941a2595da9e729"
+  },
+  "patch": {
+    "filename": "pages-publication.patch",
+    "bytes": 14279,
+    "sha256": "61af1bc0abd5ba5501df074cb60d9403079c502c5aefaad8288acad0eb5b0ffb"
+  },
+  "validation_receipt": {
+    "filename": "validation-receipt.json",
+    "sha256": "18133b9749ed82470b1c9b58eff620b6d311b07a5e3535790c02d4bcf746e484"
+  },
+  "primary_source_evidence": {
+    "filename": "action-primary-evidence.json",
+    "sha256": "0b4c3538a4c34d3a1a6fde01ad3c08f7eefae3dfadc9775d60555e870227a772"
+  },
+  "validation_program": {
+    "filename": "validate_publication.py",
+    "sha256": "71c6fa36dea6d0f80d12b32a44d6e7d42f08dddec5cbae3892b29b3f1595daf9"
+  },
+  "scope": "Pages workflow and publication documentation only; existing generator, canonical manifests, readiness and dependency lock unchanged.",
+  "status": {
+    "implementation": "implemented",
+    "local_synthetic_validation": "passed",
+    "canonical_metadata_preview": "generated_without_results",
+    "independent_review": "pending",
+    "receiving_ci": "not_run",
+    "protected_integration": "not_performed",
+    "pages_configuration": "unchanged",
+    "publication": "not_deployed",
+    "scientific_qualification": "not_assessed"
+  },
+  "receiving_requirements": [
+    "Independent review and receiving CI on the exact integrated candidate",
+    "Protected integration",
+    "Configure Pages source and github-pages environment for protected main",
+    "Trusted-main workflow execution and independent public receipt/file readback before operational claim"
+  ]
+}

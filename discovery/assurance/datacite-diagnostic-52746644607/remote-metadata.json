@@ -1,0 +1,121 @@
+{
+  "record_type": "selected_fields_from_independent_remote_metadata_reads",
+  "artifact": {
+    "id": 18238479886,
+    "name": "source-census-52746644607-1",
+    "size_in_bytes": 17050,
+    "url": "https://api.github.com/repos/edithatogo/physiology-medallion/actions/artifacts/18238479886",
+    "archive_download_url": "https://api.github.com/repos/edithatogo/physiology-medallion/actions/artifacts/18238479886/zip",
+    "expired": false,
+    "created_at": "2026-12-30T12:24:56Z",
+    "expires_at": "2027-01-13T12:24:55Z",
+    "updated_at": "2026-12-30T12:24:56Z",
+    "digest": "sha256:425392e6b08c592a8f8386a35d0357a7afdc16280b824ef29af493f922ee7833",
+    "workflow_run": {
+      "id": 52746644607,
+      "repository_id": 1517958168,
+      "head_repository_id": 1517958168,
+      "head_branch": "main",
+      "head_sha": "8cd55fc30834c3a49b0ada436793eca26ea48bf2"
+    }
+  },
+  "run": {
+    "id": 52746644607,
+    "run_attempt": 1,
+    "head_sha": "8cd55fc30834c3a49b0ada436793eca26ea48bf2",
+    "status": "completed",
+    "conclusion": "failure",
+    "path": ".github/workflows/source-census.yml",
+    "event": "workflow_dispatch"
+  },
+  "release": {
+    "id": 503898286,
+    "tag_name": "census-run-52746644607-attempt-1",
+    "immutable": false,
+    "draft": false,
+    "url": "https://github.com/edithatogo/physiology-medallion/releases/tag/census-run-52746644607-attempt-1",
+    "assets": [
+      {
+        "id": 971564005,
+        "name": "preservation-receipt.json",
+        "size": 1300,
+        "digest": "sha256:1e509c09b7babda19005df57dc4eb2973e6e8e85a6239b77f360e6b3734e8dcb"
+      },
+      {
+        "id": 971563838,
+        "name": "source-census.zip",
+        "size": 16936,
+        "digest": "sha256:b9e3b27b668998915d5cfc7115df8564e0271b802d09c301c40ba0de40f519ad"
+      },
+      {
+        "id": 971563839,
+        "name": "source-census.zip.sha256",
+        "size": 84,
+        "digest": "sha256:3179fac530e89b388f61fea6d08308c779458e0c9edba7a72d60fc2d15089cf4"
+      }
+    ]
+  },
+  "hugging_face_listing": {
+    "repo": {
+      "kind": "dataset",
+      "id": "edithatogo/physiology-medallion",
+      "uri": "hf://datasets/edithatogo/physiology-medallion",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion"
+    },
+    "revision": "35a693e46ae13d62764e27045ec5070b5e634499",
+    "path": "discovery/runs/52746644607/attempt-1",
+    "items": [
+      {
+        "kind": "file",
+        "id": "discovery/runs/52746644607/attempt-1/README.md",
+        "uri": "hf://datasets/edithatogo/physiology-medallion@35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/README.md",
+        "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/README.md",
+        "path": "discovery/runs/52746644607/attempt-1/README.md",
+        "size": 791,
+        "lfs": false,
+        "oid": "51af8193af6e4cb7fc2cc95551e804204ccef07d",
+        "lastCommit": {
+          "id": "35a693e46ae13d62764e27045ec5070b5e634499",
+          "title": "Preserve original bounded DataCite diagnostic and negative results",
+          "createdAt": "2026-12-30T12:40:30.000Z"
+        }
+      },
+      {
+        "kind": "file",
+        "id": "discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip",
+        "uri": "hf://datasets/edithatogo/physiology-medallion@35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip",
+        "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip",
+        "path": "discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip",
+        "size": 17050,
+        "lfs": true,
+        "xet": true,
+        "oid": "7ddfc1375c6b15c44f6dc9b5bb45a9d66a96f3c6",
+        "lastCommit": {
+          "id": "35a693e46ae13d62764e27045ec5070b5e634499",
+          "title": "Preserve original bounded DataCite diagnostic and negative results",
+          "createdAt": "2026-12-30T12:40:30.000Z"
+        }
+      },
+      {
+        "kind": "file",
+        "id": "discovery/runs/52746644607/attempt-1/preservation-manifest.json",
+        "uri": "hf://datasets/edithatogo/physiology-medallion@35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/preservation-manifest.json",
+        "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/preservation-manifest.json",
+        "path": "discovery/runs/52746644607/attempt-1/preservation-manifest.json",
+        "size": 2578,
+        "lfs": false,
+        "oid": "56ab90aef31c15517111a551159ef46d05cc8cde",
+        "lastCommit": {
+          "id": "35a693e46ae13d62764e27045ec5070b5e634499",
+          "title": "Preserve original bounded DataCite diagnostic and negative results",
+          "createdAt": "2026-12-30T12:40:30.000Z"
+        }
+      }
+    ],
+    "returnedCount": 3,
+    "nextCursor": null,
+    "completeness": {
+      "hasMore": false
+    }
+  }
+}

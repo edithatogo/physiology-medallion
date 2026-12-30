@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "repository": "edithatogo/physiology-medallion",
+  "revision": "056a039f4be2a2c71fc4791e222904b55d057015",
+  "returned_entries": 41,
+  "complete": true,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 2684,
+      "git_oid": "174e6fbb88f1337d2039042383455f58df781bc2",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/.gitattributes"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1954,
+      "git_oid": "445eb469c0ab47f0717b0dbf9010a04b008967a5",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/README.md"
+    },
+    {
+      "path": "bronze/cora-vitalsense120/1.3/README.txt",
+      "bytes": 8486,
+      "git_oid": "53b85710957a18ba65eb01f80d7bf588bf6f5515",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/bronze/cora-vitalsense120/1.3/README.txt"
+    },
+    {
+      "path": "bronze/cora-vitalsense120/1.3/Subject Information.xlsx",
+      "bytes": 35069,
+      "git_oid": "59f202629d99e550962c0ed8e78f8425762907e7",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/bronze/cora-vitalsense120/1.3/Subject%20Information.xlsx"
+    },
+    {
+      "path": "bronze/cora-vitalsense120/1.3/VS01/VS01_Apnea.mat",
+      "bytes": 421073,
+      "git_oid": "268737b39861e8188f48c4f1791a0dd771d62179",
+      "lfs": true,
+      "xet": true,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/bronze/cora-vitalsense120/1.3/VS01/VS01_Apnea.mat"
+    },
+    {
+      "path": "bronze/cora-vitalsense120/1.3/VS01/VS01_Apnea_Mindray.mat",
+      "bytes": 232688,
+      "git_oid": "9124de6033dff45c6bd2a63570a6c88809073a59",
+      "lfs": true,
+      "xet": true,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/bronze/cora-vitalsense120/1.3/VS01/VS01_Apnea_Mindray.mat"
+    },
+    {
+      "path": "discovery/runs/52740074289/attempt-1/README.md",
+      "bytes": 942,
+      "git_oid": "ddda3bd93be5d01c7a24f94188ed58b650a9639d",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/discovery/runs/52740074289/attempt-1/README.md"
+    },
+    {
+      "path": "discovery/runs/52740074289/attempt-1/archive-manifest.json",
+      "bytes": 1153,
+      "git_oid": "4c26bce9efbba6029476f83cfa3d60875d072125",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/discovery/runs/52740074289/attempt-1/archive-manifest.json"
+    },
+    {
+      "path": "discovery/runs/52740074289/attempt-1/preservation-receipt.json",
+      "bytes": 1301,
+      "git_oid": "7e0ceff860a9b520289ce0d9abba978920abccc4",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/discovery/runs/52740074289/attempt-1/preservation-receipt.json"
+    },
+    {
+      "path": "discovery/runs/52740074289/attempt-1/source-census.zip",
+      "bytes": 285994,
+      "git_oid": "a1140c08a98240e089b158275baf839698154090",
+      "lfs": true,
+      "xet": true,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/discovery/runs/52740074289/attempt-1/source-census.zip"
+    },
+    {
+      "path": "discovery/runs/52740074289/attempt-1/source-census.zip.sha256",
+      "bytes": 84,
+      "git_oid": "ef59f60395b08c88f77c4adc50d9ebd2edb398a2",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/discovery/runs/52740074289/attempt-1/source-census.zip.sha256"
+    },
+    {
+      "path": "discovery/runs/52746644607/attempt-1/README.md",
+      "bytes": 791,
+      "git_oid": "51af8193af6e4cb7fc2cc95551e804204ccef07d",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/discovery/runs/52746644607/attempt-1/README.md"
+    },
+    {
+      "path": "discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip",
+      "bytes": 17050,
+      "git_oid": "7ddfc1375c6b15c44f6dc9b5bb45a9d66a96f3c6",
+      "lfs": true,
+      "xet": true,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip"
+    },
+    {
+      "path": "discovery/runs/52746644607/attempt-1/preservation-manifest.json",
+      "bytes": 2578,
+      "git_oid": "56ab90aef31c15517111a551159ef46d05cc8cde",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/discovery/runs/52746644607/attempt-1/preservation-manifest.json"
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52740064312-attempt-1/bidmc-failed-run-52740064312.zip",
+      "bytes": 75407,
+      "git_oid": "09f366bacdf44cb4e4f4a39782418d05a865412a",
+      "lfs": true,
+      "xet": true,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52740064312-attempt-1/bidmc-failed-run-52740064312.zip"
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52740064312-attempt-1/preservation-manifest.json",
+      "bytes": 632,
+      "git_oid": "b5c3bbfec393ba4538cfda54142c78a0ed37c5b5",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52740064312-attempt-1/preservation-manifest.json"
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52740064312-attempt-1/replay-completeness-addendum.json",
+      "bytes": 1466,
+      "git_oid": "220c6913220e970a05f095a0e7ee9126734c4ecc",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52740064312-attempt-1/replay-completeness-addendum.json"
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52747252860-attempt-1/README.md",
+      "bytes": 804,
+      "git_oid": "44dc4058f4e14f4100b1dcc6838b6ebcf23ea32e",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52747252860-attempt-1/README.md"
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52747252860-attempt-1/bidmc-failed-run-52747252860.zip",
+      "bytes": 76477,
+      "git_oid": "9e1e8aecee0834ed83e2dd7a040e7ff607b7523b",
+      "lfs": true,
+      "xet": true,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52747252860-attempt-1/bidmc-failed-run-52747252860.zip"
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52747252860-attempt-1/preservation-manifest.json",
+      "bytes": 1720,
+      "git_oid": "cb8e7cb3aed386a4195d1c881d0f98c4f439a559",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52747252860-attempt-1/preservation-manifest.json"
+    },
+    {
+      "path": "research/bidmc-rates-v1/runs/52740064312/attempt-1/original-artifact.zip",
+      "bytes": 75407,
+      "git_oid": "09f366bacdf44cb4e4f4a39782418d05a865412a",
+      "lfs": true,
+      "xet": true,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/research/bidmc-rates-v1/runs/52740064312/attempt-1/original-artifact.zip"
+    },
+    {
+      "path": "research/bidmc-rates-v1/runs/52740064312/attempt-1/preservation-manifest.json",
+      "bytes": 882,
+      "git_oid": "bb05a5c39dd6dae3124cd654436e0f08e8f7f05e",
+      "lfs": false,
+      "xet": false,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/research/bidmc-rates-v1/runs/52740064312/attempt-1/preservation-manifest.json"
+    }
+  ],
+  "bronze_commits": [
+    {
+      "path": "bronze/cora-vitalsense120/1.3/README.txt",
+      "last_commit": {
+        "id": "4fb5244a3fc97411b56849772368266dbb048d56",
+        "title": "Preserve verified CORA120 1.3 original objects (batch 1 of 49)",
+        "createdAt": "2026-12-30T12:13:54.000Z"
+      }
+    },
+    {
+      "path": "bronze/cora-vitalsense120/1.3/Subject Information.xlsx",
+      "last_commit": {
+        "id": "4fb5244a3fc97411b56849772368266dbb048d56",
+        "title": "Preserve verified CORA120 1.3 original objects (batch 1 of 49)",
+        "createdAt": "2026-12-30T12:13:54.000Z"
+      }
+    },
+    {
+      "path": "bronze/cora-vitalsense120/1.3/VS01/VS01_Apnea.mat",
+      "last_commit": {
+        "id": "4fb5244a3fc97411b56849772368266dbb048d56",
+        "title": "Preserve verified CORA120 1.3 original objects (batch 1 of 49)",
+        "createdAt": "2026-12-30T12:13:54.000Z"
+      }
+    },
+    {
+      "path": "bronze/cora-vitalsense120/1.3/VS01/VS01_Apnea_Mindray.mat",
+      "last_commit": {
+        "id": "4fb5244a3fc97411b56849772368266dbb048d56",
+        "title": "Preserve verified CORA120 1.3 original objects (batch 1 of 49)",
+        "createdAt": "2026-12-30T12:13:54.000Z"
+      }
+    }
+  ],
+  "metadata_receipts": [
+    {
+      "path": "research/bidmc-rates-v1/runs/52740064312/attempt-1/preservation-manifest.json",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/research/bidmc-rates-v1/runs/52740064312/attempt-1/preservation-manifest.json",
+      "bytes": 882,
+      "truncated": false,
+      "content": "{\n  \"schema_version\": 1,\n  \"scope\": \"Original failed GitHub Actions attempt; source acquisition failed before physiological analysis\",\n  \"source_repository\": \"https://github.com/edithatogo/physiology-medallion\",\n  \"source_revision\": \"36c643f254608abc9daac1ea901b36a2dc9e5916\",\n  \"run_url\": \"https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312/attempts/1\",\n  \"artifact_id\": 18237346150,\n  \"original_artifact_bytes\": 75407,\n  \"original_artifact_sha256\": \"3d18dcfc202136fc72591274d10975e0acaa453c7d47769d40306af0874ffaed\",\n  \"execution_status\": \"failed\",\n  \"failure_stage\": \"acquisition\",\n  \"records_processed\": 0,\n  \"scientific_status\": \"not_assessed\",\n  \"rights\": \"Public source metadata, original Apache-2.0 project code/configuration and released source attribution; no physiological waveforms in this failed attempt\",\n  \"independent_readback\": \"pending\"\n}\n"
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52740064312-attempt-1/preservation-manifest.json",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52740064312-attempt-1/preservation-manifest.json",
+      "bytes": 632,
+      "truncated": false,
+      "content": "{\n  \"schema_version\": 1,\n  \"scope\": \"Original failed execution evidence, no physiological source payloads\",\n  \"github_run_url\": \"https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312\",\n  \"artifact_id\": 18237346150,\n  \"archive_sha256\": \"3d18dcfc202136fc72591274d10975e0acaa453c7d47769d40306af0874ffaed\",\n  \"archive_bytes\": 75407,\n  \"execution_status\": \"failed\",\n  \"source_revision\": \"36c643f254608abc9daac1ea901b36a2dc9e5916\",\n  \"failure\": {\n    \"message\": \"HTTP Error 502: Bad Gateway\",\n    \"stage\": \"acquisition\",\n    \"type\": \"HTTPError\"\n  },\n  \"records_processed\": 0,\n  \"scientific_status\": \"not_assessed\"\n}\n"
+    },
+    {
+      "path": "receiving/original-failures/bidmc-52740064312-attempt-1/replay-completeness-addendum.json",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52740064312-attempt-1/replay-completeness-addendum.json",
+      "bytes": 1466,
+      "truncated": false,
+      "content": "{\n  \"schema_version\": 1,\n  \"record_type\": \"append_only_original_artifact_replay_completeness_addendum\",\n  \"observed_at_utc\": \"2026-12-30T12:04:31.433198+00:00\",\n  \"source_revision\": \"36c643f254608abc9daac1ea901b36a2dc9e5916\",\n  \"workflow_run\": \"https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312\",\n  \"artifact_id\": 18237346150,\n  \"original_zip_sha256\": \"3d18dcfc202136fc72591274d10975e0acaa453c7d47769d40306af0874ffaed\",\n  \"original_zip_byte_preservation\": \"verified\",\n  \"original_zip_replay_inventory\": \"incomplete\",\n  \"listed_entries\": 18,\n  \"present_and_hash_verified\": 17,\n  \"missing_entries\": [\n    {\n      \"path\": \"frozen/.python-version\",\n      \"sha256\": \"a05e0074505ce29f25abf3aebe4f7218d28e98411822f199e3272740be4e363c\",\n      \"size_bytes\": 8\n    }\n  ],\n  \"mismatched_entries\": [],\n  \"cause\": \"The original upload-artifact step omitted include-hidden-files, whose default excluded frozen/.python-version.\",\n  \"source_execution_status\": \"failed_during_acquisition_HTTP_502\",\n  \"comparison_rows\": 0,\n  \"scientific_qualification\": \"not_assessed\",\n  \"repair_status\": \"new_candidate_pending_review_and_hosted_execution\",\n  \"independent_review_sha256\": \"9e511e853125fc96d1e8acd54db7dfc679bc6eba08796e25897fbad6a9732671\",\n  \"original_zip_modified\": false,\n  \"required_new_evidence\": \"A fresh hosted artifact with all declared inventory entries present and hash verified. Do not reconstruct or relabel the original artifact as complete.\"\n}\n"
+    },
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/056a039f4be2a2c71fc4791e222904b55d057015/README.md",
+      "bytes": 1954,
+      "truncated": false,
+      "content": "---\nlicense: other\nlicense_name: source-specific\nlicense_link: https://huggingface.co/datasets/edithatogo/physiology-medallion/blob/main/README.md\nlanguage:\n- en\ntags:\n- physiology\n- contactless-sensing\n- medallion\n- research-only\n---\n# Physiological medallion research archive\n\nCanonical archive for [edithatogo/physiology-medallion](https://github.com/edithatogo/physiology-medallion). This repository preserves eligible public source objects and original GitHub Actions research receipts at immutable revisions.\n\n## Current state\n\nArchive created; no physiological source objects or experiment results have yet been received. A later archive receipt must identify exact paths, byte counts, SHA-256 digests and immutable revision, with independent remote readback. This dataset card is not a preservation receipt.\n\n## Rights\n\nRights remain source-specific. BIDMC 1.0.0 is distributed under Open Data Commons Attribution 1.0 with its original source notices, DOI [10.13026/C2208R](https://doi.org/10.13026/C2208R). CORA VitalSense120 1.3 declares CC0-1.0, DOI [10.34810/data2962](https://doi.org/10.34810/data2962). Original source licences and documentation must accompany preserved objects. Modified files use distinct derived names and explicit transformation lineage. Repository software is Apache-2.0; that licence does not relabel source datasets.\n\n## Scientific scope\n\nResearch only. Clinical reference-only recordings, healthy-volunteer contactless recordings and genuine simultaneous pairings remain distinct. Acquired, analysed, reviewed, preserved and scientifically qualified are separate states. No clinical efficacy, regulatory clearance, validated biomarker, calibrated uncertainty or prospective patient-recording authority is asserted.\n\nAll substantive research analyses execute in GitHub Actions. Preservation transfers may use the existing authorised connector. Expiring Actions artifacts alone do not establish durable preservation.\n"
+    }
+  ]
+}

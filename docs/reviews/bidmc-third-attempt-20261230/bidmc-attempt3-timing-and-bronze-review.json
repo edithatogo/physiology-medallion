@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "review_id": "bidmc-attempt3-timing-and-bronze-review",
+  "reviewed_at_utc": "2026-12-30T13:16:17.110545+00:00",
+  "reviewer_role": "independent_scientific_review_agent",
+  "scope": "Read-only primary source/documentation/code, metadata/inventory and limited documentation-member review. No physiological parsing/calculation, code change, gate relaxation or publication.",
+  "attempt": {
+    "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52751104684/attempts/1",
+    "run_id": 52751104684,
+    "attempt": 1,
+    "source_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+    "archive_bytes": 39722456,
+    "archive_sha256_root_verified": "9b8e37f1ab66b4e5471e9c850f151e3649733934a6635bf843a15f6920d38bc8",
+    "source_objects": 218,
+    "source_bytes": 153419014,
+    "records_processed": 0,
+    "comparison_rows": 0,
+    "failure_stage": "silver_and_gold",
+    "failure_message": "waveform timestamps must be strictly increasing"
+  },
+  "observed_limits": [
+    "The current failure establishes at least one non-increasing parsed adjacent timestamp in the first record; it does not identify duplicate count, lexical rounding, missing samples or physiological harm.",
+    "All 237 inventory paths are present with matching central-directory sizes; no Silver/Gold members are listed. README, LICENSE and frozen/.python-version were independently hash checked. No waveform, annotation or fixed-participant member was opened or rehashed.",
+    "Original ZIP hash verification is attributed to root; this review did not independently hash or stream the complete ZIP."
+  ],
+  "pinned_source_exporter": {
+    "repository": "peterhcharlton/RRest",
+    "commit": "f5022e7029c5b6d6b8159b665dccc2c8f267976e",
+    "path": "RRest_v3.0/Data_Import_Scripts/BIDMC_data_importer.m",
+    "url": "https://github.com/peterhcharlton/RRest/blob/f5022e7029c5b6d6b8159b665dccc2c8f267976e/RRest_v3.0/Data_Import_Scripts/BIDMC_data_importer.m",
+    "git_blob_sha1": "e26fe4625adc19262dee96332b6035799403f736",
+    "bytes": 133855,
+    "sha256": "80ab0f595dfbb7c569a13354a61e6d066bf3c93803365a68272cc184502399f8",
+    "pinned_connector_and_raw_readback_match": true,
+    "source_code_executed": false,
+    "historical_release_build_identity_proven": false
+  },
+  "primary_sources": [
+    {
+      "id": "S1",
+      "url": "https://physionet.org/content/bidmc/1.0.0/",
+      "scope": "Open-access version, source modality and sampling-rate descriptions"
+    },
+    {
+      "id": "S2",
+      "url": "https://physionet.org/content/bidmc/1.0.0/README",
+      "sha256_of_original_member": "866f7ea4c3eca75e748620782752dc9e19aabc1a33f790dc962abc74a6f15456",
+      "scope": "Source and format descriptions; annotation sample origin not specified"
+    },
+    {
+      "id": "S3",
+      "url": "https://physionet.org/content/bidmc/1.0.0/LICENSE",
+      "sha256_of_original_member": "76576a17b505dce71773415a18e965982bc8c0c9a60da71f1adb9df7644332a0",
+      "scope": "Extraction/export history and legacy content-copying policy link"
+    },
+    {
+      "id": "S4",
+      "url": "https://physionet.org/content/bidmc/view-license/1.0.0/",
+      "scope": "ODC-By1.0 sections2.4,3.1,4.2 and4.4; distinct individual-content/privacy rights"
+    },
+    {
+      "id": "S5",
+      "url": "https://archive.physionet.org/copying.shtml#data",
+      "scope": "Original-copy permission, attribution and modified-file notices"
+    },
+    {
+      "id": "S6",
+      "url": "https://peterhcharlton.github.io/RRest/bidmc_dataset.html",
+      "scope": "Primary author link to reproduction script"
+    },
+    {
+      "id": "S7",
+      "url": "https://github.com/peterhcharlton/RRest/blob/f5022e7029c5b6d6b8159b665dccc2c8f267976e/RRest_v3.0/Data_Import_Scripts/BIDMC_data_importer.m",
+      "scope": "Waveform times taken from the ECG time vector with channel-equality checks; dlmwrite append without explicit precision; numeric times rounded upstream. Published reproduction code is not an authenticated release-build receipt."
+    },
+    {
+      "id": "S8",
+      "url": "https://www.mathworks.com/help/matlab/ref/dlmwrite.html",
+      "scope": "Current official documentation specifies default precision5 as significant digits; historical execution environment not established"
+    }
+  ],
+  "timing_verdict": "Keep current analytical hold. A source-specific labelled nominal-grid adapter is defensible only after the stated evidence gates; current failure alone does not qualify it.",
+  "timing_qualification_gates": [
+    {
+      "id": "TIME-Q01",
+      "gate": "Frozen source and definition identity",
+      "acceptance": "Bind every diagnostic to the verified BIDMC 1.0.0 source object hashes, current input/admission hashes, source code and Actions run/attempt. Preserve the failed attempt unchanged. Any source adapter requires a new immutable experiment definition before rates are evaluated.",
+      "status": "source_identity_supported; adapter_definition_not_frozen"
+    },
+    {
+      "id": "TIME-Q02",
+      "gate": "Every-record lexical and ordering diagnostic",
+      "acceptance": "In Actions inspect only original time tokens and permitted fixed metadata first: headers/row width, row count, finite/nonnegative timestamps, exact-decimal token precision, equal/backward increments, sample-index correspondence, start/end support and discrepancies for every waveform and numeric file. Retain bounded failing-row evidence and per-record outcomes; do not silently sort, deduplicate, interpolate, stretch or drop rows.",
+      "status": "not_yet_reviewed"
+    },
+    {
+      "id": "TIME-Q03",
+      "gate": "Predeclared export-format compatibility",
+      "acceptance": "Test one source-supported, versioned significant-digit formatting/rounding rule against the nominal 125 Hz ordered sample coordinate for every row; require zero unexplained mismatches. Pin exporter evidence and formatter numerical semantics, distinguishing MATLAB-version assumptions. No tolerance fitted to vital-sign errors or separate best-fit rule for each record. Reject backward times, unexplained jumps/count mismatches, nonfinite values and alternative sampling metadata.",
+      "status": "primary_exporter_supports_candidate_five_significant_digit_hypothesis; not_established_for_released_time_columns"
+    },
+    {
+      "id": "TIME-Q04",
+      "gate": "Sample order, completeness and support",
+      "acceptance": "Reconcile source nominal rate, row order and counts with the release documentation and exporter; use independently sourced WFDB/header metadata where needed under its own acquisition scope. Printed-time compatibility alone cannot exclude a dropped/duplicated row or reorder inside a quantization bucket, nor prove physical clock accuracy. Keep these structural limits explicit and hold contradictory records. Preserve any inclusive endpoint sample; a 60,001-sample 125 Hz coordinate spans 480 s between endpoints, and the existing half-open windows exclude only the endpoint.",
+      "status": "needs_Actions_evidence_and_bounded_structural_adjudication"
+    },
+    {
+      "id": "TIME-Q05",
+      "gate": "Two explicit time representations",
+      "acceptance": "Preserve original object bytes, original CSV time tokens or lossless source-column lineage, parsed published seconds and original row index. Add a separately named deterministically_derived sample coordinate using the source nominal rate and explicit origin convention. Bind derivation/version/source hashes and record qualification receipt. Do not overwrite time_s while claiming source_timebase_preserved, or mark the derived coordinate observed. Existing Silver sidecars and schema need an explicit representation contract.",
+      "status": "implementation_required_after_diagnostic"
+    },
+    {
+      "id": "TIME-Q06",
+      "gate": "Uncertainty and cross-clock limits",
+      "acceptance": "Separate conditional print-quantization error, numeric representation error, unverified sampling-rate accuracy/drift, annotation index-origin ambiguity and interdevice/monitor latency. Keep total physical timing uncertainty unknown. Nominal 1/125 s is 8 ms sample spacing, not timing accuracy. Keep numerics on their published 1 Hz source-derived clock, whose exporter also rounds relative times; never infer ECG/PPG/monitor physiological simultaneity from shared labels.",
+      "status": "limits_required"
+    },
+    {
+      "id": "TIME-Q07",
+      "gate": "Endpoint, annotations and causal availability",
+      "acceptance": "Preserve original breath sample labels and both zero-/one-based interpretations until independently established; retain one-sample membership sensitivity at window edges. A source comment about WFDB channel indexing is not proof of breath-index origin. Do not align by measured-rate error or ECG/impedance agreement. Keep 60 s completed-window latency and retrospective within-window filtering explicit. Whole-record timing qualification cannot be advertised as a live prefix-only quality decision.",
+      "status": "existing_scope_must_be_preserved"
+    },
+    {
+      "id": "TIME-Q08",
+      "gate": "Independent implementation and scientific review",
+      "acceptance": "Use explicit synthetic precision-transition, altered/deleted/duplicated row, rollback/reset, gap, count, nonfinite and endpoint tests plus independent numerical representation checks. Obtain hosted per-record QC and an independently reviewed original diagnostic receipt before adapter admission. Distinguish nominal-grid descriptive rate eligibility from clock validation, coupling/arrival-time validity and clinical accuracy; preserve unavailable records in predeclared coverage denominators.",
+      "status": "not_yet_executed_or_qualified"
+    }
+  ],
+  "bronze_verdict": "Conditionally eligible in original-copy rights scope; not yet an admitted exact public archive. Scientific-result qualification need not be a prerequisite to a separately reviewed Bronze preservation disposition.",
+  "bronze_preservation_dispositions": [
+    {
+      "id": "BRONZE-R01",
+      "state": "supported_with_conditions",
+      "assessment": "Primary public release and legacy content-copying terms support preservation of exact BIDMC original released objects with attribution, retained notices and the ODC-By licence or URI. BIDMC CSVs are author-processed released objects, not raw hardware buffers."
+    },
+    {
+      "id": "BRONZE-R02",
+      "state": "separate_gate_required",
+      "assessment": "The exact ZIP also contains frozen definitions, failure receipts and a historical generated site. Zero Silver/Gold payload does not make the entire archive an untouched publisher dataset. Review those non-source metadata objects separately for unintended disclosures and misleading current-state/scientific claims."
+    },
+    {
+      "id": "BRONZE-R03",
+      "state": "canonical_hold_not_overridden",
+      "assessment": "Catalogue publication remains not_admitted and task admission does not explicitly admit this exact full archive. Record a scoped exact-archive Bronze-preservation disposition in the canonical admission mechanism, binding run 52751104684 / attempt 1, ZIP SHA256, inventory and expected source hashes. Keep analytical/scientific-result/model-weight publication unadmitted. This review does not mutate or bypass the existing gate."
+    },
+    {
+      "id": "BRONZE-R04",
+      "state": "privacy_review_needed",
+      "assessment": "An explicit privacy disposition must confirm exact publicly released files only, source pseudonyms and date shifts retained, no attempted reidentification or cross-dataset person linking, no new participant-level derivative/index, and no credentials/private paths or additional personal material in runner/site metadata. ODC-By does not itself grant privacy rights. Source-original metadata must not be silently edited; if an actual restriction is found, withhold the exact archive and separately scope permitted objects."
+    },
+    {
+      "id": "BRONZE-R05",
+      "state": "preservation_verification_pending",
+      "assessment": "Validate original ZIP identity against the historical run/artifact, complete allowed membership and all source object hashes in Actions; do not infer independent native-byte verification from inventory values. Preserve original ZIP unchanged, attach companion attribution/terms/failure-scope metadata, use an immutable eligible destination and independently verify readback. No additional PhysioNet data acquisition or prospective/clinical authority is required solely by these engineering checks."
+    }
+  ],
+  "metadata_inspection_receipt": {
+    "filename": "bidmc-attempt3-metadata-rights-inspection.json",
+    "sha256": "95b0fee6b1232c4e88c5bc7c231e67b38a6ae6bd4374a45bfefa44660921b719",
+    "bytes": 3920
+  },
+  "repository_bindings": {
+    "experiments/bidmc-rates-v1/inputs.json": {
+      "bytes": 83309,
+      "sha256": "d2bcf38570f5866eb30e27b82b01f415ef17a57343ec9ea67e3eb1fbcdd96391"
+    },
+    "experiments/bidmc-rates-v1/admission.json": {
+      "bytes": 1487,
+      "sha256": "f92901b7110a8ea631ccb648b15d76b92923b68f3ba3b33c9fb9fa7f8b74152a"
+    },
+    "experiments/bidmc-rates-v1/protocol.md": {
+      "bytes": 7610,
+      "sha256": "78bcd549a54ba57a709753f8d471fe6a77743ba5603d279c0d0d87ea92fafb09"
+    },
+    "src/physiology_medallion/intake.py": {
+      "bytes": 21423,
+      "sha256": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d"
+    },
+    "src/physiology_medallion/pipeline.py": {
+      "bytes": 35304,
+      "sha256": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184"
+    },
+    "schemas/recording.schema.json": {
+      "bytes": 13066,
+      "sha256": "ca222b2e17b05fb6de027a4a964e2a2e516f84115f8a68cfee91338de6abf879"
+    },
+    "catalogue/sources.json": {
+      "bytes": 228855,
+      "sha256": "38c6f96e9cdaa4818611fbbce7922dd12846f77101749fb317281b323afc76dd"
+    },
+    "AGENTS.md": {
+      "bytes": 1701,
+      "sha256": "d446f75287ad7bca965987ed7c6a384f289deaf3c2624f74ec69721938384425"
+    },
+    "conductor/README.md": {
+      "bytes": 3719,
+      "sha256": "667673a021a5e7ae2cb1cbcec8e9dbe7e3c715c7a7b1d38caa4ca63761da87a3"
+    }
+  },
+  "status": {
+    "diagnostic": "not_reviewed",
+    "adapter_implemented": false,
+    "analytical_admission_changed": false,
+    "publication_admission_changed": false,
+    "scientific_qualification": "not_assessed",
+    "physiological_tests_or_analysis_executed": 0,
+    "source_native_physiological_members_read": 0,
+    "code_executed_from_source": false,
+    "repository_edits": false,
+    "remote_writes": false
+  }
+}
