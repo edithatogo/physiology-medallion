@@ -6,12 +6,17 @@ from __future__ import annotations
 
 import csv
 import hashlib
+from http.client import IncompleteRead
+import json
 import math
 import os
 from pathlib import Path, PurePosixPath
 import re
+import socket
 import tempfile
-from typing import Mapping
+import time
+from typing import Callable, Mapping
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
@@ -30,6 +35,23 @@ class AdmissionError(ValueError):
 
 class IntegrityError(ValueError):
     """A source object or immutable cache entry failed its contract."""
+
+
+class AcquisitionError(RuntimeError):
+    """A source transport failed, with its exact object and attempt retained."""
+
+
+def _transient_transport(error: Exception) -> bool:
+    if isinstance(error, HTTPError):
+        return error.code in {502, 503, 504}
+    if isinstance(error, URLError):
+        error = error.reason
+    return (isinstance(error, (TimeoutError, ConnectionError, IncompleteRead))
+            or isinstance(error, socket.gaierror) and error.errno == socket.EAI_AGAIN)
+
+
+def _log_progress(event: dict) -> None:
+    print(json.dumps(event, allow_nan=False), flush=True)
 
 
 class _NoRedirect(HTTPRedirectHandler):
@@ -137,16 +159,21 @@ def acquire_bidmc_objects(
     max_file_bytes: int = 8_000_000,
     max_total_bytes: int = 250_000_000,
     timeout: float = 60,
+    on_progress: Callable[[dict], None] | None = None,
 ) -> dict[str, Path]:
     """Acquire only approved pinned objects; return original-path to local-path mapping.
 
     Existing cache and original-name entries are rehashed on every invocation.
     Byte budgets apply to requested objects even when already cached. A corrupt
     entry raises rather than being overwritten. Source bytes are never modified.
+    Each download has at most three attempts, retrying transient transport errors
+    only. JSON-safe progress events go to the callback, or stdout if omitted.
+    A verified event means both cache names identify the pinned complete bytes.
     """
     entries = _checked_entries(manifest, admission)
-    if min(max_file_bytes, max_total_bytes) <= 0 or timeout <= 0:
+    if min(max_file_bytes, max_total_bytes) <= 0 or not math.isfinite(timeout) or timeout <= 0:
         raise ValueError("Byte budgets and timeout must be positive")
+    progress = on_progress if on_progress is not None else _log_progress
     cache_dir = Path(cache_dir)
     object_dir = cache_dir / "objects" / "sha256"
     original_dir = cache_dir / "sources" / "physionet-bidmc" / SOURCE_VERSION
@@ -154,32 +181,62 @@ def acquire_bidmc_objects(
     result: dict[str, Path] = {}
     used = 0
     for entry in entries:
+        context = {"dataset_id": DATASET_ID, "path": entry["path"], "url": entry["url"],
+                   "sha256": entry["sha256"], "max_attempts": 3}
+        attempt = 0
         cached = object_dir / entry["sha256"]
-        limit = min(max_file_bytes, max_total_bytes - used)
-        if limit <= 0:
-            raise IntegrityError("Total intake byte budget exhausted")
-        if cached.is_symlink():
-            raise IntegrityError("Content-addressed objects may not be symlinks")
-        if cached.exists():
-            if cached.stat().st_size > limit or _sha256(cached) != entry["sha256"]:
-                raise IntegrityError("Cached object failed size/hash verification")
-        else:
-            _download(entry, cached, limit, timeout)
-        used += cached.stat().st_size
-        original = original_dir / entry["path"]
-        original.parent.mkdir(parents=True, exist_ok=True)
-        if original.is_symlink():
-            raise IntegrityError("Original source paths may not be symlinks")
-        if original.exists():
-            if _sha256(original) != entry["sha256"]:
-                raise IntegrityError("Immutable original-name entry failed hash verification")
-        else:
-            try:
-                os.link(cached, original)
-            except FileExistsError:
+        was_cached = cached.exists()
+        progress({**context, "event": "started", "cached": was_cached})
+        try:
+            limit = min(max_file_bytes, max_total_bytes - used)
+            if limit <= 0:
+                raise IntegrityError("Total intake byte budget exhausted")
+            if cached.is_symlink():
+                raise IntegrityError("Content-addressed objects may not be symlinks")
+            if was_cached:
+                if cached.stat().st_size > limit or _sha256(cached) != entry["sha256"]:
+                    raise IntegrityError("Cached object failed size/hash verification")
+            else:
+                for attempt in range(1, 4):
+                    try:
+                        _download(entry, cached, limit, timeout)
+                        break
+                    except (OSError, IncompleteRead) as exc:
+                        if attempt == 3 or not _transient_transport(exc):
+                            raise AcquisitionError(
+                                f"{entry['path']} failed after {attempt} download attempt(s): "
+                                f"{type(exc).__name__}: {exc}"
+                            ) from exc
+                        delay = 2 ** attempt
+                        progress({**context, "event": "retrying", "attempt": attempt,
+                                  "error_type": type(exc).__name__, "error": str(exc),
+                                  "retry_delay_seconds": delay})
+                        time.sleep(delay)
+            original = original_dir / entry["path"]
+            original.parent.mkdir(parents=True, exist_ok=True)
+            if original.is_symlink():
+                raise IntegrityError("Original source paths may not be symlinks")
+            if original.exists():
                 if _sha256(original) != entry["sha256"]:
-                    raise IntegrityError("Concurrent original-name entry failed verification")
+                    raise IntegrityError("Immutable original-name entry failed hash verification")
+            else:
+                try:
+                    os.link(cached, original)
+                except FileExistsError:
+                    if _sha256(original) != entry["sha256"]:
+                        raise IntegrityError("Concurrent original-name entry failed verification")
+        except Exception as exc:
+            progress({**context, "event": "failed", "attempt": attempt,
+                      "error_type": type(exc).__name__, "error": str(exc),
+                      "verified_objects": len(result), "verified_bytes": used})
+            if isinstance(exc, (AdmissionError, IntegrityError)):
+                raise type(exc)(f"{entry['path']}: {exc}") from exc
+            raise
+        used += cached.stat().st_size
         result[entry["path"]] = original
+        progress({**context, "event": "verified", "attempt": attempt,
+                  "cached": was_cached, "size_bytes": cached.stat().st_size,
+                  "verified_objects": len(result), "verified_bytes": used})
     return result
 
 

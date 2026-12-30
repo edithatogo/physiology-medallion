@@ -1,0 +1,149 @@
+{
+  "schema_version": "physiology.source-evidence-handoff.v1",
+  "handoff_id": "source-census-delta-20261230-v1",
+  "assessed_on": "2026-12-30",
+  "timezone": "Australia/Brisbane",
+  "scope": "Primary-source metadata delta after reconciliation of existing source work; not a completed systematic census or source admission",
+  "baseline": {
+    "repository": "edithatogo/physiology-medallion",
+    "canonical_catalogue_pr": 1,
+    "canonical_catalogue_commit": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+    "canonical_catalogue_path": "catalogue/sources.json",
+    "discovery_pr": 2,
+    "discovery_commit": "b6d1df12715b65b9f9e3b4169ffe7720accbaf8f",
+    "discovery_paths_reviewed": [
+      "discovery/primary-evidence/catalogue-reconciliation.json",
+      "discovery/primary-evidence/additional-sources.json",
+      "discovery/primary-evidence/README.md",
+      "discovery/assurance/source-census-final-review.json"
+    ],
+    "existing_sources_reviewed_by_identity": 42,
+    "baseline_modified": false
+  },
+  "physical_data_objects_acquired": 0,
+  "physiological_analyses_executed": 0,
+  "corrections": [
+    {
+      "source_id": "clinical_radar_24ghz",
+      "superseded_current_claim": "Primary Figshare manifest not retrieved; API returned 403",
+      "new_observation": "Public Figshare API now returned HTTP 200 for article 12186516, identifies version 2, and enumerates four objects with sizes and source-reported MD5 hashes. Preserve earlier 403 receipt as a historical failed attempt.",
+      "version": "10.6084/m9.figshare.12186516.v2",
+      "primary_metadata_file": "figshare-12186516-metadata.json",
+      "metadata_encoding": "JSON parsed from the HTTP response and serialized with indent=2; this file is not the unmodified HTTP body",
+      "expected_objects": [
+        {"file_id": 22515782, "name": "additional_data.xlsx", "size_bytes": 21363, "expected_md5": "1c8c32c92ddb43145c06768d7dc75057", "download_url": "https://ndownloader.figshare.com/files/22515782"},
+        {"file_id": 22515785, "name": "datasets_subject_01_to_10_scidata.zip", "size_bytes": 2090795424, "expected_md5": "1376f77a618611b32eea8e07b4382a55", "download_url": "https://ndownloader.figshare.com/files/22515785"},
+        {"file_id": 22516136, "name": "datasets_subject_11_to_20_scidata.zip", "size_bytes": 1946328412, "expected_md5": "e5444c70740d2192e9d9f856a0af9ee6", "download_url": "https://ndownloader.figshare.com/files/22516136"},
+        {"file_id": 22521941, "name": "datasets_subject_21_to_30_scidata.zip", "size_bytes": 1972962229, "expected_md5": "5ba656b687e594f7811ce20604512fd4", "download_url": "https://ndownloader.figshare.com/files/22521941"}
+      ],
+      "copyright_evidence": {
+        "dataset_license": "CC-BY-4.0",
+        "basis": "Exact-version DOI registrant metadata from DataCite",
+        "url": "https://api.datacite.org/dois/10.6084/m9.figshare.12186516.v2",
+        "local_file": "radar24-datacite.json",
+        "version_landing_url": "https://figshare.com/articles/dataset/A_dataset_of_clinically_recorded_radar_vital_signs_with_synchronised_reference_sensor_signals/12186516/2",
+        "caveat": "Figshare API's license object has null value, name and URL. Do not silently replace this current observation with the DataCite rights assertion. The repository license omission remains documented."
+      },
+      "recommended_update": "Replace unknown version/manifest with exact v2 metadata, retain previous retrieval failure, and record exact-version registered CC-BY license alongside Figshare's null fields. Keep acquisition under source review until the integrator accepts this evidence; actual bytes, internal archive inventory, privacy and task-specific QC remain unverified.",
+      "analysis_admission": "not_admitted",
+      "publication_admission": "not_admitted"
+    }
+  ],
+  "new_metadata_candidates": [
+    {
+      "id": "mendeley-medical-radar-6rp6wrd2pr",
+      "title": "Medical radar signal dataset",
+      "canonical_url": "https://data.mendeley.com/datasets/6rp6wrd2pr/2",
+      "source_version": "2",
+      "identifiers": ["10.17632/6rp6wrd2pr.2", "10.1016/j.dib.2021.107724", "PMCID:PMC8688557"],
+      "participants": 9,
+      "population": "Healthy adults in a physiological laboratory, resting supine; not ICU",
+      "modalities": ["CW_radar_24.25GHz_IQ", "CW_radar_10.525GHz_I", "ECG", "abdominal_respiratory_effort_belt"],
+      "pairing": "Simultaneous acquisition described using one ADC; not independently verified in files",
+      "representation": "Source describes raw LabVIEW LVM and CSV data at 1000 Hz, ten minutes per participant, plus MATLAB analysis code",
+      "released_objects": [
+        {"name": "Data set of radar signal (.csv)", "identity_status": "repository_display_label_only"},
+        {"name": "Data set of radar signal (.lvm)", "identity_status": "repository_display_label_only"},
+        {"name": "MATLAB code", "identity_status": "repository_display_label_only"}
+      ],
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "license": "CC-BY-4.0",
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_dataset_license_verified": true,
+        "verification_basis": "Mendeley exact-version landing page and DataCite exact-version registrant metadata",
+        "redistribution": "CC-BY attribution conditions; separate privacy and source-object review required",
+        "derivative_datasets": "CC-BY attribution and change indication; separate scientific provenance required",
+        "model_training": "No separate training terms located; copyright permission does not establish scientific eligibility or privacy clearance",
+        "model_weight_publication": "not_admitted; separate disclosure and privacy review required",
+        "commercial_use": "not prohibited by CC-BY copyright licence; other rights not adjudicated",
+        "privacy": "Article reports removal of identifying information; physiological reidentification risk and release objects not independently assessed"
+      },
+      "admission": {
+        "metadata": {"status": "not_admitted", "reason": "Verified candidate handoff awaiting canonical integrator"},
+        "acquisition": {"status": "blocked", "reason": "Exact object IDs, sizes, hashes and file-level terms not yet enumerated"},
+        "analysis": {"status": "not_admitted", "reason": "No data acquired, QC or frozen analysis"},
+        "publication": {"status": "not_admitted", "reason": "No source-specific publication assessment"}
+      },
+      "potential_scope": "Independent conventional rate benchmark and paired low-frequency radar comparison after qualified intake",
+      "limitations": ["Nine resting healthy participants do not establish clinical generalisability", "Respiratory belt is an effort reference, not measured airflow or gas exchange", "Within-record sensor comparisons still confound frequency with radar hardware and channel design", "Actual data bytes and timestamps have not been read"],
+      "evidence": [
+        {"url": "https://data.mendeley.com/datasets/6rp6wrd2pr/2", "kind": "primary_repository_web_read", "web_ref": "turn255085703view0"},
+        {"url": "https://data.mendeley.com/datasets/compare/6rp6wrd2pr", "kind": "primary_repository_version_comparison", "web_ref": "turn999933734search0"},
+        {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688557/", "kind": "primary_publication_indexed_read", "web_ref": "turn999933734search3"},
+        {"url": "https://api.datacite.org/dois/10.17632/6rp6wrd2pr.2", "kind": "primary_DOI_registrant_metadata", "local_file": "medical-radar-datacite.json"}
+      ]
+    },
+    {
+      "id": "zenodo-multifrequency-cw-21869774",
+      "title": "Multi-frequency continuous-wave radar dataset for vital signs monitoring across body orientations and subject-radar distances",
+      "canonical_url": "https://doi.org/10.5281/zenodo.21869774",
+      "identifiers": ["10.5281/zenodo.21869774", "10.5281/zenodo.21869775", "10.5281/zenodo.21886844", "10.5281/zenodo.23055388", "10.1038/s41597-026-08619-9"],
+      "source_version": "Concept DOI lists three version DOIs; 23055388 is one verified version, not independently confirmed latest",
+      "participants": 20,
+      "population": "Individual participants in controlled orientation/distance protocol; illness and age details not established in sources reviewed",
+      "modalities": ["CW_radar_2.4GHz", "CW_radar_5.8GHz", "CW_radar_24GHz", "wearable_respiratory_reference_unspecified_semantics"],
+      "pairing": "Radar and respiratory reference synchronization is source-described; whether all three frequencies were acquired simultaneously remains unverified",
+      "representation": "Raw radar signal release claimed in publication; actual released objects not enumerated",
+      "released_objects": [],
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "license": "CC-BY-4.0 in concept and exact version DOI registrations",
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_dataset_license_verified": true,
+        "verification_basis": "DataCite registrant metadata for version DOI 10.5281/zenodo.23055388; native repository API returned 403",
+        "redistribution": "CC-BY attribution conditions; native objects and privacy review required",
+        "derivative_datasets": "CC-BY attribution and change indication; no derivatives admitted",
+        "model_training": "No separate training terms located; scientific/privacy eligibility not established",
+        "model_weight_publication": "not_admitted; separate disclosure and privacy review required",
+        "commercial_use": "not prohibited by CC-BY copyright licence; other rights not adjudicated",
+        "privacy": "Participant structure, demographics, release objects and consent scope require primary release audit"
+      },
+      "admission": {
+        "metadata": {"status": "not_admitted", "reason": "Verified candidate handoff awaiting canonical integrator"},
+        "acquisition": {"status": "blocked", "reason": "Exact native release version, object manifest and reference semantics unverified"},
+        "analysis": {"status": "not_admitted", "reason": "No data acquired or task-specific QC"},
+        "publication": {"status": "not_admitted", "reason": "Source-specific review incomplete"}
+      },
+      "potential_scope": "Controlled acquisition-geometry and cross-device respiratory reliability after source verification",
+      "limitations": ["Dataset concept DOI must not be used as an immutable byte identity", "Do not infer simultaneous multi-frequency pairing", "Do not interpret hardware/frequency contrasts as isolated causal frequency effects", "No critically ill cohort verified"],
+      "evidence": [
+        {"url": "https://www.nature.com/articles/s41597-026-08619-9", "kind": "primary_publication_indexed_read", "web_ref": "turn255085703search0"},
+        {"url": "https://vbn.aau.dk/en/datasets/multi-frequency-continuous-wave-radar-dataset-for-vital-signs-mon-3/", "kind": "primary_institutional_record", "web_ref": "turn255085703search1"},
+        {"url": "https://api.datacite.org/dois/10.5281/zenodo.21869774", "kind": "primary_DOI_registrant_metadata", "local_file": "multifrequency-datacite.json"},
+        {"url": "https://api.datacite.org/dois/10.5281/zenodo.23055388", "kind": "primary_DOI_registrant_metadata", "local_file": "multifrequency-v3-datacite.json"}
+      ]
+    }
+  ],
+  "integration_instructions": [
+    "Do not create a competing source catalogue or readiness register",
+    "Treat this as an evidence handoff to the owning public-source-discovery work package",
+    "Preserve existing retrieval failures and dispositions as historical receipts",
+    "No source or capability becomes admitted merely because this JSON is valid",
+    "Primary source metadata is not evidence that waveform bytes were acquired or an experiment executed"
+  ],
+  "independent_review": "not_completed_for_this_handoff",
+  "protected_receiving": false
+}

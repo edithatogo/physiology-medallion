@@ -1,0 +1,17 @@
+{
+  "implementation": "CPython",
+  "machine": "x86_64",
+  "package_version": "0.1.0",
+  "packages": {
+    "fastjsonschema": "2.21.2",
+    "numpy": "2.3.5",
+    "pyarrow": "25.0.1",
+    "scipy": "1.17.0"
+  },
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "python": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]",
+  "python_executable": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
+  "requirements_lock_sha256": "fb23d9e7285de4f51eef987a7993d7fa3e0de582a1292f3c883eed7546747b55",
+  "runner_image_os": "ubuntu24",
+  "runner_image_version": "20261129.29.1"
+}

@@ -404,6 +404,7 @@
             "deterministically_derived",
             "manually_annotated",
             "model_estimated",
+            "instrument_estimated",
             "simulated",
             "unknown"
           ]

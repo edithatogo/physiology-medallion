@@ -1,0 +1,86 @@
+{
+  "scope": "Pure manifest and stubbed shell checks only; no provider execution",
+  "passed": true,
+  "bindings": [
+    {
+      "path": ".github/workflows/source-census.yml",
+      "sha256": "c17cc49a73d749e97315e7b00fb5d8345cfea8c07c0cb250c24edc2d72fe9fb7",
+      "bytes": 9019
+    },
+    {
+      "path": "discovery/diagnostics/datacite-20261230.json",
+      "sha256": "5a11e8637a2a6ac70bcf0f52e8344d3481c70dacff587cac9027d878e3312ace",
+      "bytes": 7181
+    },
+    {
+      "path": "discovery/diagnostics/README.md",
+      "sha256": "a52d113ba7e3415f435f0c98b83514439d1c60537dd96d4bca48801d1351045f",
+      "bytes": 7485
+    },
+    {
+      "path": "discovery/plan.json",
+      "sha256": "25097254d2e89e89b6791f7de42ee8e1ac41cceef8e13efac79a8c917c255511",
+      "bytes": 18914
+    },
+    {
+      "path": "scripts/source_census.py",
+      "sha256": "80456063fb803df395ff30949ed68df96270bf703e03aba8225c8b1b9a93504d",
+      "bytes": 28965
+    },
+    {
+      "path": "discovery/primary-evidence/mobivital-datacite-metadata.json",
+      "sha256": "9012ade06625add7398ff06fceb37d2ef002b4f736db97c975990eec93c6d512",
+      "bytes": 10852
+    }
+  ],
+  "bash_syntax_exit_code": 0,
+  "shell_argument_cases": [
+    {
+      "plan_path": "discovery/plan.json",
+      "partition": "all",
+      "request_id": "",
+      "exact_arguments_preserved": true
+    },
+    {
+      "plan_path": "discovery/diagnostics/datacite-20261230.json",
+      "partition": "datasets",
+      "request_id": "",
+      "exact_arguments_preserved": true
+    },
+    {
+      "plan_path": "discovery/diagnostics/datacite-20261230.json",
+      "partition": "datasets",
+      "request_id": "datacite.radar",
+      "exact_arguments_preserved": true
+    },
+    {
+      "plan_path": "discovery/diagnostics/datacite-20261230.json",
+      "partition": "datasets",
+      "request_id": "unknown request",
+      "exact_arguments_preserved": true
+    }
+  ],
+  "diagnostic_materialization": "three requests or each exact requested subset",
+  "rejected_selections": [
+    {
+      "partition": "datasets",
+      "request_ids": [
+        "unlisted-request"
+      ],
+      "reason": "Unknown request selection"
+    },
+    {
+      "partition": "references",
+      "request_ids": [],
+      "reason": "Empty request selection"
+    },
+    {
+      "partition": "unknown",
+      "request_ids": [],
+      "reason": "Unknown partition"
+    }
+  ],
+  "wrapper_unchanged": true,
+  "workflow_expression_engine_executed": false,
+  "provider_executed": false
+}

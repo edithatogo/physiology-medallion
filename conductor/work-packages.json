@@ -204,7 +204,11 @@
         "tests/test_benchmark.py",
         "tests/test_report.py",
         "catalogue/",
-        "experiments/"
+        "experiments/",
+        "src/physiology_medallion/pipeline.py",
+        "tests/test_pipeline.py",
+        "docs/reviews/",
+        "scripts/build_site.py"
       ],
       "note": "Integrator coordinates additional explicit paths; no root directory-wide reservation overlaps the assigned intake writer."
     },

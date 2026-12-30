@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "review_id": "source-census-manual-controls-diagnostic-independent-review-20261230",
+  "reviewed_at_utc": "2026-12-30T11:55:23.584177+00:00",
+  "reviewer_role": "independent_agent_reviewer",
+  "reviewer_authored_target_files": false,
+  "verdict": "accepted_for_bounded_manual_diagnostic_and_receiving_CI",
+  "scope": "Narrow review of workflow dispatch/event controls and the separately frozen three-request DataCite diagnostic. No consumer/parser changes, live provider execution or source admission.",
+  "files": [
+    {
+      "path": ".github/workflows/source-census.yml",
+      "sha256": "c17cc49a73d749e97315e7b00fb5d8345cfea8c07c0cb250c24edc2d72fe9fb7",
+      "bytes": 9019
+    },
+    {
+      "path": "discovery/diagnostics/datacite-20261230.json",
+      "sha256": "5a11e8637a2a6ac70bcf0f52e8344d3481c70dacff587cac9027d878e3312ace",
+      "bytes": 7181
+    },
+    {
+      "path": "discovery/diagnostics/README.md",
+      "sha256": "a52d113ba7e3415f435f0c98b83514439d1c60537dd96d4bca48801d1351045f",
+      "bytes": 7485
+    },
+    {
+      "path": "discovery/plan.json",
+      "sha256": "25097254d2e89e89b6791f7de42ee8e1ac41cceef8e13efac79a8c917c255511",
+      "bytes": 18914
+    },
+    {
+      "path": "scripts/source_census.py",
+      "sha256": "80456063fb803df395ff30949ed68df96270bf703e03aba8225c8b1b9a93504d",
+      "bytes": 28965
+    },
+    {
+      "path": "discovery/primary-evidence/mobivital-datacite-metadata.json",
+      "sha256": "9012ade06625add7398ff06fceb37d2ef002b4f736db97c975990eec93c6d512",
+      "bytes": 10852
+    }
+  ],
+  "findings": {
+    "unresolved_blocking": []
+  },
+  "verified_controls": [
+    "Live collection requires the canonical repository and either schedule or workflow_dispatch; push and pull_request events execute contracts only.",
+    "Manual plan selection resolves to one of two explicit repository paths. Partition and optional request selection are passed through environment variables and a quoted Bash argument array.",
+    "The unchanged consumer rejects unknown partitions, unknown exact request identifiers and empty partition selections before provider execution.",
+    "The collection job retains read-only repository permissions. The separate preservation job has contents-write permission and is skipped when collection is skipped.",
+    "Provider revision, resource ceilings, metadata parser and admission guards remain unchanged."
+  ],
+  "diagnostic_review": {
+    "protocol_id": "physiology-datacite-diagnostic-20261230-v1",
+    "requests": [
+      "datacite.control-mobivital",
+      "datacite.radar",
+      "datacite.optical"
+    ],
+    "control_native_query": "prefix:\"10.5281\" AND suffix:\"zenodo.15022885\"",
+    "expected_control_identifier": "doi:10.5281/zenodo.15022885",
+    "control_source_identity": "Preserved DataCite object hash verified; exact DOI, findable state and Dataset type independently checked.",
+    "control_success_requirement": "Exact expected DOI must occur in a successful original export bound to the control request receipt. Empty success, another query, a related DOI or process exit zero is insufficient.",
+    "original_query_identity": "Complete radar and optical request objects are unchanged from the original census plan.",
+    "changed_resources": {
+      "page_size": 5,
+      "max_records_per_query": 5,
+      "max_pages_per_query": 1
+    },
+    "unchanged_resources": [
+      "15-second operation timeout",
+      "30-second per-query total timeout",
+      "one retry",
+      "1000-ms minimum interval",
+      "1500/5000-ms retry delays",
+      "2097152-byte response ceiling",
+      "replay/cache writes disabled"
+    ],
+    "actual_provider_process": "One existing source-collect manifest with three sequential requests; no new process isolation.",
+    "interpretation": "Concurrent resource, query-selection and observation-time changes prevent isolated causal attribution of different outcomes. A successful small page does not qualify omitted records, later pages or census recall.",
+    "control_criterion_automated": false,
+    "actual_control_outcome": "not_executed"
+  },
+  "primary_documentation_independently_read": [
+    {
+      "url": "https://support.datacite.org/docs/queries",
+      "supports": [
+        "prefix and suffix searchable fields",
+        "quoted exact matches",
+        "AND operator"
+      ],
+      "observed_on": "2026-12-30"
+    },
+    {
+      "url": "https://support.datacite.org/docs/api-queries",
+      "supports": [
+        "REST query parameter uses the documented query syntax"
+      ],
+      "observed_on": "2026-12-30"
+    }
+  ],
+  "verification": {
+    "scope": "Pure manifest and stubbed shell checks only; no provider execution",
+    "passed": true,
+    "bindings": [
+      {
+        "path": ".github/workflows/source-census.yml",
+        "sha256": "c17cc49a73d749e97315e7b00fb5d8345cfea8c07c0cb250c24edc2d72fe9fb7",
+        "bytes": 9019
+      },
+      {
+        "path": "discovery/diagnostics/datacite-20261230.json",
+        "sha256": "5a11e8637a2a6ac70bcf0f52e8344d3481c70dacff587cac9027d878e3312ace",
+        "bytes": 7181
+      },
+      {
+        "path": "discovery/diagnostics/README.md",
+        "sha256": "a52d113ba7e3415f435f0c98b83514439d1c60537dd96d4bca48801d1351045f",
+        "bytes": 7485
+      },
+      {
+        "path": "discovery/plan.json",
+        "sha256": "25097254d2e89e89b6791f7de42ee8e1ac41cceef8e13efac79a8c917c255511",
+        "bytes": 18914
+      },
+      {
+        "path": "scripts/source_census.py",
+        "sha256": "80456063fb803df395ff30949ed68df96270bf703e03aba8225c8b1b9a93504d",
+        "bytes": 28965
+      },
+      {
+        "path": "discovery/primary-evidence/mobivital-datacite-metadata.json",
+        "sha256": "9012ade06625add7398ff06fceb37d2ef002b4f736db97c975990eec93c6d512",
+        "bytes": 10852
+      }
+    ],
+    "bash_syntax_exit_code": 0,
+    "shell_argument_cases": [
+      {
+        "plan_path": "discovery/plan.json",
+        "partition": "all",
+        "request_id": "",
+        "exact_arguments_preserved": true
+      },
+      {
+        "plan_path": "discovery/diagnostics/datacite-20261230.json",
+        "partition": "datasets",
+        "request_id": "",
+        "exact_arguments_preserved": true
+      },
+      {
+        "plan_path": "discovery/diagnostics/datacite-20261230.json",
+        "partition": "datasets",
+        "request_id": "datacite.radar",
+        "exact_arguments_preserved": true
+      },
+      {
+        "plan_path": "discovery/diagnostics/datacite-20261230.json",
+        "partition": "datasets",
+        "request_id": "unknown request",
+        "exact_arguments_preserved": true
+      }
+    ],
+    "diagnostic_materialization": "three requests or each exact requested subset",
+    "rejected_selections": [
+      {
+        "partition": "datasets",
+        "request_ids": [
+          "unlisted-request"
+        ],
+        "reason": "Unknown request selection"
+      },
+      {
+        "partition": "references",
+        "request_ids": [],
+        "reason": "Empty request selection"
+      },
+      {
+        "partition": "unknown",
+        "request_ids": [],
+        "reason": "Unknown partition"
+      }
+    ],
+    "wrapper_unchanged": true,
+    "workflow_expression_engine_executed": false,
+    "provider_executed": false
+  },
+  "tests_actually_executed": [
+    {
+      "command": "python census-manual-controls-check.py",
+      "exit_code": 0,
+      "scope": "Bash syntax, four stubbed argument cases, pure plan/materialization checks, three rejected selections and control-source metadata identity; no provider or network execution",
+      "script_sha256": "c88cf1e7b56d6fea3e4800959832448ec1a61b73097470fdfc251a3c3518b53c",
+      "original_output_file": "census-manual-controls-check-output.json",
+      "original_output_sha256": "79de983f0de4afe776e704fe33ffb71b4b639e6a0cf762ec0878eff78651c2ad"
+    }
+  ],
+  "limits": [
+    "GitHub expression evaluation and the revised hosted workflow have not executed in this review. Local checks do not establish receiving CI or protected integration.",
+    "The consumer does not automatically evaluate the positive-control scientific criterion; actual original exports require separate review.",
+    "Metadata validation and preservation do not grant rights to source physiological recordings, model training or publication.",
+    "The original failed attempt and its reviews remain unchanged."
+  ],
+  "receiving_condition": "Integrator verifies these hashes in the committed candidate, observes required CI and uses ordinary protected integration. Manual diagnostic execution must preserve original attempts and retain all partial/failed outcomes."
+}

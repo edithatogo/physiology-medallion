@@ -1,0 +1,1939 @@
+{
+  "schema_version": "0.1.0",
+  "catalogue_version": "2026-12-30.independent-extension-1",
+  "scope": "Targeted extension of existing30-source census;not complete systematic review",
+  "assessed_on": "2026-12-30",
+  "timezone": "Australia/Brisbane",
+  "total_sources": 12,
+  "physical_data_objects_acquired": 0,
+  "scientifically_qualified_sources": 0,
+  "admission_semantics": "Metadata admission and conditional intake do not establish analytical or publication clearance",
+  "sources": [
+    {
+      "id": "physionet-cebsdb",
+      "title": "Combined ECG, breathing and seismocardiograms (CEBS)",
+      "canonical_url": "https://physionet.org/content/cebsdb/1.0.0/",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "ODC-BY-1.0",
+      "participants": 20,
+      "participant_count": 20,
+      "modalities": [
+        "ECG",
+        "thoracic_effort",
+        "seismocardiography"
+      ],
+      "population": "Presumed healthy volunteers, awake and supine",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [
+        {
+          "name": "b001.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b001.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b002.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b002.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b003.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b003.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b004.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b004.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b005.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b005.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b006.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b006.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b007.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b007.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b008.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b008.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b009.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b009.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b010.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b010.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b011.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b011.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b012.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b012.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b013.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b013.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b014.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b014.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b015.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b015.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b016.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b016.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b017.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b017.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b018.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b018.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b019.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b019.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b020.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "b020.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m001.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m001.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m002.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m002.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m003.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m003.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m004.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m004.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m005.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m005.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m006.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m006.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m007.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m007.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m008.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m008.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m009.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m009.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m010.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m010.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m011.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m011.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m012.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m012.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m013.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m013.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m014.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m014.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m015.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m015.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m016.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m016.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m017.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m017.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m018.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m018.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m019.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m019.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m020.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "m020.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p001.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p001.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p002.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p002.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p003.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p003.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p004.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p004.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p005.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p005.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p006.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p006.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p007.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p007.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p008.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p008.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p009.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p009.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p010.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p010.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p011.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p011.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p012.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p012.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p013.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p013.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p014.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p014.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p015.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p015.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p016.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p016.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p017.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p017.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p018.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p018.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p019.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p019.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p020.dat",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        },
+        {
+          "name": "p020.hea",
+          "verification": "primary_RECORDS_txt",
+          "content_acquired": false
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/cebsdb/1.0.0/",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        },
+        {
+          "url": "https://physionet.org/files/cebsdb/1.0.0/README.txt",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "cebsdb-README.txt",
+          "sha256": "074b0845543842d59126f19a1584bf1c1b8db03973a21089a31195e0c4c7a717"
+        },
+        {
+          "url": "https://physionet.org/files/cebsdb/1.0.0/RECORDS.txt",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "cebsdb-RECORDS.txt",
+          "sha256": "93b2a11eb738403f295fe4d47de84c22437446f80d2150ec730e7187ca5762c7"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "ODC-BY-1.0",
+        "primary_dataset_license_verified": true,
+        "primary_terms_verified": true,
+        "license_verification_basis": "primary_repository_terms",
+        "redistribution": "subject_to_attribution_and_source_terms",
+        "derivative_datasets": "subject_to_attribution_and_source_terms",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "not_prohibited_by_listed_license",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "Frozen inventory, bounded Actions intake, checksum verification and privacy gate required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "1.0.0",
+      "identifiers": [
+        "10.13026/C2KW23"
+      ],
+      "recording_count": 60,
+      "pairing": "simultaneous_within_participant_session",
+      "representation": "WFDB: ECG I/II, thoracic piezoresistive band and one SCG channel; 5000 Hz",
+      "participant_grouping": "Group b/m/p records by common numeric participant suffix",
+      "protocol": "5 minute baseline; approximately 50 minute music-listening condition; 5 minute post-condition; no audio acquisition proposed",
+      "eligible_research_tasks": [
+        "mechanical_electrical_timing",
+        "rate_baselines",
+        "coupling"
+      ],
+      "limitations": [
+        "Repeated phases share one split",
+        "Triaxial instrument does not establish three released SCG channels",
+        "No contactless or ICU validation"
+      ]
+    },
+    {
+      "id": "physionet-picsdb",
+      "title": "Preterm Infant Cardio-respiratory Signals",
+      "canonical_url": "https://physionet.org/content/picsdb/1.0.0/",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "ODC-BY-1.0",
+      "participants": 10,
+      "participant_count": 10,
+      "modalities": [
+        "ECG",
+        "respiratory_inductance_plethysmography"
+      ],
+      "population": "Preterm NICU infants breathing room air, post-conceptional age approximately 29 to 34 weeks",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [
+        {
+          "record_prefix": "infant10_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant10_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant1_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant1_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant2_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant2_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant3_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant3_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant4_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant4_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant5_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant5_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant6_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant6_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant7_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant7_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant8_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant8_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant9_ecg",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "record_prefix": "infant9_resp",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/picsdb/1.0.0/",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        },
+        {
+          "url": "https://physionet.org/files/picsdb/1.0.0/RECORDS",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "picsdb-RECORDS",
+          "sha256": "8904842b9b16130b2fe44cb21f81568954ef7286d2236cc4dd816a5b0f57171a"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "ODC-BY-1.0",
+        "primary_dataset_license_verified": true,
+        "primary_terms_verified": true,
+        "license_verification_basis": "primary_repository_terms",
+        "redistribution": "subject_to_attribution_and_source_terms",
+        "derivative_datasets": "subject_to_attribution_and_source_terms",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "not_prohibited_by_listed_license",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "Frozen inventory, bounded Actions intake, checksum verification and privacy gate required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "1.0.0",
+      "identifiers": [
+        "10.13026/C2QQ2M"
+      ],
+      "pairing": "simultaneous_synchronised_start",
+      "representation": "WFDB ECG500Hz except infants1/5 at250Hz; respiration50Hz; algorithmic R-peak annotations",
+      "participant_grouping": "Infant index groups signals, records, annotations and windows",
+      "eligible_research_tasks": [
+        "neonatal_reference_only_reliability",
+        "coupling"
+      ],
+      "limitations": [
+        "Effort is not airflow",
+        "Algorithmic annotations are not adjudicated truth",
+        "Selected room-air cohort, not broad ventilated neonatal validation",
+        "No contactless modality"
+      ]
+    },
+    {
+      "id": "physionet-psg-ipa",
+      "title": "Polysomnographic Inter-scorer Performance Assessment",
+      "canonical_url": "https://physionet.org/content/psg-ipa/1.0.0/",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "CC-BY-4.0",
+      "participants": null,
+      "participant_count": null,
+      "modalities": [
+        "EEG",
+        "EOG",
+        "EMG",
+        "ECG",
+        "nasal_pressure",
+        "thoracic_effort",
+        "abdominal_effort",
+        "SpO2"
+      ],
+      "population": "Adult HMC clinical sleep laboratory;20 selected recordings",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [
+        {
+          "name": "Sleep_stages/PSG/SN1_SleepStages.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Sleep_stages/PSG/SN2_SleepStages.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Sleep_stages/PSG/SN3_SleepStages.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Sleep_stages/PSG/SN4_SleepStages.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Sleep_stages/PSG/SN5_SleepStages.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "EEG_arousals/PSG/SN1_EEGarousals.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "EEG_arousals/PSG/SN2_EEGarousals.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "EEG_arousals/PSG/SN3_EEGarousals.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "EEG_arousals/PSG/SN4_EEGarousals.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "EEG_arousals/PSG/SN5_EEGarousals.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Resp_events/PSG/SN1_Respiration.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Resp_events/PSG/SN2_Respiration.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Resp_events/PSG/SN3_Respiration.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Resp_events/PSG/SN4_Respiration.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Resp_events/PSG/SN5_Respiration.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Limb_movements/PSG/SN1_LimbMovements.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Limb_movements/PSG/SN2_LimbMovements.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Limb_movements/PSG/SN3_LimbMovements.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Limb_movements/PSG/SN4_LimbMovements.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        },
+        {
+          "name": "Limb_movements/PSG/SN5_LimbMovements.edf",
+          "verification": "primary_RECORDS",
+          "content_acquired": false
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/psg-ipa/1.0.0/",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        },
+        {
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/RECORDS",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "psg-ipa-RECORDS",
+          "sha256": "4957da17f9c2dd4a160d6f199ce8dc84128e5184e93811c494c20f56b4348d2a"
+        },
+        {
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/LICENSE.txt",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "psg-ipa-LICENSE.txt",
+          "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_dataset_license_verified": true,
+        "primary_terms_verified": true,
+        "license_verification_basis": "primary_repository_terms",
+        "redistribution": "subject_to_attribution_and_source_terms",
+        "derivative_datasets": "subject_to_attribution_and_source_terms",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "not_prohibited_by_listed_license",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "Frozen inventory, bounded Actions intake, checksum verification and privacy gate required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "1.0.0",
+      "identifiers": [
+        "10.13026/esx0-nw71",
+        "10.1371/journal.pone.0275530"
+      ],
+      "recording_count": 20,
+      "pairing": "simultaneous_within_recording",
+      "representation": "EDF+ physiology and EDF+/CSV annotation; EEG/ECG/nasal-pressure256Hz, effort32Hz, SpO2 4Hz",
+      "participant_grouping": "Verify participant uniqueness;20recordings do not alone prove20independent people",
+      "eligible_research_tasks": [
+        "annotation_uncertainty",
+        "reference_only_sleep_events",
+        "effort_flow_discordance"
+      ],
+      "limitations": [
+        "Five recordings per task, one laboratory",
+        "Separate manual, assisted and automatic scorings",
+        "Twelve scorers are not patient cohorts",
+        "No contactless observations"
+      ]
+    },
+    {
+      "id": "physionet-peep-occlusion",
+      "title": "PEEP and expiratory occlusion breathing dataset",
+      "canonical_url": "https://physionet.org/content/respiratory-dataset/1.0.0/",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "CC-BY-4.0",
+      "participants": 80,
+      "participant_count": 80,
+      "modalities": [
+        "airflow",
+        "airway_pressure",
+        "thoracic_circumference",
+        "abdominal_circumference",
+        "electrical_impedance_tomography"
+      ],
+      "population": "Experimental asthma, smoker, vaper and otherwise healthy groups",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [
+        {
+          "name": "PQ_rawData/",
+          "verification": "directory_listing_only",
+          "content_acquired": false
+        },
+        {
+          "name": "EIT_rawData/",
+          "verification": "directory_listing_only",
+          "content_acquired": false
+        },
+        {
+          "name": "Processed_Dataset/",
+          "verification": "directory_listing_only",
+          "content_acquired": false
+        },
+        {
+          "name": "Code/",
+          "verification": "directory_listing_only",
+          "content_acquired": false
+        },
+        {
+          "name": "README.txt",
+          "verification": "directory_listing_only",
+          "content_acquired": false
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "verification": "directory_listing_only",
+          "content_acquired": false
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/respiratory-dataset/1.0.0/",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_dataset_license_verified": true,
+        "primary_terms_verified": true,
+        "license_verification_basis": "primary_repository_terms",
+        "redistribution": "subject_to_attribution_and_source_terms",
+        "derivative_datasets": "subject_to_attribution_and_source_terms",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "not_prohibited_by_listed_license",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "Frozen inventory, bounded Actions intake, checksum verification and privacy gate required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "1.0.0",
+      "identifiers": [
+        "10.13026/d767-e709"
+      ],
+      "pairing": "simultaneous_within_protocol",
+      "representation": "Raw pressure/flow, EIT and processed products; pressure/flow100Hz",
+      "eligible_research_tasks": [
+        "effort_flow_relationship",
+        "respiratory_observation_models",
+        "controlled_perturbation"
+      ],
+      "limitations": [
+        "Not ICU deterioration data",
+        "Experimental occlusion is not clinical apnoea",
+        "18.3GB source needs partitioned intake",
+        "Distinct pressure, airflow, impedance and circumference semantics"
+      ]
+    },
+    {
+      "id": "pure-rppg",
+      "title": "Pulse Rate Detection Dataset (PURE)",
+      "canonical_url": "https://www.tu-ilmenau.de/neurob/data-sets-code/pulse-rate-detection-dataset-pure",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "Academic access conditions;full licence unverified",
+      "participants": 10,
+      "participant_count": 10,
+      "modalities": [
+        "RGB_video",
+        "PPG",
+        "SpO2"
+      ],
+      "population": "Resting participants under controlled head-motion protocols",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [],
+      "evidence": [
+        {
+          "url": "https://www.tu-ilmenau.de/neurob/data-sets-code/pulse-rate-detection-dataset-pure",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "Academic access conditions;full licence unverified",
+        "primary_dataset_license_verified": false,
+        "primary_terms_verified": false,
+        "license_verification_basis": "unresolved",
+        "redistribution": "not_admitted",
+        "derivative_datasets": "not_admitted",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "unresolved_or_restricted",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "Source access/terms review required; no agreement executed",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "author_distribution_revision_unresolved",
+      "pairing": "simultaneous_within_session",
+      "representation": "60one-minute sequences;RGB640x480 30Hz;finger pulse-oximeter60Hz",
+      "limitations": [
+        "Institutional academic email request required;company requests excluded",
+        "Do not infer redistribution from download eligibility",
+        "No ICU validation"
+      ]
+    },
+    {
+      "id": "ibvp-rgb-thermal",
+      "title": "iBVP RGB and thermal physiological dataset",
+      "canonical_url": "https://github.com/PhysiologicAILab/iBVP-Dataset",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "Academic research EULA;approval required",
+      "participants": 33,
+      "participant_count": 33,
+      "modalities": [
+        "RGB_video",
+        "thermal_video",
+        "ear_PPG"
+      ],
+      "population": "Healthy adults;124three-minute sessions",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [],
+      "evidence": [
+        {
+          "url": "https://github.com/PhysiologicAILab/iBVP-Dataset",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        },
+        {
+          "url": "https://youngjuncho.com/datasets/",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "Academic research EULA;approval required",
+        "primary_dataset_license_verified": false,
+        "primary_terms_verified": false,
+        "license_verification_basis": "unresolved",
+        "redistribution": "not_admitted",
+        "derivative_datasets": "not_admitted",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "unresolved_or_restricted",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "Source access/terms review required; no agreement executed",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "author_distribution_revision_unresolved",
+      "identifiers": [
+        "10.3390/electronics13071334"
+      ],
+      "pairing": "simultaneous_within_session",
+      "representation": "Documented RGB BMP, thermal RAW, processed/downsampled PPG CSV30Hz;manual and generated quality labels",
+      "limitations": [
+        "Academic supervisor-signed EULA and author approval;not executed",
+        "Code licence is not data licence",
+        "SQPhysMD generated quality differs from manual labels",
+        "Identifiable images require privacy review"
+      ]
+    },
+    {
+      "id": "scamps-synthetic",
+      "title": "SCAMPS synthetic physiological videos",
+      "canonical_url": "https://github.com/danmcduff/scampsdataset",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "R-UDA-1.0",
+      "participants": 0,
+      "participant_count": 0,
+      "modalities": [
+        "synthetic_RGB",
+        "synthetic_cardiac_waveform",
+        "synthetic_respiration",
+        "synthetic_masks"
+      ],
+      "population": "Synthetic humans and physiology;no observed cohort",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [],
+      "evidence": [
+        {
+          "url": "https://github.com/danmcduff/scampsdataset",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/danmcduff/scampsdataset/main/LICENSE.txt",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "scamps-LICENSE.txt",
+          "sha256": "4ca5e434d1faf7e964b14e4a2508ae33ef5447ecd84a9a9f6e25767a64498595"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "R-UDA-1.0",
+        "primary_dataset_license_verified": true,
+        "primary_terms_verified": true,
+        "license_verification_basis": "primary_repository_terms",
+        "redistribution": "Conditional attribution and recipient binding to R-UDA",
+        "derivative_datasets": "Conditional under R-UDA",
+        "model_training": "Noncommercial computational research only",
+        "model_weight_publication": "Models are Results;commercial use prohibited;separate publication review required",
+        "commercial_use": "prohibited_for_Data_and_Results",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "Source access/terms review required; no agreement executed",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "licence_snapshot_2026-12-30_data_revision_unresolved",
+      "pairing": "synthetic_relationship",
+      "representation": "2800synthetic videos;1.68million frames;aligned synthetic waveforms",
+      "limitations": [
+        "Noncommercial computational use only",
+        "Commercial restriction extends to Results including trained AI models",
+        "Redistribution binds recipients to R-UDA",
+        "Not clinical validation or a patient-specific digital twin"
+      ]
+    },
+    {
+      "id": "smart-mattress-cover",
+      "title": "Smart Mattress Cover validation dataset",
+      "canonical_url": "https://zenodo.org/records/17176531",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "CC-BY-4.0",
+      "participants": 11,
+      "participant_count": 11,
+      "modalities": [
+        "textile_pressure",
+        "accelerometry",
+        "ECG_reference",
+        "respiration_reference"
+      ],
+      "population": "Validation protocols:HR,breathing,movement in supine,prone,lateral postures",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [
+        {
+          "name": "Dataset.zip",
+          "size_bytes": 308317564,
+          "expected_checksum": "md5:61666728e77cef6dee205cce4f097c14",
+          "download_url": "https://zenodo.org/api/records/17176531/files/Dataset.zip/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "Readme.pdf",
+          "size_bytes": 707134,
+          "expected_checksum": "md5:40367cd239763b5325ba43640ac43d7e",
+          "download_url": "https://zenodo.org/api/records/17176531/files/Readme.pdf/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://zenodo.org/api/records/17176531",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "smcs-zenodo-metadata.json",
+          "sha256": "48d8543bb604bd9cad072c810768dcf399febe57e3107434a6519618eb9c9709"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.17176531",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "smcs-datacite-metadata.json",
+          "sha256": "7a5e704cb6e1aeef934b1849af354361139ff77dc7060af22468b9836e09ca5c"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_dataset_license_verified": true,
+        "primary_terms_verified": true,
+        "license_verification_basis": "primary_repository_terms",
+        "redistribution": "subject_to_attribution_and_source_terms",
+        "derivative_datasets": "subject_to_attribution_and_source_terms",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "not_prohibited_by_listed_license",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "Frozen inventory, bounded Actions intake, checksum verification and privacy gate required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "1.0;Zenodo17176531",
+      "identifiers": [
+        "10.5281/zenodo.17176531",
+        "10.1109/JSEN.2025.3625284"
+      ],
+      "pairing": "simultaneous_within_protocol",
+      "representation": "Sensor/reference CSVs and protocol position files;Shimmer3 unit references;movement labels from protocol",
+      "eligible_research_tasks": [
+        "bed_based_rate_reliability",
+        "posture_shift",
+        "paired_fusion"
+      ],
+      "limitations": [
+        "Parent project COPD aim does not establish COPD cohort",
+        "Respiratory reference semantics and clocks require verification",
+        "No ICU validation"
+      ]
+    },
+    {
+      "id": "mobivital-uwb",
+      "title": "MobiVital UWB respiration dataset",
+      "canonical_url": "https://zenodo.org/records/15022885",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "CC-BY-4.0",
+      "participants": 12,
+      "participant_count": 12,
+      "modalities": [
+        "IR_UWB_radar",
+        "accelerometry",
+        "gyroscopy",
+        "respiratory_belt",
+        "finger_pulse"
+      ],
+      "population": "Laboratory;24hours;handheld and tripod configurations",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [
+        {
+          "name": "handheld.zip",
+          "size_bytes": 3343312817,
+          "expected_checksum": "md5:a5b61c140fa5e7636bc36597a56c0e89",
+          "download_url": "https://zenodo.org/api/records/15022885/files/handheld.zip/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "tripod.zip",
+          "size_bytes": 5700705593,
+          "expected_checksum": "md5:b3fc803d13bd383e44d85ac9efc11e59",
+          "download_url": "https://zenodo.org/api/records/15022885/files/tripod.zip/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://zenodo.org/api/records/15022885",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "mobivital-zenodo-metadata.json",
+          "sha256": "ec90ab57917352521ff72e07fa41b1061edbf6cc1ba70b1984d68c9d5cb12448"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.15022885",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "mobivital-datacite-metadata.json",
+          "sha256": "9012ade06625add7398ff06fceb37d2ef002b4f736db97c975990eec93c6d512"
+        },
+        {
+          "url": "https://github.com/nesl/MobiVital-dataset",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_dataset_license_verified": true,
+        "primary_terms_verified": true,
+        "license_verification_basis": "primary_repository_terms",
+        "redistribution": "subject_to_attribution_and_source_terms",
+        "derivative_datasets": "subject_to_attribution_and_source_terms",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "not_prohibited_by_listed_license",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "Frozen inventory, bounded Actions intake, checksum verification and privacy gate required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "Zenodo15022885;2025-03-18",
+      "identifiers": [
+        "10.5281/zenodo.15022885",
+        "arXiv:2503.11064",
+        "10.1145/3722570.3726878"
+      ],
+      "pairing": "simultaneous_author_synchronised_resampled",
+      "representation": "30s CSV windows,1500samples50Hz;120I+120Q bins,6IMU,respiration and pulse",
+      "participant_grouping": "Source participant and original recording group every released window",
+      "eligible_research_tasks": [
+        "UWB_respiration",
+        "platform_motion_robustness",
+        "signal_quality"
+      ],
+      "limitations": [
+        "Columns7-12 obsolete depth/AprilTag fields;not valid depth",
+        "Pulse is not ECG",
+        "Source resampling loses native clock detail",
+        "No clinical apnoea validation"
+      ]
+    },
+    {
+      "id": "intel-wifi-csi-presence",
+      "title": "Intel Wi-Fi CSI respiratory presence sensing",
+      "canonical_url": "https://zenodo.org/records/20122379",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "CC-BY-4.0",
+      "participants": null,
+      "participant_count": null,
+      "modalities": [
+        "WiFi_CSI"
+      ],
+      "population": "Empty,sitting,walking conditions;participant inventory unresolved",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_20MHz_Empty.csv",
+          "size_bytes": 8927750,
+          "expected_checksum": "md5:232aa8e9230a0bb5d1667bc2ae2b977e",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_20MHz_Empty.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_IFcomputer.csv",
+          "size_bytes": 7498292,
+          "expected_checksum": "md5:73748c951606b181ed95314473ea7b6e",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_IFcomputer.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_160MHz_Empty.csv",
+          "size_bytes": 62056129,
+          "expected_checksum": "md5:1ba8d7b2d1b8ba1c336a3bf7b417c862",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_160MHz_Empty.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSittingOneWalking.csv",
+          "size_bytes": 4231141,
+          "expected_checksum": "md5:e73136f54041106c45a6ec4ddd862847",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_20MHz_OneSittingOneWalking.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_160MHz_OneSitting_IFcomputer.csv",
+          "size_bytes": 29283307,
+          "expected_checksum": "md5:ece8f19b1eda4756ef30946f7878b584",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_160MHz_OneSitting_IFcomputer.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_160MHz_OneSittingOneWalking.csv",
+          "size_bytes": 24652822,
+          "expected_checksum": "md5:8d39e6df102cfb6cdb232fd0fd94ad3b",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_160MHz_OneSittingOneWalking.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_20MHz_Empty_for_WiSENSE26Paper.csv",
+          "size_bytes": 6789165,
+          "expected_checksum": "md5:650c0bf6e0e5dd757fc9b94dba799959",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_20MHz_Empty_for_WiSENSE26Paper.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_IFcomputer_for_WiSENSE26Paper.csv",
+          "size_bytes": 6351840,
+          "expected_checksum": "md5:d579d1d2a59faf5dfcc54a076257a306",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_IFcomputer_for_WiSENSE26Paper.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_for_WiSENSE26Paper.csv",
+          "size_bytes": 10331196,
+          "expected_checksum": "md5:60e8df23e1add1b26fa174c60fd1b1af",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_for_WiSENSE26Paper.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        },
+        {
+          "name": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_OneWalking_for_WiSENSE26Paper.csv",
+          "size_bytes": 4999725,
+          "expected_checksum": "md5:3a7ff34d2cc4d361b5c2eab45d63ee0c",
+          "download_url": "https://zenodo.org/api/records/20122379/files/CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_OneWalking_for_WiSENSE26Paper.csv/content",
+          "verification": "primary_API_manifest_only",
+          "content_acquired": false
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://zenodo.org/api/records/20122379",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30",
+          "preserved_metadata_path": "wifi-csi-zenodo-metadata.json",
+          "sha256": "bf196d95dd66aeca41705aeb64ebe30e9f3e6c0ec4ae4254c843dec7c48fec01"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_dataset_license_verified": true,
+        "primary_terms_verified": true,
+        "license_verification_basis": "primary_repository_terms",
+        "redistribution": "subject_to_attribution_and_source_terms",
+        "derivative_datasets": "subject_to_attribution_and_source_terms",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "not_prohibited_by_listed_license",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "Frozen inventory, bounded Actions intake, checksum verification and privacy gate required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "Zenodo20122379;2026-05-31",
+      "identifiers": [
+        "10.5281/zenodo.20122379"
+      ],
+      "pairing": "independent_physiological_reference_not_established",
+      "representation": "10CSVs;20and160MHz bandwidth;phase-aligned filenames",
+      "eligible_research_tasks": [
+        "presence_signal_characterisation_after_QC"
+      ],
+      "limitations": [
+        "Presence-detection purpose",
+        "No independent physiological reference verified;no rate-accuracy eligibility",
+        "Sampling and participant inventory unresolved"
+      ]
+    },
+    {
+      "id": "bcg-breathhold-mendeley",
+      "title": "Bed ballistocardiography with breath-hold manoeuvres",
+      "canonical_url": "https://data.mendeley.com/datasets/9fmfn6kfn7/1",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "CC-BY-4.0",
+      "participants": 20,
+      "participant_count": 20,
+      "modalities": [
+        "bed_force_BCG",
+        "ECG"
+      ],
+      "population": "Two instructed breathing/breath-hold protocols",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [],
+      "evidence": [
+        {
+          "url": "https://data.mendeley.com/datasets/9fmfn6kfn7/1",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_dataset_license_verified": true,
+        "primary_terms_verified": true,
+        "license_verification_basis": "primary_repository_terms",
+        "redistribution": "subject_to_attribution_and_source_terms",
+        "derivative_datasets": "subject_to_attribution_and_source_terms",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "not_prohibited_by_listed_license",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "Frozen inventory, bounded Actions intake, checksum verification and privacy gate required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "1;2020-03-20",
+      "identifiers": [
+        "10.17632/9fmfn6kfn7.1"
+      ],
+      "pairing": "simultaneous_within_protocol",
+      "representation": "12force channels from4bed-leg three-axis tensometers plus ECG;1000Hz24bit",
+      "limitations": [
+        "Title mentions breathing disorders;reviewed protocol is scripted breath holding",
+        "No clinical apnoea labels established",
+        "Exact object inventory and checksums unresolved"
+      ]
+    },
+    {
+      "id": "bed-bcg-carlson",
+      "title": "Bed-based ballistocardiography with cardiovascular references",
+      "canonical_url": "https://doi.org/10.21227/77hc-py84",
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "license": "Dataset licence unverified",
+      "participants": 40,
+      "participant_count": 40,
+      "modalities": [
+        "load_cell_BCG",
+        "film_BCG",
+        "ECG",
+        "PPG",
+        "noninvasive_reconstructed_BP"
+      ],
+      "population": "Adults;four with past/current heart condition;not critically ill cohort",
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "released_objects": [],
+      "evidence": [
+        {
+          "url": "https://www.mdpi.com/1424-8220/21/1/156",
+          "kind": "primary_source",
+          "verified_on": "2026-12-30"
+        }
+      ],
+      "rights_disposition": {
+        "dataset_license": "Dataset licence unverified",
+        "primary_dataset_license_verified": false,
+        "primary_terms_verified": false,
+        "license_verification_basis": "unresolved",
+        "redistribution": "not_admitted",
+        "derivative_datasets": "not_admitted",
+        "model_training": "Intended-use assessment required; no distinct AI grant assessed",
+        "model_weight_publication": "Separate source-terms and privacy gate required",
+        "commercial_use": "unresolved_or_restricted",
+        "privacy": "Source-namespaced identifiers; no reidentification; minimise public participant metadata"
+      },
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "Source access/terms review required; no agreement executed",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No physiological data acquired or task-specific QC executed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy, artifact and scientific review required"
+        }
+      },
+      "source_version": "unresolved",
+      "identifiers": [
+        "10.21227/77hc-py84",
+        "10.3390/s21010156"
+      ],
+      "pairing": "simultaneous_as_described",
+      "representation": "Load-cell/film BCG;CardioCap5 ECG/PPG;Finometer PRO reconstructed brachial pressure and derived features",
+      "limitations": [
+        "Article licence does not establish dataset licence",
+        "Reconstructed BP and derived stroke volume are not invasive pressure or direct cardiac output",
+        "Actual released objects and access unresolved"
+      ]
+    }
+  ]
+}

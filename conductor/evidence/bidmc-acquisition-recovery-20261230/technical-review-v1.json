@@ -1,0 +1,116 @@
+{
+  "schema_version": "physiology.independent-review.v1",
+  "review_id": "bidmc-recovery-independent-20261230-v1",
+  "reviewed_at_utc": "2026-12-30T12:07:44.231297+00:00",
+  "reviewer": "source_census",
+  "reviewer_authored_target_files": false,
+  "repository": "edithatogo/physiology-medallion",
+  "local_baseline_commit": "70e3635067dd383403c21e76648582a8317f7250",
+  "remote_baseline_commit": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "scope": "Read-only review of bounded acquisition recovery, partial Bronze retention, cache semantics, analytical admission and value-origin distinction. No source download, physiological analysis, adversarial campaign or external write.",
+  "verdict": "accepted_for_hosted_execution_and_receiving_CI",
+  "blocking_findings": [],
+  "verified_properties": [
+    "At most three download attempts per object with 2s and 4s waits; retry classification restricted to 502/503/504 and temporary transport exception families.",
+    "Source admission, redirected URL, checksum, length and byte-budget errors remain terminal. Certificate and permanent HTTP failures are not retried.",
+    "Temporary downloads are removed in finally; completed source objects are linked only after size and SHA256 verification.",
+    "Existing cache and original names are rehashed; corrupt content is rejected rather than overwritten.",
+    "Each verified progress event flushes to an attempt journal and copies the object to hash-checked Bronze before acquisition proceeds to the next object.",
+    "Incomplete acquisition records preserved object count, zero processed records, failed data execution, unassessed scientific status, unpublished status and unverified durable preservation.",
+    "The exact analytical disposition is checked before acquisition; denied, missing, boolean or generic eligible values do not authorize this benchmark.",
+    "Workflow uses run/attempt-specific immutable cache keys, input-manifest prefix restoration, explicit cache saving after failed or successful acquisition, and always-conditioned artifact upload.",
+    "Instrument-derived numeric rates are labelled instrument_estimated in schema, Silver metadata and documentation, without asserting an algorithm family or independent measured truth.",
+    "Receipt verification can pass while data execution fails; these states remain distinct in final records."
+  ],
+  "tests_actually_executed": [
+    {
+      "command": "PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m unittest discover -s tests -p test_intake.py -v",
+      "origin": "synthetic_only",
+      "tests": 16,
+      "exit_code": 0,
+      "output": "intake-synthetic-tests.log"
+    },
+    {
+      "command": "PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m unittest discover -s tests -p test_pipeline.py -v",
+      "origin": "synthetic_only",
+      "tests": 9,
+      "exit_code": 0,
+      "output": "pipeline-synthetic-tests.log"
+    },
+    {
+      "command": "Independent direct exception-classification checks: gateway, timeout, incomplete stream, temporary/permanent DNS, certificate, rights and hash cases",
+      "origin": "synthetic_only",
+      "cases": 9,
+      "passed": true,
+      "output": "independent-retry-classification.json"
+    },
+    {
+      "command": "git diff --check 70e3635",
+      "exit_code": 0
+    }
+  ],
+  "files": [
+    {
+      "path": "src/physiology_medallion/intake.py",
+      "bytes": 21423,
+      "sha256": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d"
+    },
+    {
+      "path": "tests/test_intake.py",
+      "bytes": 15792,
+      "sha256": "a5e21ae9f3d45ce27e36946755d210595d1580b2ae2b48af928ab35a94f8abd5"
+    },
+    {
+      "path": "src/physiology_medallion/pipeline.py",
+      "bytes": 35304,
+      "sha256": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "bytes": 14900,
+      "sha256": "31abe66b1ca95a4cb0c4c8c441153e8641a4935ea4142d672942601e9835b1d0"
+    },
+    {
+      "path": "schemas/recording.schema.json",
+      "bytes": 13066,
+      "sha256": "ca222b2e17b05fb6de027a4a964e2a2e516f84115f8a68cfee91338de6abf879"
+    },
+    {
+      "path": ".github/workflows/research.yml",
+      "bytes": 4608,
+      "sha256": "8968b28915df9b31f96dec2ff09e92af15097b3ea2e78318e29774f9fc2643f1"
+    },
+    {
+      "path": "docs/standards.md",
+      "bytes": 6790,
+      "sha256": "127c7ddd3e5a2317dd3b5c5d332f9f25b29fed79bee795976880ed11c81cf2f7"
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "intake-synthetic-tests.log",
+      "bytes": 10259,
+      "sha256": "5c5fbd8b2236fc33f44406fd29104681123687d6ea6b3b855c62030fc8398d42"
+    },
+    {
+      "path": "pipeline-synthetic-tests.log",
+      "bytes": 1461,
+      "sha256": "9b868a76508d78c2bff05501ef1d14cfa6c48c177cf73395a0b880cfa28cd804"
+    },
+    {
+      "path": "independent-retry-classification.json",
+      "bytes": 1038,
+      "sha256": "2fccb821a605cebdffa83827398f58188dd48ffef285f877f02dec22c98112ec"
+    }
+  ],
+  "limitations": [
+    "No live HTTP transfer, GitHub cache service, hosted workflow or post-timeout preservation was executed by this reviewer.",
+    "A forcibly cancelled or runner-terminated job can still prevent final receipts/cache/artifact steps. The reviewed change provides immediate local Bronze retention and ordinary failure recovery; it is not a durability guarantee.",
+    "Three attempts are bounded per object; the existing workflow job timeout is a separate overall bound.",
+    "All local numerical fixtures are generated software tests. They do not establish physiological accuracy, source rights, clinical validity, scientific qualification, durable archiving or protected receipt.",
+    "Receiving integrator must verify the target hashes, current remote head and actual required CI. Changes outside these hashes need separate review."
+  ],
+  "receiving_observed": false,
+  "durable_preservation_verified": false,
+  "scientific_qualification": "not_assessed"
+}

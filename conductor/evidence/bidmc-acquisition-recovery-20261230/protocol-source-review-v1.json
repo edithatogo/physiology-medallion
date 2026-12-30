@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "record_type": "bounded_reference_source_and_protocol_review",
+  "review_date": "2026-12-30",
+  "reviewer": "reference_sources",
+  "repository": "edithatogo/physiology-medallion",
+  "reviewed_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "review_scope": "Read-only review of the existing BIDMC first-slice implementation and primary-source metadata. This is not scientific qualification or a rerun.",
+  "execution": {
+    "physiological_data_acquired": false,
+    "research_analysis_executed": false,
+    "repository_mutated": false,
+    "workflow_result_verified": false
+  },
+  "inspected_paths": [
+    "AGENTS.md",
+    "conductor/README.md",
+    "conductor/readiness.json",
+    "catalogue/sources.json",
+    "experiments/bidmc-rates-v1/protocol.md",
+    "experiments/bidmc-rates-v1/parameters.json",
+    "experiments/bidmc-rates-v1/inputs.json",
+    "experiments/bidmc-rates-v1/admission.json",
+    "src/physiology_medallion/intake.py",
+    "src/physiology_medallion/baselines.py",
+    "src/physiology_medallion/pipeline.py"
+  ],
+  "overall_assessment": "Retain the existing unfitted, reference-only BIDMC pilot. It has unusually explicit reference semantics, failure denominators and participant grouping. Repair admission/provenance issues and resolve released-coordinate evidence before any scientific qualification.",
+  "strengths": [
+    "Acquisition is bounded to the exact source, version, paths and published hashes; source bytes remain immutable.",
+    "Original deidentified MIMIC subject identity is the grouping key, rather than assuming 53 records are 53 participants.",
+    "Primary respiratory rate is derived from two manually marked impedance traces; protocol does not call it airflow or clinical apnoea.",
+    "No train/test performance claim is made for unfitted descriptive methods; future fitting requires a new subject-level split.",
+    "Nonoverlapping windows, endpoint handling, abstention denominators, disagreement sensitivity and participant-equal summaries are declared.",
+    "The protocol distinguishes monitor-derived pulse/heart-rate comparisons from independent clinical ground truth.",
+    "Technical execution, scientific qualification, publication rights and durable archiving remain separate."
+  ],
+  "findings": [
+    {
+      "id": "REF-01",
+      "priority": "high",
+      "status": "confirmed_in_reviewed_source",
+      "title": "Analytical admission is recorded but not independently enforced",
+      "evidence": [
+        {
+          "path": "src/physiology_medallion/pipeline.py",
+          "symbol": "_freeze",
+          "observation": "The admission object is loaded and frozen, but no analysis eligibility check appears before the processing path."
+        },
+        {
+          "path": "src/physiology_medallion/intake.py",
+          "symbol": "acquire_bidmc_objects",
+          "observation": "The acquisition guard verifies source/version and acquisition=true only."
+        }
+      ],
+      "consequence": "An admission that permits acquisition and denies analysis would still reach analysis.",
+      "recommendation": "Require explicit source/version/experiment-matching analytical admission before transformations or estimators. Keep publication as a separate guard.",
+      "verification": "A synthetic fixture with acquisition=true and analysis=false must be rejected before physiological processing. Verify the real admitted configuration still passes in Actions."
+    },
+    {
+      "id": "REF-02",
+      "priority": "medium",
+      "status": "confirmed_in_reviewed_source",
+      "title": "Known monitor-derived numeric semantics are lost in Silver",
+      "evidence": [
+        {
+          "path": "src/physiology_medallion/intake.py",
+          "symbol": "read_bidmc_record",
+          "observation": "Metadata labels numerics as monitor_derived."
+        },
+        {
+          "path": "src/physiology_medallion/pipeline.py",
+          "symbol": "Silver channel metadata",
+          "observation": "Numeric channels use value_origin=unknown."
+        },
+        {
+          "url": "https://physionet.org/content/bidmc/1.0.0/README",
+          "observation": "Source documentation identifies ECG-derived HR, PPG-derived pulse rate, impedance-derived respiratory rate and monitor SpO2."
+        }
+      ],
+      "recommendation": "Retain the known instrument-derived provenance using the domain model's appropriate derived/estimated category and explicit source instrument semantics; preserve the proprietary calculation algorithm as unknown. Avoid claiming these scalar outputs are observed physiological ground truth.",
+      "verification": "Inspect serialized Silver channels for HR, PULSE, RESP and SpO2 in Actions, including provenance and explicit unknown algorithm metadata."
+    },
+    {
+      "id": "REF-03",
+      "priority": "high_if_confirmed",
+      "status": "source_code_inference_not_released_object_verified",
+      "title": "CSV timestamps may be quantized by the author exporter",
+      "evidence": [
+        {
+          "url": "https://github.com/peterhcharlton/RRest/blob/f5022e7029c5b6d6b8159b665dccc2c8f267976e/RRest_v3.0/Data_Import_Scripts/BIDMC_data_importer.m",
+          "git_blob_sha": "e26fe4625adc19262dee96332b6035799403f736",
+          "observation": "The signal/numeric CSV writers call dlmwrite without a precision option."
+        },
+        {
+          "url": "https://www.mathworks.com/help/matlab/ref/dlmwrite.html",
+          "observation": "The documented default numeric precision is five significant digits."
+        },
+        {
+          "path": "src/physiology_medallion/intake.py",
+          "observation": "Source timestamps must be strictly increasing."
+        },
+        {
+          "path": "src/physiology_medallion/baselines.py",
+          "observation": "Estimator sampling intervals are checked against a strict uniform-time tolerance."
+        }
+      ],
+      "inference": "At longer times, five-significant-digit export can quantize a 0.008-second sample interval; real released files must determine whether this occurs.",
+      "recommendation": "Check pinned released bytes in Actions. If confirmed, preserve original timestamp values and declare a separate sample-index-derived clock using the documented sampling rate and qualified sample count. Do not silently repair or relabel the original column. Alternatively, qualify the source WFDB representation under a revised frozen protocol.",
+      "verification": "Report source timestamp monotonicity, spacing distribution, sample count, and declared-versus-observed clock status for every record; retain the failed attempt as evidence."
+    },
+    {
+      "id": "REF-04",
+      "priority": "medium",
+      "status": "source_code_inference_not_released_object_verified",
+      "title": "Source export lineage supports a one-based annotation convention",
+      "evidence": [
+        {
+          "url": "https://github.com/peterhcharlton/RRest/blob/f5022e7029c5b6d6b8159b665dccc2c8f267976e/RRest_v3.0/Data_Import_Scripts/BIDMC_data_importer.m",
+          "git_blob_sha": "e26fe4625adc19262dee96332b6035799403f736",
+          "observation": "The author exporter writes the annotation arrays to CSV and passes the same arrays to MATLAB wrann."
+        },
+        {
+          "url": "https://physionet.org/content/wfdb-matlab/0.10.0/mcode/wrann.m",
+          "observation": "The function documents one-based MATLAB sample input and subtracts one before native WFDB output."
+        }
+      ],
+      "interpretation": "This supports the intended CSV convention. It does not independently establish which toolbox version generated the release or prove released-object equivalence.",
+      "recommendation": "Add an independently frozen cross-format qualification check: pinned CSV annotation indices minus one must match corresponding WFDB events, preserving annotator labels. Until qualified, keep the existing origin sensitivity and unknown status rather than silently changing v1.",
+      "verification": "Record per-record and per-annotator correspondence counts, differences and any unmapped events in Actions."
+    },
+    {
+      "id": "REF-05",
+      "priority": "low",
+      "status": "primary_source_metadata_verified",
+      "title": "Cohort age scope can be populated as adult",
+      "evidence": [
+        {
+          "url": "https://peterhcharlton.github.io/RRest/bidmc_dataset.html",
+          "observation": "The author describes adult ICU patients aged 19 to 90+ years."
+        },
+        {
+          "path": "src/physiology_medallion/pipeline.py",
+          "observation": "Silver participant age_scope is unknown."
+        }
+      ],
+      "recommendation": "Add cohort-level adult scope with source citation; do not invent record-level ages, sex or distinct participant counts."
+    },
+    {
+      "id": "REF-06",
+      "priority": "scientific_scope",
+      "status": "retain_existing_limit",
+      "title": "The present endpoint is an effort-signal rate positive control",
+      "observation": "RESP estimates and their manual annotation references come from the same impedance signal; HR and pulse comparators are monitor-derived from related waveforms.",
+      "recommendation": "Describe results as rate extraction agreement and pipeline verification. The pilot cannot establish contactless monitoring accuracy, respiratory event detection, gas exchange, deterioration prediction or neonatal performance. Maintain these exclusions in exported results."
+    }
+  ],
+  "benchmark_recommendation": {
+    "retained_baselines": [
+      "Frozen normalized bandpass plus Hann-periodogram rate",
+      "Frozen normalized bandpass plus autocorrelation rate"
+    ],
+    "strongest_baseline_claim": "Not established. These are reproducible conventional positive controls, not evidence of the strongest published respiratory or cardiac estimator.",
+    "primary_endpoint": "Participant-equal mean absolute respiratory-rate error against eligible consensus manual impedance-breath labels, with annotator-specific results.",
+    "secondary_endpoints": [
+      "Bias and error distributions with participant clustering",
+      "Availability and explicit abstention reasons among all prescribed windows",
+      "Retrospective coverage-error curves without fitted thresholds",
+      "PPG pulse and ECG rate agreement with monitor-derived outputs, explicitly secondary"
+    ],
+    "external_generalisation": "A subsequently frozen paired contactless/reference dataset is required; there must be no false joins between unrelated recordings.",
+    "future_model_comparison": "Choose a documented modality-appropriate conventional estimator before outcome inspection, qualify code/licence and reference semantics, and separate development participants from external test participants."
+  },
+  "source_followup_file": "reference-source-evidence-v1.json",
+  "excluded_claims": [
+    "No released waveform values were inspected or analysed in this review",
+    "No successful research run is claimed",
+    "No new source is acquisition-admitted by this review",
+    "No trained-weight publication permission is inferred",
+    "No clinical or regulatory qualification is claimed"
+  ],
+  "superseding_patch_review": "reference-repair-review-v1.json",
+  "current_status_note": "REF-01 and REF-02 were subsequently addressed in the integrator worktree; see the separate exact-hash patch review. Other source qualification observations remain deferred."
+}

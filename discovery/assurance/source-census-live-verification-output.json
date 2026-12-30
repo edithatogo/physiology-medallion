@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-12-30T11:45:04.039454+00:00",
+  "scope": "Independent archived public metadata integrity and projection verification; no live retrieval or physiological analysis",
+  "checks_passed": true,
+  "source_revision": "0fe2920526b72c99313f50d81e1d3d11ce665999",
+  "producer_revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+  "run_id": "6187a45ad78accfc7dbc04ad29295e9ed6103ab43cb6899523a00a6632eb5104",
+  "attempt_id": "gh-52740074289-1",
+  "archive_sha256": "3fe861427257c2024bd692db16ab38525eea11419ea24b6d9a681b4fd8d92486",
+  "archive_bytes": 285994,
+  "archive_objects_verified_against_extraction": 18,
+  "inventory_objects_independently_rehashed": 16,
+  "release_asset_digests_verified": 3,
+  "release_immutable_flag": false,
+  "canonical_definition_id_verified": true,
+  "committed_consumer_bindings_verified": true,
+  "query_status_counts": {
+    "partial": 18,
+    "complete": 2,
+    "failed": 10
+  },
+  "observation_count": 5856,
+  "candidate_count": 4880,
+  "candidate_identifier_types": {
+    "pmcid": 61,
+    "pmid": 4728,
+    "null": 91
+  },
+  "exact_typed_identifiers": 4789,
+  "null_identifier_observations_preserved": 91,
+  "dataset_records_retained": 0,
+  "all_candidate_admissions_held": true,
+  "query_outcomes": [
+    {
+      "request_id": "pubmed.radar",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.radar",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 7
+    },
+    {
+      "request_id": "pubmed.optical",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.optical",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 14
+    },
+    {
+      "request_id": "pubmed.depth-event",
+      "status": "complete",
+      "observations": 202,
+      "pages": 5,
+      "warning_count": 0,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.depth-event",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 8
+    },
+    {
+      "request_id": "pubmed.acoustic",
+      "status": "complete",
+      "observations": 254,
+      "pages": 6,
+      "warning_count": 0,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.acoustic",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 24
+    },
+    {
+      "request_id": "pubmed.mechanical",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.mechanical",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 2
+    },
+    {
+      "request_id": "pubmed.reference",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.reference",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 14
+    },
+    {
+      "request_id": "pubmed.sleep",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.sleep",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 9
+    },
+    {
+      "request_id": "pubmed.critical-care",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.critical-care",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 5
+    },
+    {
+      "request_id": "pubmed.paediatric-neonatal",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.paediatric-neonatal",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 5
+    },
+    {
+      "request_id": "pubmed.physiological-state",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 0
+    },
+    {
+      "request_id": "europe-pmc.physiological-state",
+      "status": "partial",
+      "observations": 300,
+      "pages": 6,
+      "warning_count": 1,
+      "null_identifier_slots": 3
+    },
+    {
+      "request_id": "datacite.radar",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "invalid_response.datacite.metadata_text"
+    },
+    {
+      "request_id": "datacite.optical",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.depth-event",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.acoustic",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.mechanical",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.reference",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.sleep",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.critical-care",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.paediatric-neonatal",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    },
+    {
+      "request_id": "datacite.physiological-state",
+      "status": "failed",
+      "observations_retained": 0,
+      "error_code": "budget_exceeded.total_timeout_seconds"
+    }
+  ],
+  "limits": [
+    "Candidate count is not a dataset, independent-study or participant count.",
+    "Provider record digests remain opaque because projected references omit full source metadata.",
+    "The archive was downloaded by the integrator; this reviewer independently rehashed every extracted byte against it and checked the remote asset API digests.",
+    "GitHub release assets are currently mutable; immutable Hugging Face preservation is a separate gate.",
+    "No independent known-source recall or scientific eligibility measurement was performed."
+  ]
+}

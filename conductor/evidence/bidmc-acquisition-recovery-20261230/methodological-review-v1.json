@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "record_type": "bounded_patch_review",
+  "date": "2026-12-30",
+  "reviewer": "reference_sources",
+  "repository": "edithatogo/physiology-medallion",
+  "worktree_base_revision": "70e3635067dd383403c21e76648582a8317f7250",
+  "reviewed_state": "uncommitted integrator repair identified by exact file SHA-256 values",
+  "reviewed_files": [
+    {
+      "path": "src/physiology_medallion/pipeline.py",
+      "bytes": 35304,
+      "sha256": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184"
+    },
+    {
+      "path": "schemas/recording.schema.json",
+      "bytes": 13066,
+      "sha256": "ca222b2e17b05fb6de027a4a964e2a2e516f84115f8a68cfee91338de6abf879"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "bytes": 14900,
+      "sha256": "31abe66b1ca95a4cb0c4c8c441153e8641a4935ea4142d672942601e9835b1d0"
+    },
+    {
+      "path": "experiments/bidmc-rates-v1/admission.json",
+      "bytes": 1487,
+      "sha256": "f92901b7110a8ea631ccb648b15d76b92923b68f3ba3b33c9fb9fa7f8b74152a"
+    }
+  ],
+  "verdict": "The two requested repairs address REF-01 and REF-02 in the reviewed code. No blocking issue found in this bounded static review. Execution and scientific qualification remain separate.",
+  "findings": [
+    {
+      "original_finding": "REF-01",
+      "status": "addressed_in_reviewed_code",
+      "evidence": "run_pipeline sets stage=analytical_admission and accepts only the explicit conditional analytical disposition before acquisition; existing acquisition guard still checks matching BIDMC source and version. The synthetic test rejects denied, absent, boolean and generic eligible dispositions before acquisition or record parsing.",
+      "limit": "Tests were inspected, not executed by this reviewer."
+    },
+    {
+      "original_finding": "REF-02",
+      "status": "addressed_in_reviewed_code",
+      "evidence": "Numeric channels now retain value_origin=instrument_estimated with the unknown device-algorithm limitation. The schema explicitly permits this origin and the synthetic integration test checks PULSE provenance.",
+      "limit": "Actual exported Silver artifacts must still be inspected in the qualified Actions execution."
+    }
+  ],
+  "related_nonblocking_observation": "The repair also preserves already verified Bronze objects and an acquisition event journal on transport failure; the synthetic test checks failed-attempt inventory. This is consistent with the evidence-retention requirement, but transport implementation was outside this bounded patch review.",
+  "deferred_qualification": [
+    "Released timestamp precision and clock behaviour",
+    "CSV/WFDB annotation-origin parity",
+    "Adult cohort metadata enrichment",
+    "Any physiological performance, clinical generalisation or scientific certification"
+  ],
+  "execution": {
+    "research_run_executed_by_reviewer": false,
+    "tests_executed_by_reviewer": false,
+    "repository_modified_by_reviewer": false
+  }
+}

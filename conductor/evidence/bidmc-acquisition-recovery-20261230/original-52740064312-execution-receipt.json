@@ -1,0 +1,39 @@
+{
+  "artifact_retention": "ephemeral",
+  "attempt_id": "gh-52740064312-1-266d990b",
+  "comparison_rows": 0,
+  "durable_preservation_verified": false,
+  "duration_seconds": 762.979047954,
+  "execution": {
+    "execution_mode": "github_actions",
+    "github_run_attempt": "1",
+    "github_run_id": "52740064312",
+    "job": "reference-benchmark",
+    "repository": "edithatogo/physiology-medallion",
+    "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312/attempts/1"
+  },
+  "execution_status": "failed",
+  "experiment_id": "bidmc-rates-v1",
+  "failure": {
+    "message": "HTTP Error 502: Bad Gateway",
+    "stage": "acquisition",
+    "type": "HTTPError"
+  },
+  "finished_at": "2026-12-30T11:38:53.443705Z",
+  "limitations": [
+    "Clinical reference-only; no contactless measurement or clinical validation.",
+    "Manual breaths annotate the same impedance trace used by the RR estimator.",
+    "Device numeric agreement is not independent clinical accuracy.",
+    "Annotation sample origin and device timing uncertainty are not source-qualified.",
+    "Execution and artifact verification do not establish scientific validity.",
+    "Artifacts are ephemeral pending permitted durable preservation and independent readback."
+  ],
+  "publication_status": "not_published",
+  "records_processed": 0,
+  "run_id": "sha256:048ff58717cf2855883b1d50a76f79df3bd9188bba98176e4cb7bb6930c859a9",
+  "schema_version": 1,
+  "scientific_status": "not_assessed",
+  "source_acquisition_completed": false,
+  "source_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "started_at": "2026-12-30T11:26:10.464665Z"
+}

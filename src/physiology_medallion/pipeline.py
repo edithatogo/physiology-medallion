@@ -175,16 +175,17 @@ def _source_entries(inputs):
     return {entry["path"]: entry for entry in entries}
 
 
-def _bronze(files, entries, output):
+def _bronze(files, entries, output, *, require_complete=True):
     result = {}
     for original, source in files.items():
         destination = output / "bronze/physionet-bidmc/1.0.0" / original
         destination.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source, destination)
+        if not destination.exists():
+            shutil.copyfile(source, destination)
         if _sha256(destination) != entries[original]["sha256"]:
             raise IntegrityError("Bronze copy differs from the admitted source object")
         result[original] = destination
-    if set(result) != set(entries):
+    if require_complete and set(result) != set(entries):
         raise IntegrityError("Acquired objects differ from the complete admitted inventory")
     return result
 
@@ -269,7 +270,7 @@ def write_silver(record, entries, output, state):
                          "clock_id": clock_ids["numerics"], "measurement_semantics": semantics[name],
                          "unit": record["units"]["numerics"][name],
                          "nominal_sample_rate_hz": record["numeric_nominal_sample_rate_hz"],
-                         "value_origin": "unknown", "source_columns": [name],
+                         "value_origin": "instrument_estimated", "source_columns": [name],
                          "source_object_sha256": source["Numerics.csv"]["sha256"],
                          "limitations": ["Monitor-derived estimate; device algorithm unspecified by release."]
                          + (["Peripheral pulse rate, distinct from electrical heart rate."] if name == "PULSE" else [])})
@@ -437,12 +438,28 @@ def run_pipeline(output, cache, *, repository_root=ROOT):
     started, begun = _utc(), time.perf_counter()
     state, failure, stage = None, None, "prospective_freeze"
     record_count, row_count, acquired = 0, 0, False
+    preserved = set()
     try:
         state = _freeze(repo, output, context, attempt_id)
+        stage = "analytical_admission"
+        if state["admission"].get("analysis") != "conditional_on_verified_bytes_participant_linkage_and_qc":
+            raise AdmissionError("This benchmark requires its explicit source-specific analytical admission")
         stage = "acquisition"
-        cached = acquire_bidmc_objects(state["inputs"], cache, admission=state["admission"])
         entries = _source_entries(state["inputs"])
+        with (output / "acquisition-events.jsonl").open("x", encoding="ascii") as journal:
+            def progress(event):
+                journal.write(json.dumps({"observed_at": _utc(), **event}, sort_keys=True,
+                                         ensure_ascii=True, allow_nan=False) + "\n")
+                journal.flush()
+                if event["event"] == "verified":
+                    original = event["path"]
+                    source = cache / "sources/physionet-bidmc/1.0.0" / original
+                    _bronze({original: source}, entries, output, require_complete=False)
+                    preserved.add(original)
+            cached = acquire_bidmc_objects(state["inputs"], cache, admission=state["admission"],
+                                           on_progress=progress)
         bronze = _bronze(cached, entries, output)
+        preserved.update(bronze)
         acquired = True
         rows, people = [], defaultdict(list)
         stage = "silver_and_gold"
@@ -480,7 +497,8 @@ def run_pipeline(output, cache, *, repository_root=ROOT):
         "duration_seconds": time.perf_counter() - begun, "execution": context,
         "execution_status": "failed" if failure else "passed", "failure": failure,
         "source_revision": state["revision"] if state else None,
-        "source_acquisition_completed": acquired, "records_processed": record_count, "comparison_rows": row_count,
+        "source_acquisition_completed": acquired, "source_objects_preserved": len(preserved),
+        "records_processed": record_count, "comparison_rows": row_count,
         "scientific_status": "not_assessed", "publication_status": "not_published",
         "durable_preservation_verified": False, "artifact_retention": "ephemeral", "limitations": LIMITATIONS}
     _write_json(output / "execution-receipt.json", body)

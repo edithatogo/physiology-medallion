@@ -2,12 +2,15 @@
 import csv
 import hashlib
 import io
+import json
+import ssl
 import tempfile
 from pathlib import Path
 import unittest
 from unittest.mock import patch
+from urllib.error import HTTPError, URLError
 import numpy as np
-from physiology_medallion.intake import AdmissionError, IntegrityError, acquire_bidmc_objects, read_bidmc_record
+from physiology_medallion.intake import AcquisitionError, AdmissionError, IntegrityError, acquire_bidmc_objects, read_bidmc_record
 
 BASE = "https://physionet.org/files/bidmc/1.0.0/"
 ADMISSION = {"dataset_id": "physionet:bidmc", "source_version": "1.0.0", "acquisition": True}
@@ -78,6 +81,100 @@ class AcquisitionTests(unittest.TestCase):
         with patch("physiology_medallion.intake._open_url", side_effect=lambda url, timeout: Response(b"abc", url, 1)):
             with self.assertRaises(IntegrityError):
                 acquire_bidmc_objects(self.manifest, self.root / "other", admission=ADMISSION)
+
+    def test_transient_gateway_failure_retries_with_source_progress(self):
+        events, failed = [], False
+        def transport(url, timeout):
+            nonlocal failed
+            if not failed:
+                failed = True
+                raise HTTPError(url, 502, "Synthetic gateway failure", {}, None)
+            return self.response(url, timeout)
+        with patch("physiology_medallion.intake._open_url", side_effect=transport) as request, \
+             patch("physiology_medallion.intake.time.sleep") as sleep:
+            files = acquire_bidmc_objects(self.manifest, self.root, admission=ADMISSION, on_progress=events.append)
+        self.assertEqual(request.call_count, 4)
+        sleep.assert_called_once_with(2)
+        retries = [event for event in events if event["event"] == "retrying"]
+        self.assertEqual([(e["path"], e["attempt"], e["retry_delay_seconds"]) for e in retries], [("LICENSE", 1, 2)])
+        self.assertEqual([e["attempt"] for e in events if e["event"] == "verified"], [2, 1, 1])
+        for event in events:
+            json.dumps(event, allow_nan=False)
+            self.assertEqual(event["url"], BASE + event["path"])
+        self.assertEqual(set(files), set(self.payloads))
+
+    def test_retry_exhaustion_preserves_verified_objects_for_resume(self):
+        events = []
+        object_path = "bidmc_csv/bidmc_01_Signals.csv"
+        def transport(url, timeout):
+            if url == BASE + object_path:
+                raise HTTPError(url, 503, "Synthetic unavailable source", {}, None)
+            return self.response(url, timeout)
+        with patch("physiology_medallion.intake._open_url", side_effect=transport) as request, \
+             patch("physiology_medallion.intake.time.sleep") as sleep:
+            with self.assertRaisesRegex(AcquisitionError, "bidmc_01_Signals.csv failed after 3"):
+                acquire_bidmc_objects(self.manifest, self.root, admission=ADMISSION, on_progress=events.append)
+        self.assertEqual(request.call_count, 5)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [2, 4])
+        self.assertEqual(events[-1]["event"], "failed")
+        self.assertEqual(events[-1]["path"], object_path)
+        self.assertEqual(events[-1]["verified_objects"], 2)
+        self.assertEqual(events[-1]["verified_bytes"], len(self.payloads["LICENSE"]) + len(self.payloads["README"]))
+        self.assertEqual(len(list((self.root / "objects/sha256").iterdir())), 2)
+        resumed = []
+        with patch("physiology_medallion.intake._open_url", side_effect=self.response) as request:
+            files = acquire_bidmc_objects(self.manifest, self.root, admission=ADMISSION, on_progress=resumed.append)
+        request.assert_called_once_with(BASE + object_path, 60)
+        self.assertEqual([e["cached"] for e in resumed if e["event"] == "verified"], [True, True, False])
+        self.assertEqual(files[object_path].read_bytes(), self.payloads[object_path])
+
+    def test_permanent_http_and_certificate_failures_are_not_retried(self):
+        failures = [HTTPError(BASE + "LICENSE", status, "Synthetic permanent failure", {}, None)
+                    for status in (301, 403, 404, 429, 500)]
+        failures.append(URLError(ssl.SSLCertVerificationError("Synthetic untrusted certificate")))
+        for failure in failures:
+            with self.subTest(failure=str(failure)), \
+                 patch("physiology_medallion.intake._open_url", side_effect=failure) as request, \
+                 patch("physiology_medallion.intake.time.sleep") as sleep:
+                with self.assertRaisesRegex(AcquisitionError, "LICENSE failed after 1"):
+                    acquire_bidmc_objects(self.manifest, self.root, admission=ADMISSION, on_progress=lambda event: None)
+                self.assertEqual(request.call_count, 1)
+                sleep.assert_not_called()
+        self.assertEqual(list((self.root / "objects/sha256").iterdir()), [])
+
+    def test_hash_and_admission_failures_remain_strict_without_retry(self):
+        for response, expected in ((Response(b"wrong", BASE + "LICENSE"), IntegrityError),
+                                   (Response(self.payloads["LICENSE"], "https://example.com/unadmitted"), AdmissionError)):
+            events = []
+            with patch("physiology_medallion.intake._open_url", return_value=response) as request, \
+                 patch("physiology_medallion.intake.time.sleep") as sleep:
+                with self.assertRaisesRegex(expected, "LICENSE"):
+                    acquire_bidmc_objects(self.manifest, self.root, admission=ADMISSION, on_progress=events.append)
+                self.assertEqual(request.call_count, 1)
+                sleep.assert_not_called()
+            self.assertEqual(events[-1]["event"], "failed")
+            self.assertEqual(events[-1]["verified_objects"], 0)
+        self.assertEqual(list((self.root / "objects/sha256").iterdir()), [])
+
+    def test_stream_timeout_discards_partial_bytes_before_retry(self):
+        class InterruptedResponse(Response):
+            def read(self, size=-1):
+                if self.tell():
+                    raise TimeoutError("Synthetic midstream timeout")
+                return super().read(3)
+        responses = [InterruptedResponse(self.payloads["LICENSE"], BASE + "LICENSE")]
+        def transport(url, timeout):
+            if responses:
+                return responses.pop()
+            self.assertFalse(list((self.root / "objects/sha256").glob(".partial-*")))
+            return self.response(url, timeout)
+        with patch("physiology_medallion.intake._open_url", side_effect=transport) as request, \
+             patch("physiology_medallion.intake.time.sleep") as sleep:
+            files = acquire_bidmc_objects(self.manifest, self.root, admission=ADMISSION, on_progress=lambda event: None)
+        self.assertEqual(request.call_count, 4)
+        sleep.assert_called_once_with(2)
+        self.assertEqual(files["LICENSE"].read_bytes(), self.payloads["LICENSE"])
+        self.assertFalse(list((self.root / "objects/sha256").glob(".partial-*")))
 
 class ReaderTests(unittest.TestCase):
     def setUp(self):

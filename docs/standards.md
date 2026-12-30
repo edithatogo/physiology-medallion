@@ -47,6 +47,9 @@ electrical cardiac activity. Breath-event
 annotations are manually annotated; rates calculated from them are derived.
 Instrument-provided numeric rates retain their source semantics and cannot be
 treated as independently adjudicated events.
+Silver labels these as `instrument_estimated`, distinguishing their known device
+origin from measured waveforms and from models fitted by this programme. The
+release does not specify their algorithm family or whether it is deterministic.
 
 Native timestamps and clock domains are retained. Unknown synchronisation
 uncertainty is `null` with an explicit unknown disposition, never zero. An applied

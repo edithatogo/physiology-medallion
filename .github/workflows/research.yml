@@ -61,12 +61,20 @@ jobs:
         with:
           python-version-file: .python-version
       - run: 'python -m pip install --require-hashes --only-binary=:all: -r requirements.lock'
-      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/bidmc
-          key: bidmc-bronze-${{ hashFiles('experiments/bidmc-rates-v1/inputs.json') }}
+          key: bidmc-bronze-v2-${{ hashFiles('experiments/bidmc-rates-v1/inputs.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: bidmc-bronze-v2-${{ hashFiles('experiments/bidmc-rates-v1/inputs.json') }}-
       - name: Execute the frozen clinical reference experiment
+        id: acquire
         run: python -m physiology_medallion.pipeline --output outputs/bidmc --cache .cache/bidmc
+      - name: Preserve verified acquisition cache after partial or complete execution
+        if: always() && steps.acquire.outcome != 'skipped'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/bidmc
+          key: bidmc-bronze-v2-${{ hashFiles('experiments/bidmc-rates-v1/inputs.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Generate the research results view
         if: always()
         run: python scripts/build_site.py --results outputs/bidmc --output outputs/bidmc/site

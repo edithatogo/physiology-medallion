@@ -15,27 +15,34 @@
   "work_packages": [
     {
       "id": "WP-P0-FIRST-SLICE",
-      "status": "implemented",
+      "status": "blocked",
       "implementation": "implemented_pending_integration",
-      "execution": "not_run",
-      "technical_qualification": "synthetic_contracts_under_review",
+      "execution": "failed_during_acquisition_before_analysis",
+      "technical_qualification": "recovery_synthetic_contracts_passed_pending_hosted_execution",
       "scientific_qualification": "not_assessed",
-      "independent_review": "baseline_fixes_independently_reviewed",
+      "independent_review": "recovery_technical_and_methodological_reviews_passed",
       "receiving": "not_received",
       "operational": "not_operational",
       "evidence": [
         "experiments/bidmc-rates-v1/protocol.md",
         "experiments/bidmc-rates-v1/inputs.json",
-        "experiments/bidmc-rates-v1/admission.json"
+        "experiments/bidmc-rates-v1/admission.json",
+        "conductor/evidence/bidmc-acquisition-recovery-20261230/recovery-record-v1.json"
       ],
       "open_gates": [
-        "BIDMC 1.0.0 source objects and source-specific rights verified",
-        "Participant groups linked to source subject identifiers before windows",
-        "Immutable Bronze, typed Silver/QC and frozen HR/RR Gold pipeline implemented",
-        "Actual Actions attempts and original output receipts retained",
-        "Eligible objects durably preserved with remote readback or explicit hold",
-        "Independent review, receiving CI and protected integration observed"
-      ]
+        "Complete source acquisition in Actions with exact object verification",
+        "Qualify actual released CSV timing and reference conventions without silent time reconstruction",
+        "Execute frozen reference-only benchmark and preserve original partial/failed results",
+        "Durable source/results archive plus independent exact-byte readback",
+        "Independent result review, current receiving CI and ordinary protected merge"
+      ],
+      "latest_attempt": {
+        "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312/attempts/1",
+        "source_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+        "records_processed": 0,
+        "verification": "structural_envelope_passed",
+        "failure": "upstream HTTP 502 during acquisition"
+      }
     },
     {
       "id": "WP-P0-CENSUS",
@@ -45,13 +52,15 @@
       "technical_qualification": "catalogue_contract_passed",
       "scientific_qualification": "not_assessed",
       "independent_review": "primary_evidence_reconciled",
-      "receiving": "not_received",
+      "receiving": "searchright_discovery_received_in_pr_2; initial_catalogue_pending_pr_1",
       "operational": "not_operational",
       "evidence": [
         "catalogue/sources.json",
         "catalogue/search-log.json",
         "catalogue/validation-receipt.json",
-        "docs/source-census.md"
+        "docs/source-census.md",
+        "conductor/tracks/public-source-discovery_20261230/index.md",
+        "discovery/assurance/source-census-hf-independent-readback.json"
       ],
       "open_gates": [
         "Census is ongoing; search coverage is bounded rather than exhaustive",
@@ -297,6 +306,6 @@
     "github": "https://github.com/edithatogo/physiology-medallion",
     "git_hash_algorithm": "sha1",
     "archive": "https://huggingface.co/datasets/edithatogo/physiology-medallion",
-    "archive_status": "initialized_no_physiological_data_received"
+    "archive_status": "public_metadata_attempt_preserved; physiological_object_preservation_not_yet_verified"
   }
 }

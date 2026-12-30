@@ -1,0 +1,269 @@
+{
+  "schema_version": "0.1.0",
+  "assessed_on": "2026-12-30",
+  "source_id": "omusense23",
+  "status": "metadata_and_author_code_review_executed;physiological_analysis_not_executed",
+  "source": {
+    "doi": "10.5281/zenodo.12705176",
+    "version": "landing_page_v3;record_ID_pinned",
+    "license": "CC-BY-4.0",
+    "metadata_receipt": {
+      "url": "https://zenodo.org/api/records/12705176",
+      "local_file": "omusense23-zenodo-metadata.json",
+      "sha256": "7168f15f7810ebef9908af9e457b256cf95347faaed44cd94f42c0c3219af4af"
+    },
+    "released_objects": [
+      {
+        "name": "OMuSense-23-Zenodo.tar.gz",
+        "size_bytes": 120365332,
+        "expected_checksum": "md5:95b0019a23ca43052ab71b9be091e35e",
+        "content_verified": false
+      }
+    ],
+    "inner_archive_inventory_verified": false,
+    "archive_acquired": false
+  },
+  "publication": {
+    "doi": "10.1109/JIOT.2026.3720896",
+    "published_on": "2026-08-05",
+    "journal_issue": "2026-10-15",
+    "primary_url": "https://oulurepo.oulu.fi/server/api/core/bitstreams/a152854c-5491-4d3c-ab69-0b75b9f98b29/content",
+    "license": "CC-BY-4.0",
+    "preprint_url": "https://arxiv.org/html/2407.06137v1",
+    "preprint_is_not_latest_edition": true
+  },
+  "author_code": {
+    "url": "https://gitlab.com/Manulainen/omusense_23",
+    "commit": "e5f8959b637e3930beb131bd49e0e7f4b2f57099",
+    "public_code_executed": false,
+    "code_license": "No licence file present in complete seven-object repository tree reviewed;do not redistribute source code without licence clarification",
+    "tree_receipt": {
+      "url": "https://gitlab.com/api/v4/projects/71200908/repository/tree?recursive=true&per_page=100",
+      "local_file": "omusense-gitlab-tree.json",
+      "sha256": "edb5406d3b85cda74876e33707ef7cbbdb31b3343748492a74cd0dba975f703a"
+    },
+    "files_reviewed": [
+      {
+        "name": "LibBiometricData.py",
+        "sha256": "2caaf27b8efcc31c20930445d9d356f65c336ea82b1079364a2a37382a702cb2",
+        "pinned_url": "https://gitlab.com/Manulainen/omusense_23/-/blob/e5f8959b637e3930beb131bd49e0e7f4b2f57099/LibBiometricData.py"
+      },
+      {
+        "name": "LibCleaners.py",
+        "sha256": "a4ecdf95ca25455b8bc76d3f3c35b335dd4712fe8f8c1b31b06987a080a24901",
+        "pinned_url": "https://gitlab.com/Manulainen/omusense_23/-/blob/e5f8959b637e3930beb131bd49e0e7f4b2f57099/LibCleaners.py"
+      },
+      {
+        "name": "LibConfig.py",
+        "sha256": "7be667ae50b1e3b37cc50dfbd10f9b10d29fd9a36cbed01234719bb4ed3009de",
+        "pinned_url": "https://gitlab.com/Manulainen/omusense_23/-/blob/e5f8959b637e3930beb131bd49e0e7f4b2f57099/LibConfig.py"
+      },
+      {
+        "name": "LibExtractors.py",
+        "sha256": "fd7406a69d154faa56537adc81dfd8b93a3288d136ba25ac589ac56d5e04f5be",
+        "pinned_url": "https://gitlab.com/Manulainen/omusense_23/-/blob/e5f8959b637e3930beb131bd49e0e7f4b2f57099/LibExtractors.py"
+      },
+      {
+        "name": "LibOutils.py",
+        "sha256": "94ac358dc856f294faacb3fa10eafeab97112e32819282f5e34c7d3fe07e9370",
+        "pinned_url": "https://gitlab.com/Manulainen/omusense_23/-/blob/e5f8959b637e3930beb131bd49e0e7f4b2f57099/LibOutils.py"
+      },
+      {
+        "name": "MainOumslbio.py",
+        "sha256": "023c30c0483b4b95e80c9a87d4e6d69ed897908aa41952efec4a727186499202",
+        "pinned_url": "https://gitlab.com/Manulainen/omusense_23/-/blob/e5f8959b637e3930beb131bd49e0e7f4b2f57099/MainOumslbio.py"
+      }
+    ]
+  },
+  "cohort_and_protocol": {
+    "participants": 50,
+    "sessions_per_participant": 3,
+    "session_key": [
+      "dataset",
+      "subject",
+      "pose"
+    ],
+    "poses": {
+      "A": "standing",
+      "B": "sitting",
+      "C": "lying"
+    },
+    "activities": [
+      "normal breathing",
+      "reading aloud",
+      "guided breathing",
+      "instructed breath holding"
+    ],
+    "population": "Adults without diagnosed respiratory disease or impaired breathing/mobility",
+    "hold_semantics": "Protocol manoeuvre,not clinically adjudicated apnoea",
+    "evidence": "https://oulurepo.oulu.fi/server/api/core/bitstreams/a152854c-5491-4d3c-ab69-0b75b9f98b29/content"
+  },
+  "documented_acquisition": {
+    "camera": "Intel RealSense D435 active stereo RGB-D,30Hz",
+    "radar": "TI IWR1443 FMCW76-81GHz,20Hz firmware output",
+    "radar_processing": "16second firmware window,updates every second;processed displacement/breath/heart outputs",
+    "raw_RGB_release": "Explicitly absent in latest publication",
+    "depth_measurement": "8bit JET-colour mapped image-derived patch averages;not calibrated metric-depth waveform",
+    "evidence": "https://oulurepo.oulu.fi/server/api/core/bitstreams/a152854c-5491-4d3c-ab69-0b75b9f98b29/content"
+  },
+  "expected_layout_from_author_loader_not_archive_verification": {
+    "root": "OMuSense_23",
+    "data": "Data/<subject>/*.csv",
+    "biometrics": "OMuSense-23_biometric.csv",
+    "subject_parse": "Integer filename prefix;do not assume consecutive IDs",
+    "pose_parse": "Second filename component",
+    "evidence": [
+      "https://gitlab.com/Manulainen/omusense_23/-/blob/e5f8959b637e3930beb131bd49e0e7f4b2f57099/LibConfig.py",
+      "https://gitlab.com/Manulainen/omusense_23/-/blob/e5f8959b637e3930beb131bd49e0e7f4b2f57099/LibOutils.py",
+      "https://gitlab.com/Manulainen/omusense_23/-/blob/e5f8959b637e3930beb131bd49e0e7f4b2f57099/MainOumslbio.py"
+    ]
+  },
+  "expected_csv_schema_from_author_code": [
+    {
+      "kind": "RADAR",
+      "filename_rule": "contains radar",
+      "time_column": "time_stamp",
+      "selected_channels": [
+        "unwrapPhasePeak_mm",
+        "outputFilterBreathOut",
+        "outputFilterHeartOut"
+      ],
+      "additional_documented_fields": [
+        "frameNumber",
+        "timeCpuCycles",
+        "heartRateEst_FFT",
+        "heartRateEst_xCorr",
+        "heartRateEst_peakCount_filtered",
+        "breathingRateEst_FFT",
+        "breathingRateEst_xCorr",
+        "breathingRateEst_peakCount",
+        "confidenceMetricBreathOut",
+        "confidenceMetricHeartOut",
+        "motionDetectedFlag"
+      ],
+      "semantics": "Device-derived mechanical signals and algorithmic estimates;not ECG or airflow truth"
+    },
+    {
+      "kind": "TIMER",
+      "filename_rule": "contains timer",
+      "columns": [
+        "time",
+        "tick",
+        "task"
+      ],
+      "rate_hz_documented_in_code": 1,
+      "semantics": "Scheduled protocol instructions"
+    },
+    {
+      "kind": "DEPTH",
+      "filename_rule": "contains _depth",
+      "columns_documented": [
+        "time stamp",
+        "frame number",
+        "mean_R",
+        "mean_G",
+        "mean_B",
+        "mean_RGB",
+        "mean_BW"
+      ],
+      "selected_channel": "mean_RGB",
+      "semantics": "Scalar average of colour-coded depth patch;unconfirmed physical units"
+    },
+    {
+      "kind": "CHROM",
+      "filename_rule": "contains _chrom",
+      "selected_channels": [
+        "filtered_CHROM",
+        "filtered_CHROM_Left",
+        "filtered_CHROM_Right"
+      ],
+      "time_source_in_loader": "camera_time variable set while reading depth",
+      "semantics": "Derived optical rPPG;not contact PPG measurement"
+    },
+    {
+      "kind": "RGB",
+      "filename_rule": "contains rgb",
+      "status": "Type enum exists but shown loader has no explicit RGB branch;actual archive files must decide presence"
+    },
+    {
+      "kind": "BIOMETRICS",
+      "documented_fields": [
+        "age",
+        "sex",
+        "height",
+        "weight",
+        "chest",
+        "shoulder",
+        "temp",
+        "startBlood1",
+        "startBlood2",
+        "endBlood1",
+        "endBlood2",
+        "country"
+      ],
+      "semantics": "Participant-level variables and intermittent measurements;not continuous BP/temperature waveform supervision"
+    }
+  ],
+  "synchronisation": {
+    "author_report": "Parallel acquisition on same PC;system-clock timestamps;post-alignment reportedly within +/-20ms",
+    "independent_verification": "Not performed",
+    "provenance_label": "source_reported",
+    "evidence": "https://oulurepo.oulu.fi/server/api/core/bitstreams/a152854c-5491-4d3c-ab69-0b75b9f98b29/content",
+    "required_QC": [
+      "Original timestamps with full date,clock domain and timezone unknown flag",
+      "Monotonicity,duplicates,jitter,gaps and frame-count matching",
+      "Per-session mapping before CHROM/depth timestamp association",
+      "Timing-sensitivity analysis;reported tolerance is not measurement accuracy"
+    ]
+  },
+  "reference_independence": {
+    "measured_ECG": "not_established",
+    "measured_contact_PPG": "not_established",
+    "measured_airflow": "not_established",
+    "measured_SpO2": "not_established",
+    "evidence_conflict": "Code comments mention OXIM,VERNIER and PPG but contain no corresponding measurement types/loaders;do not infer released channels",
+    "publication_caveat": "Apnea Release described as desaturation in paper;without measured oxygen saturation this remains a protocol label",
+    "required_rule": "Never use radar rate estimates as independent truth for algorithms consuming same radar;never label CHROM as measured contact PPG"
+  },
+  "source_pipeline_limits": [
+    "Author code truncates datetimes to time-of-day",
+    "Fourier resampling is retrospective and unsuitable for an unqualified real-time claim",
+    "Common grid derived from timer row count rather than demonstrated per-sensor timing fidelity",
+    "Default10second windows and1second stride overlap heavily",
+    "Unknown filenames default to RADAR in author classifier;our parser should reject unknown types",
+    "Do not execute or copy author pipeline as a qualification substitute"
+  ],
+  "admissible_candidate_tasks_after_intake_QC": [
+    "Protocol classification with participant separation and order/clock negative controls",
+    "Paired contactless agreement and dropout characterisation with no accuracy claim",
+    "Signal-quality features and timing-sensitivity studies",
+    "Within-release modality ablations for protocol recognition"
+  ],
+  "independent_review_guards": {
+    "reviewer": "independent_scientific_review_agent",
+    "reviewed_on": "2026-12-30",
+    "decision": "Supports acquisition_inventory_and_paired_QC_scope_only",
+    "session_identity": "Subject plus pose is provisional until archive confirms unique acquisition and take identifiers",
+    "effective_time": "Account for firmware/filter/window latency as well as common-PC timestamps",
+    "classification_controls": [
+      "Time/order-only negative baseline",
+      "Exclude TIMER/task labels,filename and acquisition-order predictors",
+      "Compare genuine physiology with shuffled or destroyed-signal controls"
+    ],
+    "agreement_limit": "Agreement of two processed contactless signals does not establish either signal's accuracy"
+  },
+  "unsupported_without_additional_evidence": [
+    "Reference-based HR/RR accuracy benchmark",
+    "Clinical apnoea detection",
+    "Desaturation prediction",
+    "Diagnostic ECG reconstruction",
+    "Validated physiological timing or clinical biomarker"
+  ],
+  "proposed_vertical_slice": {
+    "name": "omusense-paired-qc-v1",
+    "status": "proposed",
+    "first_gate": "GitHub Actions:retrieve pinned metadata,archive checksum,nonexecuting tar inventory,CSV header/identity/timestamp audit",
+    "analytical_gate": "Participant separated;retain non-independence labels;pre-register agreement or protocol endpoint",
+    "publication_gate": "Dataset terms,privacy and output-level scientific review;aggregate outputs only until admitted"
+  }
+}

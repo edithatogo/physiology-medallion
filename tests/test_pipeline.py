@@ -1,5 +1,6 @@
 """Synthetic software integration only: no physiological downloads or analysis."""
 import copy
+import hashlib
 import json
 from pathlib import Path
 import tempfile
@@ -75,7 +76,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(metadata["group_id"], record["participant_id"])
         pulse = next(c for c in metadata["channels"] if c["id"].endswith(":numeric:PULSE"))
         self.assertEqual(pulse["measurement_semantics"], "pulse_rate")
-        self.assertEqual(pulse["value_origin"], "unknown")
+        self.assertEqual(pulse["value_origin"], "instrument_estimated")
         unknown = next(c for c in metadata["channels"] if c["id"].endswith(":waveform:UNDOCUMENTED"))
         self.assertEqual(unknown["measurement_semantics"], "other")
         self.assertTrue(unknown["sensor_id"].endswith(":unknown"))
@@ -185,6 +186,55 @@ class PipelineTests(unittest.TestCase):
         self.assertIn("gold/by_record/bidmc_01.json", {item["path"] for item in inventory["files"]})
         self.assertEqual(result["verification_status"], "passed")
 
+
+    def test_denied_or_unknown_analysis_blocks_acquisition_and_estimation(self):
+        freeze = p._freeze
+        for index, disposition in enumerate(("denied", None, True, "eligible")):
+            with self.subTest(disposition=disposition):
+                def denied(*args, **kwargs):
+                    state = freeze(*args, **kwargs)
+                    state["admission"]["analysis"] = disposition
+                    return state
+                with patch.object(p, "_actions_context", return_value=self.context), \
+                     patch.object(p, "_source_revision", return_value="a" * 64), \
+                     patch.object(p, "_freeze", side_effect=denied), \
+                     patch.object(p, "acquire_bidmc_objects") as acquire, \
+                     patch.object(p, "read_bidmc_record") as read:
+                    result = p.run_pipeline(self.root / f"denied-{index}", self.root / "unused")
+                self.assertEqual(result["execution_status"], "failed")
+                self.assertEqual(result["failure"]["stage"], "analytical_admission")
+                acquire.assert_not_called()
+                read.assert_not_called()
+
+    def test_verified_partial_acquisition_is_preserved_in_failed_attempt(self):
+        output, cache = self.root / "partial-source", self.root / "cache"
+        payload = b"Synthetic source licence fixture, no physiological observations.\n"
+        digest = hashlib.sha256(payload).hexdigest()
+        entries = {"LICENSE": {"sha256": digest}, "README": {"sha256": "b" * 64}}
+        def partial_acquisition(*args, **kwargs):
+            source = cache / "sources/physionet-bidmc/1.0.0/LICENSE"
+            source.parent.mkdir(parents=True)
+            source.write_bytes(payload)
+            kwargs["on_progress"]({"event": "verified", "path": "LICENSE", "sha256": digest})
+            kwargs["on_progress"]({"event": "failed", "path": "README", "attempt": 3})
+            raise RuntimeError("Synthetic retry budget exhausted for README")
+        with patch.object(p, "_actions_context", return_value=self.context), \
+             patch.object(p, "_source_revision", return_value="a" * 64), \
+             patch.object(p, "_source_entries", return_value=entries), \
+             patch.object(p, "acquire_bidmc_objects", side_effect=partial_acquisition):
+            result = p.run_pipeline(output, cache)
+        self.assertEqual(result["source_objects_preserved"], 1)
+        self.assertFalse(result["source_acquisition_completed"])
+        self.assertEqual(result["records_processed"], 0)
+        self.assertEqual(result["execution_status"], "failed")
+        self.assertEqual(result["verification_status"], "passed")
+        self.assertEqual((output / "bronze/physionet-bidmc/1.0.0/LICENSE").read_bytes(), payload)
+        events = [json.loads(line) for line in (output / "acquisition-events.jsonl").read_text().splitlines()]
+        self.assertEqual([event["event"] for event in events], ["verified", "failed"])
+        inventory = json.loads((output / "artifact-manifest.json").read_text())
+        self.assertIn("bronze/physionet-bidmc/1.0.0/LICENSE", {item["path"] for item in inventory["files"]})
+        with self.assertRaises(p.IntegrityError):
+            p._bronze({"LICENSE": cache / "sources/physionet-bidmc/1.0.0/LICENSE"}, entries, output)
 
 if __name__ == "__main__":
     unittest.main()
