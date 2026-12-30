@@ -83,6 +83,7 @@ jobs:
         with:
           name: bidmc-${{ github.run_id }}-${{ github.run_attempt }}
           path: outputs/bidmc
+          include-hidden-files: true
           if-no-files-found: error
           compression-level: 6
           retention-days: 90

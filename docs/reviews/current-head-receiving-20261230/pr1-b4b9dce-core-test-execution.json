@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "source_revision": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+  "scope": "Independent synthetic core tests on exact GitHub-fetched changed files over the unchanged 36c643f base; not a full-head suite, source acquisition, or physiological analysis.",
+  "core_source_identities": [
+    [
+      {
+        "path": ".github/workflows/research.yml",
+        "git_blob_sha1": "7f5df9c5b636f0cc1bd92cc367f8537ea6c9dc34",
+        "sha256": "8968b28915df9b31f96dec2ff09e92af15097b3ea2e78318e29774f9fc2643f1",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/.github/workflows/research.yml"
+      },
+      {
+        "path": "src/physiology_medallion/intake.py",
+        "git_blob_sha1": "49f835fcaf6fadf3f5213ced8dbd5e58800765d8",
+        "sha256": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/src/physiology_medallion/intake.py"
+      },
+      {
+        "path": "src/physiology_medallion/pipeline.py",
+        "git_blob_sha1": "1f04c2724dbd9dfeb37bba29354ab7139505d37d",
+        "sha256": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/src/physiology_medallion/pipeline.py"
+      },
+      {
+        "path": "tests/test_intake.py",
+        "git_blob_sha1": "1151511b60413a018c7ca155e6bdc6478d1c8b84",
+        "sha256": "a5e21ae9f3d45ce27e36946755d210595d1580b2ae2b48af928ab35a94f8abd5",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/tests/test_intake.py"
+      },
+      {
+        "path": "tests/test_pipeline.py",
+        "git_blob_sha1": "c5af7ac8ad56f308776ab91a4e7110bb1604c1b0",
+        "sha256": "31abe66b1ca95a4cb0c4c8c441153e8641a4935ea4142d672942601e9835b1d0",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/tests/test_pipeline.py"
+      }
+    ],
+    [
+      {
+        "path": "schemas/recording.schema.json",
+        "git_blob_sha1": "c90dfd6be331dada0252e24c0bd06539e552f841",
+        "sha256": "ca222b2e17b05fb6de027a4a964e2a2e516f84115f8a68cfee91338de6abf879",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/schemas/recording.schema.json"
+      },
+      {
+        "path": "conductor/readiness.json",
+        "git_blob_sha1": "2dda52ae9a0c6989489e3578e1219da2fa3b43c8",
+        "sha256": "8732aa20476a202e78ded941d2824150aa6b76e9a6d3484a5031b57e75009946",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/conductor/readiness.json"
+      },
+      {
+        "path": "conductor/work-packages.json",
+        "git_blob_sha1": "3bd1e1abb0470c33672a646357e2f07e5c61aaf9",
+        "sha256": "9f06ffeb2d02175789d849020fd364cdba4981f32775a8efd859d6e7ff87da3d",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/conductor/work-packages.json"
+      },
+      {
+        "path": "docs/standards.md",
+        "git_blob_sha1": "1eb6b24f9533ad610c22b5b11ea5c879220220a6",
+        "sha256": "127c7ddd3e5a2317dd3b5c5d332f9f25b29fed79bee795976880ed11c81cf2f7",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/docs/standards.md"
+      },
+      {
+        "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/technical-review-v1.json",
+        "git_blob_sha1": "8a2952c571a4f580f73a661302e6b8fbb45612f0",
+        "sha256": "d910d62abf31cc5e8232e8ca9c889adf4127a4ef6d1926b70143f85464a11360",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/conductor/evidence/bidmc-acquisition-recovery-20261230/technical-review-v1.json"
+      },
+      {
+        "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/methodological-review-v1.json",
+        "git_blob_sha1": "6f8c9d5905f56baa17a65944982166360173938b",
+        "sha256": "cd2f1b251fe7a1b3780629d4f3244859c8b42178722f1b1a9cb2c0c360921f85",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/conductor/evidence/bidmc-acquisition-recovery-20261230/methodological-review-v1.json"
+      },
+      {
+        "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/protocol-source-review-v1.json",
+        "git_blob_sha1": "ad4008b0b3bb7a16bfed74c3c1dbcf87e7c4bf61",
+        "sha256": "d569edebe16516536d932bd07b57027c2996b5aa54122b2c9eb12ced788117fe",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/conductor/evidence/bidmc-acquisition-recovery-20261230/protocol-source-review-v1.json"
+      },
+      {
+        "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/recovery-record-v1.json",
+        "git_blob_sha1": "b8e3d42f68538c58974c8d8136610a7c1afee087",
+        "sha256": "d9fd63d7bbefb39c352076d147c20431a13edebc8be0d6cd6df2d1afb49aa025",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/conductor/evidence/bidmc-acquisition-recovery-20261230/recovery-record-v1.json"
+      },
+      {
+        "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/synthetic-tests.txt",
+        "git_blob_sha1": "a83914ab4530b9fb5fd19af1a725c89424460deb",
+        "sha256": "0da2841e805802e03a6773def3e6233d863543399c5d63ac93dc0173708a592e",
+        "url": "https://github.com/edithatogo/physiology-medallion/blob/b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f/conductor/evidence/bidmc-acquisition-recovery-20261230/synthetic-tests.txt"
+      }
+    ]
+  ],
+  "executions": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python -m unittest discover -s tests -p test_intake.py -v",
+      "expected_tests": 16,
+      "returncode": 0,
+      "started_at_utc": "2026-12-30T12:27:06.454630+00:00",
+      "finished_at_utc": "2026-12-30T12:27:06.812979+00:00",
+      "output": {
+        "path": "pr1-b4b9dce-test_intake-output.txt",
+        "bytes": 10259,
+        "sha256": "eb92cc08616cfe9c2bdadf78e9ff380e14f1640cbc67af26e19a065d4b6f064f"
+      }
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python -m unittest discover -s tests -p test_pipeline.py -v",
+      "expected_tests": 9,
+      "returncode": 0,
+      "started_at_utc": "2026-12-30T12:27:06.813224+00:00",
+      "finished_at_utc": "2026-12-30T12:27:09.266761+00:00",
+      "output": {
+        "path": "pr1-b4b9dce-test_pipeline-output.txt",
+        "bytes": 1461,
+        "sha256": "25ab42cfb3729d642bdb63a14f652c98353b58a8210fb4147858cb0a583c88ec"
+      }
+    }
+  ]
+}

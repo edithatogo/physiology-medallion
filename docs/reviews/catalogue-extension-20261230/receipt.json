@@ -1,0 +1,247 @@
+{
+  "addition_admissions": {
+    "analysis_not_admitted": 12,
+    "blocked": 4,
+    "conditionally_eligible": 8,
+    "metadata_admitted": 12,
+    "publication_not_admitted": 12
+  },
+  "base_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "blocking_findings": [],
+  "candidate_files": [
+    {
+      "bytes": 6482,
+      "path": "catalogue/primary-evidence-integration-20261230.json",
+      "sha256": "fb24d24875b61d28a7df488d4f9e5e19add17554c68e3bfcf9241d650b3fb909"
+    },
+    {
+      "bytes": 228855,
+      "path": "catalogue/sources.json",
+      "sha256": "38c6f96e9cdaa4818611fbbce7922dd12846f77101749fb317281b323afc76dd"
+    },
+    {
+      "bytes": 3146,
+      "path": "tests/test_catalogue.py",
+      "sha256": "d9fc0e3ee0a5d16539a06944af848390ee293b0e5feea03eba8c585916026c74"
+    }
+  ],
+  "candidate_modified": false,
+  "catalogue_counts": {
+    "dataset_descriptions": 39,
+    "entries": 42,
+    "publication_only": 3,
+    "synthetic_descriptions": 1
+  },
+  "checks": [
+    {
+      "command": [
+        "python",
+        "scripts/validate_catalogue.py"
+      ],
+      "exit_code": 0,
+      "log": "check-1.log",
+      "sha256": "b05ea4eff356d593c9ffbe547bd1013e3b1d89edcf800af399e23ad39fdcba3f"
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_catalogue.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "check-2.log",
+      "sha256": "a9d224ab63e6ef4b2432e5ac6fcb99a005aa00e7bd801bb599ff1ab11f08d56a"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "log": "check-3.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "git",
+        "apply",
+        "--reverse",
+        "--check",
+        "/workspace/scratch/ac2afa90f0c3/catalogue-extension-validation-20261230/catalogue-extension.patch"
+      ],
+      "exit_code": 0,
+      "log": "check-4.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "cross_source_identifier_collisions": {},
+  "decision": "accepted_for_metadata_integration_with_declared_limits",
+  "handoff_sha256": "9a011491f7ca53b2b03b37dc1d4a149e1f0c3bf38581a6d5707be8c64ced12a0",
+  "limitations": [
+    "Exact identity checks do not establish unique cohorts or participant independence.",
+    "Pairing remains source-described and unverified against recordings and clocks.",
+    "Conditional acquisition eligibility does not admit data or release weights.",
+    "Preserved baseline acquisition counters remain historical discovery metadata; execution receipts and readiness govern current acquisition."
+  ],
+  "original_source_records_unchanged": 30,
+  "patch_sha256": "bf166f4275f3da7b78fbd74d3c79e8f20dd6235304e3c9c2b9b71907ed4510fe",
+  "payloads_acquired": 0,
+  "physiological_analysis_executed": false,
+  "preserved_metadata": [
+    {
+      "bytes": 2820,
+      "path": "discovery/primary-evidence/cebsdb-README.txt",
+      "sha256": "074b0845543842d59126f19a1584bf1c1b8db03973a21089a31195e0c4c7a717"
+    },
+    {
+      "bytes": 2150,
+      "path": "discovery/primary-evidence/cebsdb-RECORDS.txt",
+      "sha256": "93b2a11eb738403f295fe4d47de84c22437446f80d2150ec730e7187ca5762c7"
+    },
+    {
+      "bytes": 252,
+      "path": "discovery/primary-evidence/picsdb-RECORDS",
+      "sha256": "8904842b9b16130b2fe44cb21f81568954ef7286d2236cc4dd816a5b0f57171a"
+    },
+    {
+      "bytes": 754,
+      "path": "discovery/primary-evidence/psg-ipa-RECORDS",
+      "sha256": "4957da17f9c2dd4a160d6f199ce8dc84128e5184e93811c494c20f56b4348d2a"
+    },
+    {
+      "bytes": 14842,
+      "path": "discovery/primary-evidence/psg-ipa-LICENSE.txt",
+      "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2"
+    },
+    {
+      "bytes": 3789,
+      "path": "discovery/primary-evidence/scamps-LICENSE.txt",
+      "sha256": "4ca5e434d1faf7e964b14e4a2508ae33ef5447ecd84a9a9f6e25767a64498595"
+    },
+    {
+      "bytes": 9098,
+      "path": "discovery/primary-evidence/smcs-zenodo-metadata.json",
+      "sha256": "48d8543bb604bd9cad072c810768dcf399febe57e3107434a6519618eb9c9709"
+    },
+    {
+      "bytes": 17798,
+      "path": "discovery/primary-evidence/smcs-datacite-metadata.json",
+      "sha256": "7a5e704cb6e1aeef934b1849af354361139ff77dc7060af22468b9836e09ca5c"
+    },
+    {
+      "bytes": 5771,
+      "path": "discovery/primary-evidence/mobivital-zenodo-metadata.json",
+      "sha256": "ec90ab57917352521ff72e07fa41b1061edbf6cc1ba70b1984d68c9d5cb12448"
+    },
+    {
+      "bytes": 10852,
+      "path": "discovery/primary-evidence/mobivital-datacite-metadata.json",
+      "sha256": "9012ade06625add7398ff06fceb37d2ef002b4f736db97c975990eec93c6d512"
+    },
+    {
+      "bytes": 7313,
+      "path": "discovery/primary-evidence/wifi-csi-zenodo-metadata.json",
+      "sha256": "bf196d95dd66aeca41705aeb64ebe30e9f3e6c0ec4ae4254c843dec7c48fec01"
+    }
+  ],
+  "primary_evidence_revision": "0fe2920526b72c99313f50d81e1d3d11ce665999",
+  "primary_evidence_sha256": "2497bb1773f81ae1e3e014436e5bf130765c093da5bcd62eea7eb9f2c8b3b807",
+  "remaining_gates": [
+    "Receiving CI",
+    "Protected integration",
+    "Source-specific acquisition/object integrity/privacy",
+    "Task-specific analytical qualification",
+    "Publication eligibility"
+  ],
+  "reviewed_at_utc": "2026-12-30T12:18:48.423707+00:00",
+  "reviewer": "/root/standards_reconciliation",
+  "schema_version": 1,
+  "scope": "Independent frozen metadata transformation review and focused synthetic catalogue contracts; no new primary-source scientific verification or source acquisition.",
+  "source_rights_and_admissions_unchanged": 12,
+  "transformed_fields": {
+    "bcg-breathhold-mendeley": [
+      "metadata_lineage",
+      "pairing_verification"
+    ],
+    "bed-bcg-carlson": [
+      "metadata_lineage",
+      "pairing_verification"
+    ],
+    "ibvp-rgb-thermal": [
+      "metadata_lineage",
+      "pairing_verification"
+    ],
+    "intel-wifi-csi-presence": [
+      "candidate_research_tasks",
+      "eligible_research_tasks",
+      "evidence",
+      "metadata_lineage",
+      "pairing_verification",
+      "task_eligibility"
+    ],
+    "mobivital-uwb": [
+      "candidate_research_tasks",
+      "eligible_research_tasks",
+      "evidence",
+      "metadata_lineage",
+      "pairing_verification",
+      "task_eligibility"
+    ],
+    "physionet-cebsdb": [
+      "candidate_research_tasks",
+      "eligible_research_tasks",
+      "evidence",
+      "metadata_lineage",
+      "pairing_verification",
+      "task_eligibility"
+    ],
+    "physionet-peep-occlusion": [
+      "candidate_research_tasks",
+      "eligible_research_tasks",
+      "metadata_lineage",
+      "pairing_verification",
+      "task_eligibility"
+    ],
+    "physionet-picsdb": [
+      "candidate_research_tasks",
+      "eligible_research_tasks",
+      "evidence",
+      "metadata_lineage",
+      "pairing_verification",
+      "task_eligibility"
+    ],
+    "physionet-psg-ipa": [
+      "candidate_research_tasks",
+      "eligible_research_tasks",
+      "evidence",
+      "metadata_lineage",
+      "pairing_verification",
+      "task_eligibility"
+    ],
+    "pure-rppg": [
+      "metadata_lineage",
+      "pairing_verification"
+    ],
+    "scamps-synthetic": [
+      "evidence",
+      "metadata_lineage",
+      "pairing_verification"
+    ],
+    "smart-mattress-cover": [
+      "candidate_research_tasks",
+      "eligible_research_tasks",
+      "evidence",
+      "metadata_lineage",
+      "pairing_verification",
+      "task_eligibility"
+    ]
+  }
+}

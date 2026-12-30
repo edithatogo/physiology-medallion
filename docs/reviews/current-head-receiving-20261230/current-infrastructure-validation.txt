@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "three_original_vendor_objects_equal_pinned_blobs",
+    "unchanged_shared_envelope_accepts_40_and_64_rejects_unbound_definition",
+    "synthetic_recording_rejects_observed_origin_nonpositive_sampling_and_unnamespaced_identity",
+    "unknown_clock_uncertainty_is_not_zero_and_documented_uncertainty_is_numeric",
+    "programme_dependencies_are_acyclic_and_readiness_has_matching_package_ids",
+    "diagrams_match_canonical_stage_graph_and_bpmn_is_nonexecutable"
+  ],
+  "scope": "Local synthetic software and source-identity verification only",
+  "research_execution": false,
+  "scientific_qualification": false
+}

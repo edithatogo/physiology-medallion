@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "record_type": "append_only_original_artifact_replay_completeness_addendum",
+  "observed_at_utc": "2026-12-30T12:04:31.433198+00:00",
+  "source_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "workflow_run": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312",
+  "artifact_id": 18237346150,
+  "original_zip_sha256": "3d18dcfc202136fc72591274d10975e0acaa453c7d47769d40306af0874ffaed",
+  "original_zip_byte_preservation": "verified",
+  "original_zip_replay_inventory": "incomplete",
+  "listed_entries": 18,
+  "present_and_hash_verified": 17,
+  "missing_entries": [
+    {
+      "path": "frozen/.python-version",
+      "sha256": "a05e0074505ce29f25abf3aebe4f7218d28e98411822f199e3272740be4e363c",
+      "size_bytes": 8
+    }
+  ],
+  "mismatched_entries": [],
+  "cause": "The original upload-artifact step omitted include-hidden-files, whose default excluded frozen/.python-version.",
+  "source_execution_status": "failed_during_acquisition_HTTP_502",
+  "comparison_rows": 0,
+  "scientific_qualification": "not_assessed",
+  "repair_status": "new_candidate_pending_review_and_hosted_execution",
+  "independent_review_sha256": "9e511e853125fc96d1e8acd54db7dfc679bc6eba08796e25897fbad6a9732671",
+  "original_zip_modified": false,
+  "required_new_evidence": "A fresh hosted artifact with all declared inventory entries present and hash verified. Do not reconstruct or relabel the original artifact as complete."
+}

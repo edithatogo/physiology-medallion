@@ -1,0 +1,8 @@
+test_acquisition_evidence_does_not_admit_analysis_or_publication (test_catalogue.CatalogueTests.test_acquisition_evidence_does_not_admit_analysis_or_publication) ... ok
+test_duplicate_identifiers_are_rejected_even_with_consistent_count (test_catalogue.CatalogueTests.test_duplicate_identifiers_are_rejected_even_with_consistent_count) ... ok
+test_metadata_admission_does_not_satisfy_acquisition_prerequisites (test_catalogue.CatalogueTests.test_metadata_admission_does_not_satisfy_acquisition_prerequisites) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

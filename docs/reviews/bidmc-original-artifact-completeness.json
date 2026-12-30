@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-30T12:05:09.891179+00:00",
+  "scope": "Original ZIP byte integrity and manifest completeness only; no physiological file parsing or analysis",
+  "source_run_id": 52740064312,
+  "archive_sha256": "3d18dcfc202136fc72591274d10975e0acaa453c7d47769d40306af0874ffaed",
+  "archive_bytes": 75407,
+  "manifest_sha256": "a0cfc1e3b5181be253c84252d87762a8a0ee014df9a8c083051d518c13039419",
+  "manifest_objects": 18,
+  "exact_objects": 17,
+  "missing_objects": [
+    {
+      "path": "frozen/.python-version",
+      "present": false,
+      "expected_sha256": "a05e0074505ce29f25abf3aebe4f7218d28e98411822f199e3272740be4e363c",
+      "expected_bytes": 8,
+      "exact": false
+    }
+  ],
+  "mismatched_present_objects": [],
+  "artifact_complete_for_inventory_replay": false,
+  "original_execution": {
+    "attempt_id": "gh-52740064312-1-266d990b",
+    "run_id": "sha256:048ff58717cf2855883b1d50a76f79df3bd9188bba98176e4cb7bb6930c859a9",
+    "source_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+    "execution_status": "failed",
+    "failure": {
+      "message": "HTTP Error 502: Bad Gateway",
+      "stage": "acquisition",
+      "type": "HTTPError"
+    },
+    "records_processed": 0,
+    "comparison_rows": 0,
+    "source_acquisition_completed": false
+  },
+  "old_zip_modified": false
+}
