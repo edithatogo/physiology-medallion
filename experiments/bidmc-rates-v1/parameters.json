@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "window_seconds": 60,
+  "step_seconds": 60,
+  "record_duration_seconds": 480,
+  "respiratory_band_bpm": [
+    4,
+    60
+  ],
+  "cardiac_band_bpm": [
+    30,
+    210
+  ],
+  "filter": "linear detrend; third-order Butterworth SOS bandpass; forward-backward within the completed window",
+  "spectral": "Hann periodogram; fourfold-next-power-of-two zero padding; maximum within fixed band",
+  "autocorrelation": "FFT autocorrelation normalized at zero lag; strongest local peak within fixed lag band; three-point parabolic sub-sample lag refinement constrained to the band",
+  "minimum_annotation_events": 3,
+  "maximum_annotator_disagreement_bpm": 2.0,
+  "minimum_numeric_coverage": 0.9,
+  "minimum_numeric_rate": 0.0,
+  "bootstrap_replicates": 2000,
+  "seed": 20261230,
+  "fitting": "none; evaluate all admitted participant groups descriptively",
+  "primary_endpoint": "participant-equal mean absolute respiratory-rate difference versus annotator consensus",
+  "external_validation": "none",
+  "quality_score_interpretation": "uncalibrated signal concentration or periodicity, not probability",
+  "negative_control": "fixed-seed permutation of eligible reference values, descriptive only",
+  "signal_normalization": "Divide by maximum absolute input amplitude before linear detrending, then by maximum absolute detrended residual; dimensionless, within completed window only",
+  "numerical_flatline_relative_tolerance": "32 * float64 machine epsilon after input normalization; exact constant windows abstain; not a physical noise floor",
+  "summary_input_contract": "Nonmissing rates, quality and timestamps must be finite numeric values; explicit None missingness; one nonempty unit and one endpoint identity when endpoint is supplied",
+  "selective_quality_targets": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "selective_quality_ties": "Threshold at requested fraction of quality-ranked pairs; retain every row at or above that score, including all ties; report achieved coverage",
+  "missing_quality": "Unranked; excluded only from quality diagnostic, counted separately; remains in primary paired errors and availability"
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-30",
+  "reviewer": "root independent review of source_census implementation",
+  "scope": "CORA source-specific intake and metadata inspection; no scientific qualification",
+  "disposition": "accepted_for_CI_intake_with_remaining_field_and_clock_gates",
+  "source_version": "1.3",
+  "original_objects": 98,
+  "original_bytes": 32448215,
+  "source_metadata_sha256": "2130c3c40a112f4fed094ea98a6cbdb5577dccd7ea491f96f5cd956c95b15b52",
+  "adapter_sha256": "3b5ef8e2a6209c047bd2e3edb3e882269b6a5bd225dcd37e332606429368f759",
+  "validation": {
+    "command": "PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -p test_radar.py -v",
+    "tests": 13,
+    "exit_code": 0,
+    "data": "explicitly_synthetic_only"
+  },
+  "integration_changes": [
+    "Freeze actual checked-out git HEAD, source metadata and implementation hashes before acquisition",
+    "Retain GITHUB_SHA separately as trigger commit",
+    "Preserve fresh attempt directory and runtime package identity"
+  ],
+  "limitations": [
+    "Dataset eligibility is source-specific CC0; no waveform estimator executed",
+    "Published MD5 verifies upstream identity; SHA256 records preservation identity",
+    "Format inspection does not qualify exact timing, target measurement or clinical validity",
+    "Original bytes still require durable remote readback",
+    "Agent review of added integration wrapper remains separate"
+  ]
+}

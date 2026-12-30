@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "scope": "First BIDMC clinical-reference-only pipeline; descriptive stage graph, not execution evidence",
+  "steps": [
+    {
+      "id": "Admission",
+      "label": "Verify source edition rights and participant identity"
+    },
+    {
+      "id": "Bronze",
+      "label": "Verify immutable Bronze source bytes"
+    },
+    {
+      "id": "Silver",
+      "label": "Parse typed channels clocks and QC"
+    },
+    {
+      "id": "Gold",
+      "label": "Execute frozen HR and RR benchmark in Actions"
+    },
+    {
+      "id": "Evidence",
+      "label": "Retain results limits and original attempt receipt"
+    },
+    {
+      "id": "Review",
+      "label": "Independent review and ordinary receiving checks"
+    },
+    {
+      "id": "Preservation",
+      "label": "Verify permitted durable objects or record hold"
+    },
+    {
+      "id": "Readiness",
+      "label": "Reconcile observed readiness and generated views"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Admission",
+      "to": "Bronze"
+    },
+    {
+      "from": "Bronze",
+      "to": "Silver"
+    },
+    {
+      "from": "Silver",
+      "to": "Gold"
+    },
+    {
+      "from": "Gold",
+      "to": "Evidence"
+    },
+    {
+      "from": "Evidence",
+      "to": "Review"
+    },
+    {
+      "from": "Evidence",
+      "to": "Preservation"
+    },
+    {
+      "from": "Review",
+      "to": "Readiness"
+    },
+    {
+      "from": "Preservation",
+      "to": "Readiness"
+    }
+  ],
+  "guard_policy": "A failed or unknown prerequisite exits that capability with a held or failed receipt. Independent eligible stages may continue. No edge asserts a gate passed.",
+  "renderer": "vendor/repository_standards/scripts/research_evidence.py at pinned upstream revision; custom top-down Mermaid and BPMN layout preserve stage IDs and edges",
+  "code_binding": "Bind exact consumer source_revision in each experiment envelope; no self-referential source hash in this file."
+}

@@ -1,0 +1,3792 @@
+{
+  "schema_version": "0.1.0",
+  "catalogue_version": "2026-12-30.tranche-1",
+  "scope": "Ongoing targeted physiological source census; metadata includes datasets and publication-only studies; not a completed systematic review",
+  "assessed_on": "2026-12-30",
+  "timezone": "Australia/Brisbane",
+  "total_sources": 30,
+  "physical_data_objects_acquired": 0,
+  "scientifically_qualified_sources": 0,
+  "admission_semantics": "Metadata admission permits catalogue inclusion only. Rights-eligible means a candidate for lawful intake, not acquired, analytically qualified or publication-cleared.",
+  "sources": [
+    {
+      "id": "age_balanced_mmwave",
+      "title": "Age-balanced 60 GHz radar",
+      "canonical_url": "https://zenodo.org/records/18599983",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "FMCW_radar_60GHz",
+        "ECG",
+        "accelerometry"
+      ],
+      "population": "Volunteers of varied age and health status; 15 report heart-related issues; not an ICU cohort",
+      "participants": 110,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "1.1",
+      "identifiers": [
+        "10.5281/zenodo.18599983",
+        "10.1038/s41597-026-07172-9",
+        "PMID:41946749"
+      ],
+      "pairing": "simultaneous_within_participant_session",
+      "representation": "Radar range FFT arrays as received from device; not raw ADC. Native timestamped ECG and accelerometry.",
+      "released_objects": [
+        {
+          "name": "db_records.zip",
+          "size_label": "245.3 MB",
+          "reported_md5": "408c5b347c751c553abe6d0f640a6f98"
+        },
+        {
+          "name": "ParticipantsInfo.xlsx",
+          "size_label": "25.8 kB",
+          "reported_md5": "be3ee58975f7464f0f36f4b21c565df6"
+        },
+        {
+          "name": "helper_fns.py",
+          "size_label": "5.7 kB",
+          "reported_md5": "ebc79ccf3c7bfb011a023e8d3109657b"
+        },
+        {
+          "name": "ExampleCode.ipynb",
+          "size_label": "2.4 MB",
+          "reported_md5": "e98a7ad1080f22d3a53983fc1d533d2c"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "rights_evidence": "Indexed primary Zenodo record; live/API retrieval unavailable here.",
+      "limitations": [
+        "12 of 440 experiments have zero-valued initial FFT frames documented in source table.",
+        "Pre-recording blood pressure and SpO2 are intermittent, not waveform references.",
+        "Breath-hold button timestamps are instructed manoeuvre labels, not clinical apnoea adjudication.",
+        "Serialized pickle/zlib contents require a reviewed constrained parser; do not execute source helpers during intake."
+      ],
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/18599983",
+          "kind": "primary_indexed_record",
+          "web_ref": "turn403662794search1"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41946749/",
+          "kind": "primary_publication_metadata"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "rights_eligible_pending_live_manifest_and_bounded_intake",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "license_verification_basis": "primary_repository_record",
+        "redistribution": "permitted_by_CC_BY_with_attribution_subject_to_privacy_review",
+        "derivative_datasets": "permitted_by_CC_BY_with_attribution",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "not_prohibited_by_CC_BY",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true
+      },
+      "source_type": "dataset",
+      "participant_count": 110
+    },
+    {
+      "id": "clinical_radar_24ghz",
+      "title": "24 GHz radar with Task Force Monitor",
+      "canonical_url": "https://figshare.com/articles/dataset/12186516",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "CW_radar_24GHz",
+        "ECG",
+        "impedance_cardiography",
+        "continuous_noninvasive_BP"
+      ],
+      "population": "Healthy adults measured by physicians with tilt-table manoeuvres",
+      "participants": 30,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "v2 reported by NLM catalogue; primary version manifest pending",
+      "identifiers": [
+        "10.6084/m9.figshare.12186516",
+        "10.1038/s41597-020-00629-5",
+        "PMID:32901032"
+      ],
+      "pairing": "simultaneous_within_participant_session_aligned_posthoc",
+      "representation": "MAT files with radar I/Q and reference waveforms; reference signals resampled during source synchronisation; not unaltered acquisition bytes.",
+      "released_objects": [
+        {
+          "name": "participant_scenario.mat",
+          "object_identity_status": "pattern_reported_by_publication_not_enumerated"
+        },
+        {
+          "name": "additional_data.xlsx",
+          "object_identity_status": "publication_reported"
+        }
+      ],
+      "license": "CC-BY-4.0 reported by NLM; primary dataset edition verification pending",
+      "limitations": [
+        "Approximately 24 hours is total across participants/scenarios, not ICU recording.",
+        "Not all participants completed all manoeuvres.",
+        "Common sync sequence used to correct offset/rate but omitted from released combined files.",
+        "Breath holding is not clinically occurring apnoea."
+      ],
+      "evidence": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7479598/",
+          "kind": "primary_full_text_PubMed_connector"
+        },
+        {
+          "url": "https://datasetcatalog.nlm.nih.gov/dataset?q=0002710571",
+          "kind": "secondary_version_and_license_pointer",
+          "web_ref": "turn940822192search2"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "blocked_pending_primary_license_and_manifest",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0 reported by NLM; primary dataset edition verification pending",
+        "license_verification_basis": "current_primary_license_unverified",
+        "redistribution": "pending_primary_license_verification",
+        "derivative_datasets": "pending",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "pending",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": false,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": 30
+    },
+    {
+      "id": "vitalsense_120ghz",
+      "title": "VITALSENSE 120 GHz healthy cohort",
+      "canonical_url": "https://doi.org/10.34810/data2962",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "FMCW_radar_120GHz",
+        "ECG",
+        "impedance_respiration",
+        "PPG",
+        "intermittent_cuff_BP"
+      ],
+      "population": "Healthy adults; diagnosed cardiorespiratory dysfunction excluded",
+      "participants": 24,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "CORA 1.3",
+      "identifiers": [
+        "10.21227/wq68-sv85",
+        "10.34810/data2962",
+        "10.1038/s41597-026-07016-6",
+        "PMID:41826358"
+      ],
+      "alternate_authorized_url": "https://doi.org/10.34810/data2962",
+      "pairing": "simultaneous_recordings_with_posthoc_alignment",
+      "representation": "Author-extracted VitalSig displacement in mm, not raw radar samples. Documented fields: Radar.fs, Radar.t_frame, T_frame; top-level reference ecg_lead2/ecg_lead3/ecg_leadv1, respiration, pleth, Fs_ecg/Fs_resp/Fs_pleth. Workbook preserved in uploaded XLSX representation.",
+      "released_objects": [
+        {
+          "file_id": 403817,
+          "path": "README.txt",
+          "size_bytes": 8486,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "5bfe5cdf1dbdeb379fde075cd7331ec8"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403817",
+          "content_type": "text/plain"
+        },
+        {
+          "file_id": 403509,
+          "path": "Subject Information.xlsx",
+          "size_bytes": 35069,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "4c6d26dbdb42c0dac85eeb64a0fcac57"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403509?format=original",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "download_representation": "uploaded_original",
+          "repository_ingested_representation": {
+            "path": "Subject Information.tab",
+            "size_bytes": 22189,
+            "acquired": false
+          },
+          "checksum_basis": "Dataverse checksum of uploaded original"
+        },
+        {
+          "file_id": 403514,
+          "path": "VS01/VS01_Apnea.mat",
+          "size_bytes": 421073,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "62e65033397c5d300def599820d589a5"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403514",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403463,
+          "path": "VS01/VS01_Apnea_Mindray.mat",
+          "size_bytes": 232688,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "4c8c94bb045b6a2bab5903216c3336fc"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403463",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403468,
+          "path": "VS01/VS01_Resting.mat",
+          "size_bytes": 414486,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "48e7bd06fa7ac6c11ac1e401fd43cc12"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403468",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403470,
+          "path": "VS01/VS01_Resting_Mindray.mat",
+          "size_bytes": 234199,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "b161515e7cd373fad60f320125b703c5"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403470",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403546,
+          "path": "VS02/VS02_Apnea.mat",
+          "size_bytes": 420016,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "f19a101ad79018f8ebb56321f5d45ddb"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403546",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403503,
+          "path": "VS02/VS02_Apnea_Mindray.mat",
+          "size_bytes": 216637,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "9de09f651d24ffbb5784cbbb46d8d7b5"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403503",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403492,
+          "path": "VS02/VS02_Resting.mat",
+          "size_bytes": 421478,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "8597ca11a643110dd8c500f4bba6ad8b"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403492",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403536,
+          "path": "VS02/VS02_Resting_Mindray.mat",
+          "size_bytes": 214585,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "08c71d7922ef406f176898e10903258b"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403536",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403494,
+          "path": "VS03/VS03_Apnea.mat",
+          "size_bytes": 418831,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "e23d70f844c3e42193e00ec24472a650"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403494",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403456,
+          "path": "VS03/VS03_Apnea_Mindray.mat",
+          "size_bytes": 229417,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "49ad474426f410d0337d7437fb82853c"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403456",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403472,
+          "path": "VS03/VS03_Resting.mat",
+          "size_bytes": 421373,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "3c82b4cda8b7216cd22a60b19ba9523a"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403472",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403521,
+          "path": "VS03/VS03_Resting_Mindray.mat",
+          "size_bytes": 229392,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "cbd731653829a9c8628b42ce24a36fc2"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403521",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403479,
+          "path": "VS04/VS04_Apnea.mat",
+          "size_bytes": 424608,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "2a54411aa02d24d3d9a8697236195441"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403479",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403544,
+          "path": "VS04/VS04_Apnea_Mindray.mat",
+          "size_bytes": 213357,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "b1d77443c5931f2af9395dd44e2cf7ab"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403544",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403513,
+          "path": "VS04/VS04_Resting.mat",
+          "size_bytes": 425546,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "018c62f869b897f992bf6c4885e2559b"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403513",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403449,
+          "path": "VS04/VS04_Resting_Mindray.mat",
+          "size_bytes": 219536,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "799f84db6234e7f618ccb7903357df7d"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403449",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403487,
+          "path": "VS05/VS05_Apnea.mat",
+          "size_bytes": 411366,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "2eda9249f197d2a035f2bb44f752cc9d"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403487",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403458,
+          "path": "VS05/VS05_Apnea_Mindray.mat",
+          "size_bytes": 245224,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "0e3db4707757ffb8a3c4f67191ad02d4"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403458",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403465,
+          "path": "VS05/VS05_Resting.mat",
+          "size_bytes": 423074,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "05bf9fb345243bc8a7b1b98e1274619e"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403465",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403453,
+          "path": "VS05/VS05_Resting_Mindray.mat",
+          "size_bytes": 251184,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "32300973db913008323bf0cb973e5b01"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403453",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403501,
+          "path": "VS06/VS06_Apnea.mat",
+          "size_bytes": 423678,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "6098fe27852ff7857d9d1e759a74cf2b"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403501",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403533,
+          "path": "VS06/VS06_Apnea_Mindray.mat",
+          "size_bytes": 254386,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "a72a9ae5c36a6bb7bbee7b5f922b43ef"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403533",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403484,
+          "path": "VS06/VS06_Resting.mat",
+          "size_bytes": 427257,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "2a1ecce960e9bb3b1388c6d3ed9548aa"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403484",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403466,
+          "path": "VS06/VS06_Resting_Mindray.mat",
+          "size_bytes": 257276,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "03c21657d1289e3761a1cc767d13f05a"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403466",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403522,
+          "path": "VS07/VS07_Apnea.mat",
+          "size_bytes": 421334,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "6662af58524624980cde7600518fdaa9"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403522",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403524,
+          "path": "VS07/VS07_Apnea_Mindray.mat",
+          "size_bytes": 217835,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "86b8a05af73e8197133499ef5c12eec3"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403524",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403531,
+          "path": "VS07/VS07_Resting.mat",
+          "size_bytes": 426761,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "6a5f2b0d57320515e8a2d07b8dab5569"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403531",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403452,
+          "path": "VS07/VS07_Resting_Mindray.mat",
+          "size_bytes": 215735,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "61688028db59021ef93a76e67007bc8c"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403452",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403475,
+          "path": "VS08/VS08_Apnea.mat",
+          "size_bytes": 420055,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "24511f9bee66bda6694fd660e0b1e716"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403475",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403502,
+          "path": "VS08/VS08_Apnea_Mindray.mat",
+          "size_bytes": 198433,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "33aaa9049ddb56c40e47646d2d8d2d52"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403502",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403467,
+          "path": "VS08/VS08_Resting.mat",
+          "size_bytes": 424202,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "e7aece9560b95489df01d2dd3f23e45c"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403467",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403511,
+          "path": "VS08/VS08_Resting_Mindray.mat",
+          "size_bytes": 198660,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "9232b8ccd2ba75bd406756bb10d0fe89"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403511",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403493,
+          "path": "VS09/VS09_Apnea.mat",
+          "size_bytes": 422746,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "45b7cc6fc727cb7bf9b2aebe1427d058"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403493",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403486,
+          "path": "VS09/VS09_Apnea_Mindray.mat",
+          "size_bytes": 216583,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "a2a3c92cab09c8c9f26e8b08b22146a6"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403486",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403515,
+          "path": "VS09/VS09_Resting.mat",
+          "size_bytes": 426858,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "8970d7e644a8038fd80ad4af2fe93dd6"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403515",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403450,
+          "path": "VS09/VS09_Resting_Mindray.mat",
+          "size_bytes": 213327,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "ce5211a5328dddbaaa27bea8961413b2"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403450",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403517,
+          "path": "VS10/VS10_Apnea.mat",
+          "size_bytes": 419997,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "f6fac6900b9854d3ba1f1a5a859f22ac"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403517",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403499,
+          "path": "VS10/VS10_Apnea_Mindray.mat",
+          "size_bytes": 255276,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "fdcb2be11a7c6ecd62969d535dbf274b"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403499",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403462,
+          "path": "VS10/VS10_Resting.mat",
+          "size_bytes": 424999,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "378853f661adfdaa86cae40482fb92db"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403462",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403527,
+          "path": "VS10/VS10_Resting_Mindray.mat",
+          "size_bytes": 255266,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "b4998671d80edbc3b0d9309cea42fee7"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403527",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403485,
+          "path": "VS11/VS11_Apnea.mat",
+          "size_bytes": 422960,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "afa434546d1fecfb41b14886eddaa40c"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403485",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403498,
+          "path": "VS11/VS11_Apnea_Mindray.mat",
+          "size_bytes": 224830,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "7695a72bdece747d1ae6103c6b1448a4"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403498",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403508,
+          "path": "VS11/VS11_Resting.mat",
+          "size_bytes": 426719,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "213a25b16b037d515e9a386053ec4b10"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403508",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403540,
+          "path": "VS11/VS11_Resting_Mindray.mat",
+          "size_bytes": 229739,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "f35342ab246940a16e89c5a76aca6923"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403540",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403525,
+          "path": "VS12/VS12_Apnea.mat",
+          "size_bytes": 422511,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "782e801a98af275cf095d9e38ad61cdb"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403525",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403491,
+          "path": "VS12/VS12_Apnea_Mindray.mat",
+          "size_bytes": 213497,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "eb4271d35c8335c3e2a12b985a9292b3"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403491",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403496,
+          "path": "VS12/VS12_Resting.mat",
+          "size_bytes": 427129,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "7564cd7a3f08d007bee93589dce8eec4"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403496",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403476,
+          "path": "VS12/VS12_Resting_Mindray.mat",
+          "size_bytes": 211756,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "f4ac5a0425f663d1b16fb65d9a6039f9"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403476",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403528,
+          "path": "VS13/VS13_Apnea.mat",
+          "size_bytes": 421956,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "a787c53d811565971d7833afeeb19543"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403528",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403526,
+          "path": "VS13/VS13_Apnea_Mindray.mat",
+          "size_bytes": 228474,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "4a6199e7a0ef741fbbfc6f228d82e1a7"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403526",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403545,
+          "path": "VS13/VS13_Resting.mat",
+          "size_bytes": 425707,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "44e1bcaf8fbd8dc28510d4ec8e6fb225"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403545",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403541,
+          "path": "VS13/VS13_Resting_Mindray.mat",
+          "size_bytes": 224970,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "862f8af0407393124a9173cd7a80115f"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403541",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403469,
+          "path": "VS14/VS14_Apnea.mat",
+          "size_bytes": 416645,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "c415e83bdae5d70f7cf5f39a2c0f1e98"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403469",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403459,
+          "path": "VS14/VS14_Apnea_Mindray.mat",
+          "size_bytes": 222907,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "91ca3bfca499289143f03513a923ab9b"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403459",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403455,
+          "path": "VS14/VS14_Resting.mat",
+          "size_bytes": 426523,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "2e59f4dfcea5d5cf26ff70ff31885f3c"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403455",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403464,
+          "path": "VS14/VS14_Resting_Mindray.mat",
+          "size_bytes": 228911,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "b0ed98050be14d8735dd4fc8e1145ec7"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403464",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403535,
+          "path": "VS15/VS15_Apnea.mat",
+          "size_bytes": 418777,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "eef871ca5914b30516426510435b8f74"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403535",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403495,
+          "path": "VS15/VS15_Apnea_Mindray.mat",
+          "size_bytes": 218362,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "0e87b6aab621098a01b4dfad3d284295"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403495",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403506,
+          "path": "VS15/VS15_Resting.mat",
+          "size_bytes": 425013,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "d015abde7abb2d499d8f5a00c6adee36"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403506",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403478,
+          "path": "VS15/VS15_Resting_Mindray.mat",
+          "size_bytes": 213751,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "4d7e6c8b6ee8cece2e2f6201cbb06960"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403478",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403480,
+          "path": "VS16/VS16_Apnea.mat",
+          "size_bytes": 423918,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "37c2c107a305b905e4083690780556e0"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403480",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403539,
+          "path": "VS16/VS16_Apnea_Mindray.mat",
+          "size_bytes": 233064,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "52c7db8b95c33b981ae6e31d3fac1ea1"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403539",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403477,
+          "path": "VS16/VS16_Resting.mat",
+          "size_bytes": 429481,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "c50f6e6cf564bc7d10c53c4becc02a18"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403477",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403490,
+          "path": "VS16/VS16_Resting_Mindray.mat",
+          "size_bytes": 229110,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "b654a04548252edc27d29a84b19db989"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403490",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403520,
+          "path": "VS17/VS17_Apnea.mat",
+          "size_bytes": 417788,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "9102961b3415557e6e4ee6f49e0dbaea"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403520",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403516,
+          "path": "VS17/VS17_Apnea_Mindray.mat",
+          "size_bytes": 206385,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "8883c7343ec19e616ae628fe960f0588"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403516",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403543,
+          "path": "VS17/VS17_Resting.mat",
+          "size_bytes": 423641,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "11f5a9d990924f0c04a39234d71caf06"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403543",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403497,
+          "path": "VS17/VS17_Resting_Mindray.mat",
+          "size_bytes": 211355,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "c2f01aaca62d125e1e3126591c0f105c"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403497",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403519,
+          "path": "VS18/VS18_Apnea.mat",
+          "size_bytes": 420337,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "0fa76acd435edb489d51446d1927476a"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403519",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403534,
+          "path": "VS18/VS18_Apnea_Mindray.mat",
+          "size_bytes": 240621,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "9aea7263c06516b4f6c52dac3e318e94"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403534",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403482,
+          "path": "VS18/VS18_Resting.mat",
+          "size_bytes": 413096,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "dc1aedda52241ebf0f3dd9b2c177ae25"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403482",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403500,
+          "path": "VS18/VS18_Resting_Mindray.mat",
+          "size_bytes": 242518,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "0575d4e39bd6e69f59cff2260fc21e6a"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403500",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403538,
+          "path": "VS19/VS19_Apnea.mat",
+          "size_bytes": 420767,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "1c0102f6fc751a1ebf53be252434c45b"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403538",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403474,
+          "path": "VS19/VS19_Apnea_Mindray.mat",
+          "size_bytes": 236045,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "717276b0876bfea62b4acf866d0a7d76"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403474",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403505,
+          "path": "VS19/VS19_Resting.mat",
+          "size_bytes": 425562,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "620df2915faff43622daa388723b90ab"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403505",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403537,
+          "path": "VS19/VS19_Resting_Mindray.mat",
+          "size_bytes": 239692,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "05036fa75ca44b3b6bc91a93166d3c01"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403537",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403481,
+          "path": "VS20/VS20_Apnea.mat",
+          "size_bytes": 424970,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "bf19a8de650f7bc15a457e6147f31912"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403481",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403518,
+          "path": "VS20/VS20_Apnea_Mindray.mat",
+          "size_bytes": 225775,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "357c02be5f696f5c78eb263035e397c8"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403518",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403460,
+          "path": "VS20/VS20_Resting.mat",
+          "size_bytes": 425658,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "cb2a801987c972cab9aff9415c4eda0c"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403460",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403483,
+          "path": "VS20/VS20_Resting_Mindray.mat",
+          "size_bytes": 233082,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "0f8d2f3794d14e754c22e0cd017999ca"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403483",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403532,
+          "path": "VS21/VS21_Apnea.mat",
+          "size_bytes": 418155,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "f6ca00f203f417d8d6632872fe24ab69"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403532",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403489,
+          "path": "VS21/VS21_Apnea_Mindray.mat",
+          "size_bytes": 255125,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "65ed6436ddde32f1ff9c44d553425504"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403489",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403542,
+          "path": "VS21/VS21_Resting.mat",
+          "size_bytes": 411187,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "bacad50c2a8c15f073ca43f2ed93696f"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403542",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403530,
+          "path": "VS21/VS21_Resting_Mindray.mat",
+          "size_bytes": 248494,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "8a6e7755d117c042e57068a73bbccefd"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403530",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403451,
+          "path": "VS22/VS22_Apnea.mat",
+          "size_bytes": 423095,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "8c38dff2f7a5f4d3dc0668f1a48b39ac"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403451",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403507,
+          "path": "VS22/VS22_Apnea_Mindray.mat",
+          "size_bytes": 230864,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "f6c085359971239cc054cd7bfef9133d"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403507",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403454,
+          "path": "VS22/VS22_Resting.mat",
+          "size_bytes": 425019,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "1ae2058894bed662b485697e95f87827"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403454",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403488,
+          "path": "VS22/VS22_Resting_Mindray.mat",
+          "size_bytes": 231443,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "14fc2efa0b84fe78a8311468cc71e3c6"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403488",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403529,
+          "path": "VS23/VS23_Apnea.mat",
+          "size_bytes": 424305,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "7803cbfce89b39873d8e24686db69416"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403529",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403512,
+          "path": "VS23/VS23_Apnea_Mindray.mat",
+          "size_bytes": 227705,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "001ec3e133ed32beadd4b94162417099"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403512",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403461,
+          "path": "VS23/VS23_Resting.mat",
+          "size_bytes": 424938,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "079a23b7793967123b39edbd6253a769"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403461",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403510,
+          "path": "VS23/VS23_Resting_Mindray.mat",
+          "size_bytes": 225264,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "d55fa884b1f7865dcfdc60f37a7a3c94"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403510",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403471,
+          "path": "VS24/VS24_Apnea.mat",
+          "size_bytes": 421167,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "0c932074a893d0dfd42f8f1b1ac6f530"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403471",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403523,
+          "path": "VS24/VS24_Apnea_Mindray.mat",
+          "size_bytes": 215810,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "8910d6984fcb69966df2249c0ce1da50"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403523",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403457,
+          "path": "VS24/VS24_Resting.mat",
+          "size_bytes": 427360,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "8485be5cd7bc0f5236f0d1983f0c5e77"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403457",
+          "content_type": "application/matlab-mat"
+        },
+        {
+          "file_id": 403504,
+          "path": "VS24/VS24_Resting_Mindray.mat",
+          "size_bytes": 1411993,
+          "restricted": false,
+          "expected_checksum": {
+            "type": "MD5",
+            "value": "8ab71504cb0cea28c207acf3c8ce8246"
+          },
+          "data_access_api": "https://dataverse.csuc.cat/api/access/datafile/403504",
+          "content_type": "application/matlab-mat"
+        }
+      ],
+      "total_size_label": "32,448,215 bytes for uploaded originals; 32,435,335 bytes for repository ingested representations",
+      "license": "CC0-1.0",
+      "limitations": [
+        "Two 2-minute scenarios/person; instructed breath hold.",
+        "NTP left up to 3 s deviation; subsequent signal alignment used; reported fine lag is not independent physiological timing accuracy.",
+        "Cuff BP is measured after recording; no continuous pressure supervision.",
+        "Use only author-linked CORA mirror and verify duplicate identities before archiving."
+      ],
+      "evidence": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13184033/",
+          "kind": "primary_full_text_PubMed_connector"
+        },
+        {
+          "url": "https://github.com/Rc-W024/VS_DATASET/blob/main/HEALTHY.md",
+          "kind": "primary_author_repository",
+          "blob_sha": "2cbbb772045e00830c020b20b69518590a80f704"
+        },
+        {
+          "url": "https://b2find.eudat.eu/dataset/fca95437-0172-51e3-8687-17ddabda8a43",
+          "kind": "discovery_only_secondary_metadata",
+          "web_ref": "turn667349651search1"
+        },
+        {
+          "url": "https://dataverse.csuc.cat/api/datasets/:persistentId/?persistentId=doi:10.34810/data2962",
+          "kind": "primary_API_metadata",
+          "local_receipt": "catalogue/cora120-primary-metadata-1.3.json",
+          "sha256": "2130c3c40a112f4fed094ea98a6cbdb5577dccd7ea491f96f5cd956c95b15b52",
+          "reviewers": [
+            "reference_benchmark",
+            "source_census"
+          ]
+        },
+        {
+          "url": "https://guides.dataverse.org/en/latest/api/dataaccess.html",
+          "kind": "primary_repository_software_documentation"
+        },
+        {
+          "url": "https://guides.dataverse.org/en/5.7/admin/troubleshooting.html",
+          "kind": "primary_repository_software_documentation"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "eligible",
+          "conditions": "Bounded intake of CORA 1.3 uploaded originals only; request format=original for file403509; verify listed MD5 and original sizes in Actions and calculate preservation SHA-256. No physiological recordings acquired by census.",
+          "exact_objects_verified": true,
+          "pinned_preservation_checksum": "2130c3c40a112f4fed094ea98a6cbdb5577dccd7ea491f96f5cd956c95b15b52",
+          "expected_checksum_source": "catalogue/cora120-objects-1.3.json",
+          "checksum_verification_scope": "primary source expected MD5 hashes; actual waveform byte verification and preservation SHA-256 pending"
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC0-1.0",
+        "license_verification_basis": "Primary CORA version 1.3 API dataset license; no file restrictions",
+        "redistribution": "CC0 imposes no copyright redistribution conditions; separate privacy and scientific publication review retained",
+        "derivative_datasets": "CC0 permits derivative reuse; generated quantities require provenance labels",
+        "model_training": "no copyright restriction under CC0; task-specific scientific eligibility and privacy assessment remain",
+        "model_weight_publication": "CC0 copyright permission does not establish safe model-weight publication; review separately",
+        "commercial_use": "not_prohibited_by_CC0",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true
+      },
+      "source_type": "dataset",
+      "participant_count": 24,
+      "dataset_id": "cora:vitalsense120",
+      "original_source_url": "https://doi.org/10.21227/wq68-sv85",
+      "source_release_time": "2026-09-16T10:11:45Z",
+      "rights_evidence": "Primary CORA API metadata, explicit dataset license, all file restrictions false",
+      "object_manifest": "catalogue/cora120-objects-1.3.json",
+      "total_size_bytes": 32448215,
+      "version_reconciliation": {
+        "previous_claim": "CORA version1.2 from secondary harvested metadata",
+        "verified_current": "CORA version1.3 from primary API",
+        "decision": "Preserve earlier discovery receipt; primary1.3 supersedes current-version inference. No claim of byte identity with IEEE source."
+      },
+      "representation_policy": "Preserve uploaded originals. Dataverse tabular default is converted TSV; request format=original for the workbook because the published checksum identifies the uploaded original.",
+      "format_contract": "catalogue/cora120-format-contract.json"
+    },
+    {
+      "id": "mmecg",
+      "title": "MMECG / RCG2ECG",
+      "canonical_url": "https://github.com/jinbochen0823/RCG2ECG",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "FMCW_radar_77GHz",
+        "ECG"
+      ],
+      "population": "Adult laboratory participants in quasi-static supine posture",
+      "participants": 35,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "README blob 7e6cbc39ee2302ce9190d27a5fd97649ed21bbce",
+      "identifiers": [
+        "10.1109/TMC.2022.3214721"
+      ],
+      "pairing": "synchronised_within_recording",
+      "representation": "Author-processed 4D cardiac-motion arrays RCG with ECG and position coordinates; not raw radar ADC.",
+      "released_objects": [
+        {
+          "name": "trial_index.mat",
+          "object_identity_status": "documented_but_access_controlled",
+          "fields": [
+            "RCG",
+            "ECG",
+            "posXYZ",
+            "id",
+            "age",
+            "gender",
+            "physistatus"
+          ]
+        }
+      ],
+      "license": "institutional_data_agreement",
+      "limitations": [
+        "Only 4.55 hours of described 10 hours released; remainder withheld for privacy authorization.",
+        "README participant total is 35 while listed sexes sum to 36; defect must be reconciled.",
+        "Electrical ECG and mechanical RCG remain distinct."
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/jinbochen0823/RCG2ECG/blob/main/README.md",
+          "kind": "primary_author_repository",
+          "blob_sha": "7e6cbc39ee2302ce9190d27a5fd97649ed21bbce"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "restricted",
+          "conditions": "blocked_requires_signed_and_institutionally_stamped_agreement",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "institutional_data_agreement",
+        "license_verification_basis": "restriction_verified; no acquisition agreement executed",
+        "redistribution": "not_established",
+        "derivative_datasets": "not_established",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "not_established",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": 35
+    },
+    {
+      "id": "empd",
+      "title": "EMPD event/RGB/PPG",
+      "canonical_url": "https://zenodo.org/records/18765701",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "event_camera",
+        "laser_660nm",
+        "RGB_video",
+        "PPG"
+      ],
+      "population": "Rest and post-exercise volunteers",
+      "participants": 83,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "v2 Part 1 of 9",
+      "identifiers": [
+        "10.5281/zenodo.18765701",
+        "arXiv:2603.26699v1"
+      ],
+      "records": 193,
+      "record_duration_seconds": 68,
+      "pairing": "simultaneous_multimodal_documented; operational_alignment_unverified",
+      "representation": "Wrist event streams, compressed/downsampled facial RGB, finger PPG.",
+      "released_objects": [
+        {
+          "name": "EPMD_metadata.csv",
+          "size_label": "7.6 kB",
+          "reported_md5": "5fc27ec1652ddd69408c6c00c5de8d07"
+        },
+        {
+          "name": "EPMD_Part_01.tar",
+          "size_label": "46.4 GB",
+          "reported_md5": "4ac30ffae5614aa242fd1aaafe1485c1"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "rights_evidence": "Primary Zenodo record",
+      "limitations": [
+        "Microsecond event timestamps are not microsecond physiological accuracy.",
+        "Nine archive parts; EPMD filename spelling differs from EMPD name.",
+        "Laser-assisted wrist sensing does not establish passive bedside or ICU applicability."
+      ],
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/18765701",
+          "kind": "primary_live_record",
+          "web_ref": "turn607009251view3"
+        },
+        {
+          "url": "https://arxiv.org/html/2603.26699v1",
+          "kind": "primary_preprint",
+          "web_ref": "turn940822192view5"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "rights_eligible; raw_acquisition_deferred_for_size_and_biometric_review",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "license_verification_basis": "primary_repository_record",
+        "redistribution": "CC_BY_attribution_and_privacy_gate",
+        "derivative_datasets": "CC_BY_attribution_and_privacy_gate",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "not_prohibited_by_CC_BY",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true
+      },
+      "source_type": "dataset",
+      "participant_count": 83
+    },
+    {
+      "id": "omusense23",
+      "title": "OMuSense-23",
+      "canonical_url": "https://zenodo.org/records/12705176",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "FMCW_radar_76_81GHz",
+        "derived_RGB_rPPG",
+        "derived_depth"
+      ],
+      "population": "Healthy adult volunteers; breathing-affecting disease excluded",
+      "participants": 50,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "v3",
+      "identifiers": [
+        "10.5281/zenodo.12705176",
+        "arXiv:2407.06137",
+        "10.1109/JIOT.2026.3720896"
+      ],
+      "pairing": "within_participant_pose_session_software_synchronised",
+      "representation": "Three preprocessed radar traces plus camera-derived traces; raw RGB explicitly not released by paper.",
+      "released_objects": [
+        {
+          "name": "OMuSense-23-Zenodo.tar.gz",
+          "size_label": "120.4 MB",
+          "reported_md5": "95b0019a23ca43052ab71b9be091e35e"
+        }
+      ],
+      "license": "current_record_license_not_visible; older_version_11220602_reports_CC_BY_4_0",
+      "limitations": [
+        "Do not transfer older-version or article CC BY license to current data without verification.",
+        "No independent ECG/PPG/airflow reference established in reviewed primary publication; do not create rate-accuracy ground truth from derived traces.",
+        "Scripted normal/reading/guided/breath-hold tasks; not clinical apnoea.",
+        "Acquisition video description does not establish raw-video release."
+      ],
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/12705176",
+          "kind": "primary_indexed_record",
+          "web_ref": "turn667349651search2"
+        },
+        {
+          "url": "https://oulurepo.oulu.fi/server/api/core/bitstreams/a152854c-5491-4d3c-ab69-0b75b9f98b29/content",
+          "kind": "primary_publication",
+          "web_ref": "turn894536753view1"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "blocked_pending_exact_version_license",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "current_record_license_not_visible; older_version_11220602_reports_CC_BY_4_0",
+        "license_verification_basis": "current_primary_license_unverified",
+        "redistribution": "pending",
+        "derivative_datasets": "pending",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "pending",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": false,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": 50
+    },
+    {
+      "id": "physdrive",
+      "title": "PhysDrive",
+      "canonical_url": "https://github.com/WJULYW/PhysDrive-Dataset",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "RGB_video",
+        "NIR_video",
+        "mmWave_radar",
+        "ECG",
+        "BVP",
+        "respiration",
+        "SpO2"
+      ],
+      "population": "In-vehicle drivers; not critical care",
+      "participants": 48,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "README blob a9dc17b0ae1e964caa000d4f6a99a2cf7987851c",
+      "identifiers": [
+        "arXiv:2507.19172"
+      ],
+      "pairing": "paired_modalities_in_full_cohort; public_optical_subset_one_subject",
+      "representation": "Public subset: cropped radar tensors plus ECG/respiration; one participant raw RGB/NIR and processed references. Full raw cohort access controlled.",
+      "released_objects": [
+        {
+          "name": "mmwave.mat",
+          "object_identity_status": "author_documented",
+          "shape": "(8,16,8) Doppler/angle/range"
+        },
+        {
+          "name": "ecg.mat",
+          "object_identity_status": "author_documented"
+        },
+        {
+          "name": "resp.mat",
+          "object_identity_status": "author_documented"
+        },
+        {
+          "name": "RGB.mp4",
+          "object_identity_status": "one_subject_sample_documented"
+        },
+        {
+          "name": "IR.mp4",
+          "object_identity_status": "one_subject_sample_documented"
+        }
+      ],
+      "license": "academic_noncommercial_dataset_terms; MIT applies to repository software",
+      "limitations": [
+        "Supplied jasontangxf URL is a fork; canonical upstream has updated access contact.",
+        "All-cohort multimodal fusion cannot be claimed from one-subject optical subset.",
+        "Repository MIT license does not override dataset use restrictions."
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/WJULYW/PhysDrive-Dataset/blob/main/README.md",
+          "kind": "primary_author_repository",
+          "blob_sha": "a9dc17b0ae1e964caa000d4f6a99a2cf7987851c"
+        },
+        {
+          "url": "https://github.com/WJULYW/PhysDrive-Dataset/blob/main/LICENSE",
+          "kind": "software_license_only",
+          "blob_sha": "a6bb0d2bfbe07a7c5e8fe9c91a03b9314bbfccc5"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "full_raw_blocked_agreement; public_subset_pending_Kaggle_terms_and_file_manifest",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "academic_noncommercial_dataset_terms; MIT applies to repository software",
+        "license_verification_basis": "current_primary_license_unverified",
+        "redistribution": "not_established",
+        "derivative_datasets": "pending_noncommercial_terms_review",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "prohibited_by_author_dataset_terms",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": false,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": 48
+    },
+    {
+      "id": "cohface",
+      "title": "COHFACE",
+      "canonical_url": "https://zenodo.org/records/4081054",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "RGB_video",
+        "BVP",
+        "respiratory_reference"
+      ],
+      "population": "Adult volunteers",
+      "participants": 40,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "v1",
+      "identifiers": [
+        "10.5281/zenodo.4081054"
+      ],
+      "pairing": "simultaneous_video_reference",
+      "representation": "160 one-minute facial videos with physiological recordings",
+      "released_objects": [],
+      "license": "institutional_EULA_noncommercial_research",
+      "limitations": [
+        "Public catalogue is not an open download.",
+        "Permanent-position signatory and institutional email requested."
+      ],
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/4081054",
+          "kind": "primary_indexed_record",
+          "web_ref": "turn391920799search0"
+        },
+        {
+          "url": "https://www.idiap.ch/en/dataset/cohface/",
+          "kind": "primary_institutional_record",
+          "web_ref": "turn403662794view2"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "restricted",
+          "conditions": "blocked_restricted_files_and_eligible_institutional_signatory",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "institutional_EULA_noncommercial_research",
+        "license_verification_basis": "restriction_verified; no acquisition agreement executed",
+        "redistribution": "not_established",
+        "derivative_datasets": "agreement_required",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "prohibited",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": 40
+    },
+    {
+      "id": "ubfc_rppg",
+      "title": "UBFC-rPPG",
+      "canonical_url": "https://sites.google.com/view/ybenezeth/ubfcrppg",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "RGB_video",
+        "finger_PPG",
+        "PPG_heart_rate"
+      ],
+      "population": "Indoor seated volunteers with static or mathematical-task protocol",
+      "participants": null,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "unversioned_author_page",
+      "identifiers": [],
+      "pairing": "video_and_CMS50E_reference_acquired_together",
+      "representation": "Uncompressed RGB video 640x480 at 30 fps; PPG waveform and HR references",
+      "released_objects": [
+        {
+          "name": "dataset_1",
+          "object_identity_status": "8_videos_advertised"
+        },
+        {
+          "name": "dataset_2",
+          "object_identity_status": "42_of_46_videos_advertised"
+        }
+      ],
+      "license": "research_purpose_statement; complete_dataset_license_not_established",
+      "limitations": [
+        "Do not infer blanket redistribution rights from Drive/OneDrive links.",
+        "Facial-video privacy gate needed."
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/ybenezeth/ubfcrppg",
+          "kind": "primary_author_page",
+          "web_ref": "turn403662794view3"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "blocked_pending_terms_and_object_manifest",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "research_purpose_statement; complete_dataset_license_not_established",
+        "license_verification_basis": "current_primary_license_unverified",
+        "redistribution": "not_established",
+        "derivative_datasets": "not_established",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "not_established",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": false,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": null
+    },
+    {
+      "id": "imvia_nir",
+      "title": "IMVIA-NIR",
+      "canonical_url": "https://sites.google.com/view/ybenezeth/imvia-nir",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "NIR_video_850nm",
+        "wrist_BVP"
+      ],
+      "population": "Indoor volunteers, still and talking",
+      "participants": 10,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "unversioned_author_page",
+      "identifiers": [],
+      "pairing": "manually_synchronised_video_and_Empatica_E4",
+      "representation": "20 MJPEG videos 1280x1024 at 20 fps; BVP.csv at 64 Hz",
+      "released_objects": [
+        {
+          "name": "BVP.csv",
+          "object_identity_status": "author_documented"
+        }
+      ],
+      "license": "not_established",
+      "limitations": [
+        "Manual synchronisation uncertainty and saturated videos documented.",
+        "Not appropriate for fine pulse-arrival timing until independently aligned."
+      ],
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/ybenezeth/imvia-nir",
+          "kind": "primary_author_page",
+          "web_ref": "turn653118531view2"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "blocked_pending_terms_and_manifest",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "not_established",
+        "license_verification_basis": "current_primary_license_unverified",
+        "redistribution": "not_established",
+        "derivative_datasets": "not_established",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "not_established",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": false,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": 10
+    },
+    {
+      "id": "lcas_thermal",
+      "title": "L-CAS thermal physiology",
+      "canonical_url": "https://lcas.lincoln.ac.uk/wp/research/data-sets-software/lcas-thermal-physiological-monitoring-dataset/",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "radiometric_thermal_LWIR",
+        "respiratory_reference",
+        "heart_rate_reference"
+      ],
+      "population": "Laboratory volunteers, static then head motion",
+      "participants": null,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "unversioned_institutional_page",
+      "identifiers": [],
+      "pairing": "thermal_and_reference_provided; reference_timing_details_pending",
+      "representation": "Optris PI-450 thermal ROS bags; temperature encoding documented; reference files advertised",
+      "released_objects": [
+        {
+          "name": "ROSBAG files",
+          "object_identity_status": "download_link_observed"
+        },
+        {
+          "name": "Ground Truth files",
+          "object_identity_status": "download_link_observed"
+        }
+      ],
+      "license": "CC-BY-NC-SA-3.0",
+      "limitations": [
+        "Page says 27 Hz acquisition but camera table says 10 Hz; resolve from file timestamps.",
+        "Reference instrument and annotation semantics require verification."
+      ],
+      "evidence": [
+        {
+          "url": "https://lcas.lincoln.ac.uk/wp/research/data-sets-software/lcas-thermal-physiological-monitoring-dataset/",
+          "kind": "primary_institutional_page",
+          "web_ref": "turn653118531view3"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "rights_eligible_noncommercial_pending_object_manifest",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC-BY-NC-SA-3.0",
+        "license_verification_basis": "primary_institutional_terms",
+        "redistribution": "noncommercial_sharealike_attribution_and_privacy_gate",
+        "derivative_datasets": "noncommercial_sharealike_attribution",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "prohibited",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true
+      },
+      "source_type": "dataset",
+      "participant_count": null
+    },
+    {
+      "id": "mmpd",
+      "title": "MMPD",
+      "canonical_url": "https://github.com/McJackTang/MMPD_rPPG_dataset",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "mobile_RGB_video",
+        "PPG_reference"
+      ],
+      "population": "Volunteers across motion, lighting and skin-tone conditions",
+      "participants": 33,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "unversioned_current_repository",
+      "identifiers": [
+        "arXiv:2302.03840"
+      ],
+      "pairing": "documented_but_not_intake_verified",
+      "representation": "About 11 h; full 370 GB, mini 48 GB as advertised",
+      "released_objects": [],
+      "license": "academic_noncommercial_agreement; repository_MIT_is_software_only",
+      "limitations": [
+        "Public code does not make underlying dataset open.",
+        "Raw and reduced-resolution products require distinct versions."
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/McJackTang/MMPD_rPPG_dataset",
+          "kind": "primary_indexed_author_repository",
+          "web_ref": "turn426713447search5"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "restricted",
+          "conditions": "blocked_data_release_agreement_and_author_access",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "academic_noncommercial_agreement; repository_MIT_is_software_only",
+        "license_verification_basis": "restriction_verified; no acquisition agreement executed",
+        "redistribution": "not_established",
+        "derivative_datasets": "agreement_required",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "prohibited",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": 33
+    },
+    {
+      "id": "thermal_mask",
+      "title": "Thermal mask-breath recordings",
+      "canonical_url": "https://zenodo.org/records/10244188",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "thermal_facial_video"
+      ],
+      "population": "Masked volunteers; population details unverified",
+      "participants": null,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "v1",
+      "identifiers": [
+        "10.5281/zenodo.10244188"
+      ],
+      "pairing": "reference_pairing_not_established",
+      "representation": "4-second thermal facial clips of a breath with mask configurations",
+      "released_objects": [],
+      "license": "CC-BY-NC-ND indicated; files restricted",
+      "limitations": [
+        "Not a continuous respiratory-rate validation set by default.",
+        "No independent physiological reference verified."
+      ],
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/10244188",
+          "kind": "primary_indexed_record",
+          "web_ref": "turn391920799search4"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "restricted",
+          "conditions": "blocked_requires_access_request",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC-BY-NC-ND indicated; files restricted",
+        "license_verification_basis": "restriction_verified; no acquisition agreement executed",
+        "redistribution": "not_authorized",
+        "derivative_datasets": "ND_restriction_requires_review",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "prohibited",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": null
+    },
+    {
+      "id": "paediatric_stereo_psg",
+      "title": "Paediatric stereo sleep-sound study",
+      "canonical_url": "https://doi.org/10.3390/s25165093",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "stereo_acoustics",
+        "PSG_context"
+      ],
+      "population": "Children in a sleep laboratory",
+      "participants": 6,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "2025_article",
+      "identifiers": [
+        "10.3390/s25165093"
+      ],
+      "pairing": "recorded_during_PSG; released_joint_objects_not_established",
+      "representation": "No public data objects located; author-request access only",
+      "released_objects": [],
+      "license": "no_public_dataset_license",
+      "limitations": [
+        "91.16% refers to four-way sound classification, not EEG-defined sleep staging.",
+        "Six patients and sound-segment validation do not establish participant-independent clinical accuracy."
+      ],
+      "evidence": [
+        {
+          "url": "https://www.mdpi.com/1424-8220/25/16/5093",
+          "kind": "primary_publication",
+          "web_ref": "turn500025243view2"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "restricted",
+          "conditions": "blocked_reasonable_request_to_author",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "no_public_dataset_license",
+        "license_verification_basis": "restriction_verified; no acquisition agreement executed",
+        "redistribution": "not_authorized",
+        "derivative_datasets": "not_authorized",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "not_established",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "publication_only",
+      "participant_count": 6,
+      "cross_review": {
+        "workstream": "reference_benchmark",
+        "alias": "publication-smetana-2025-acoustics",
+        "source_urls": [
+          "https://www.mdpi.com/1424-8220/25/16/5093"
+        ],
+        "verified_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "icu_video_validation",
+      "title": "Prospective ICU video vital-sign validation",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/42126775/",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "RGB_video",
+        "clinical_HR",
+        "impedance_RR",
+        "ventilator_flow_RR"
+      ],
+      "population": "Critically ill adults in prospective ICU cohort",
+      "participants": 35,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "2026_article",
+      "identifiers": [
+        "10.1007/s10877-026-01440-0",
+        "PMID:42126775",
+        "PMC13562297"
+      ],
+      "pairing": "video_and_clinical_references_in_same_patient",
+      "representation": "Published evaluation; public reusable recording objects not established",
+      "released_objects": [],
+      "license": "article_CC_BY_does_not_establish_data_license",
+      "limitations": [
+        "Reference RR semantics differ between spontaneous breathing and ventilation.",
+        "Approximately 67% of data included; coverage must accompany accuracy.",
+        "Publication provides translational evidence, not a downloadable benchmark or clinical approval.",
+        "Reference workstream verified full text explicitly withholding identifiable recordings."
+      ],
+      "evidence": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42126775/",
+          "kind": "primary_publication_metadata"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13562297/",
+          "kind": "primary_partial_full_text_PubMed_connector",
+          "read_text_ranges": [
+            [
+              0,
+              4000
+            ],
+            [
+              26000,
+              30387
+            ]
+          ]
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "blocked_no_verified_public_release",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "literature_evidence_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "article_CC_BY_does_not_establish_data_license",
+        "license_verification_basis": "current_primary_license_unverified",
+        "redistribution": "not_authorized",
+        "derivative_datasets": "not_authorized",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "not_established",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": false,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "publication_only",
+      "participant_count": 35,
+      "cross_review": {
+        "workstream": "reference_benchmark",
+        "alias": "publication-cramer-2026-icu",
+        "source_urls": [
+          "https://link.springer.com/article/10.1007/s10877-026-01440-0"
+        ],
+        "verified_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "fcs21_depth",
+      "title": "FCS21 Breathing In-Depth",
+      "canonical_url": "https://ubi29.informatik.uni-siegen.de/usi/data_fcs21.html",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "RGBD_depth",
+        "respiratory_reference_pending_verification"
+      ],
+      "population": "Volunteers across posture, distance and motion conditions",
+      "participants": 19,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "2021_dataset_unversioned_page",
+      "identifiers": [
+        "10.3389/fcomp.2021.757277"
+      ],
+      "pairing": "reference_pairing_requires_primary_methods_check",
+      "representation": "Depth recordings, advertised archive 21.4 GB",
+      "released_objects": [
+        {
+          "name": "FCS21 archive",
+          "object_identity_status": "download_link_observed"
+        }
+      ],
+      "license": "custom_scientific_noncommercial_with_attribution",
+      "limitations": [
+        "Verify independent respiration reference and timing before numerical agreement analysis.",
+        "Do not equate depth chest displacement with airflow."
+      ],
+      "evidence": [
+        {
+          "url": "https://ubi29.informatik.uni-siegen.de/usi/data_fcs21.html",
+          "kind": "primary_institutional_page",
+          "web_ref": "turn713730819view0"
+        },
+        {
+          "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2021.757277/full",
+          "kind": "primary_publication_discovered",
+          "web_ref": "turn713730819view2"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "rights_eligible_for_noncommercial_research_pending_manifest",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "custom_scientific_noncommercial_with_attribution",
+        "license_verification_basis": "primary_institutional_terms",
+        "redistribution": "not_established",
+        "derivative_datasets": "scientific_use_only; redistribution_not_established",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "prohibited",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "dataset",
+      "participant_count": 19
+    },
+    {
+      "id": "smartphone_ultrasound_respiration",
+      "title": "Smartphone sonar respiration study",
+      "canonical_url": "https://doi.org/10.3390/s26175512",
+      "assessed_on": "2026-12-30",
+      "modalities": [
+        "active_acoustic_20kHz",
+        "pulse_oximeter_reference_claim"
+      ],
+      "population": "Two research participants",
+      "participants": 2,
+      "bytes_acquired": 0,
+      "object_integrity": "not_verified",
+      "source_version": "2026_article",
+      "identifiers": [
+        "10.3390/s26175512"
+      ],
+      "pairing": "reference_recording_semantics_unverified",
+      "representation": "No public data objects; data available on reasonable request",
+      "released_objects": [],
+      "license": "no_public_dataset_license",
+      "limitations": [
+        "Assess only respiration research; other article applications are outside this programme.",
+        "Reference described as pulse oximeter; verify whether respiratory rate was independently measured rather than derived.",
+        "Two-person feasibility does not establish bedside validity."
+      ],
+      "evidence": [
+        {
+          "url": "https://www.mdpi.com/1424-8220/26/17/5512",
+          "kind": "primary_publication",
+          "web_ref": "turn713730819view3"
+        }
+      ],
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_described",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "restricted",
+          "conditions": "blocked_requires_author_permission",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "No data acquired or task-specific QC performed",
+          "scope": "research_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific privacy, rights and scientific review not completed"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "no_public_dataset_license",
+        "license_verification_basis": "restriction_verified; no acquisition agreement executed",
+        "redistribution": "not_authorized",
+        "derivative_datasets": "not_authorized",
+        "model_training": "not_explicitly_granted_in_reviewed_source; source-specific assessment required",
+        "model_weight_publication": "not_explicitly_granted_in_reviewed_source; separate privacy and rights gate required",
+        "commercial_use": "not_established",
+        "privacy": "Source participant/session identifiers and physiological signals require data minimisation; raw faces/audio need separate release review.",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false
+      },
+      "source_type": "publication_only",
+      "participant_count": 2
+    },
+    {
+      "id": "physionet-bidmc",
+      "title": "BIDMC PPG and Respiration",
+      "canonical_url": "https://physionet.org/content/bidmc/1.0.0/",
+      "source_version": "1.0.0",
+      "modalities": [
+        "ECG",
+        "contact_PPG",
+        "impedance_respiration",
+        "manual_breaths",
+        "monitor_numerics"
+      ],
+      "population": "critically ill hospital patients",
+      "participants": {
+        "records": 53,
+        "seconds_each": 480,
+        "unique_participants": "verify original MIMIC-II identifiers"
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": [
+        {
+          "path": "bidmc_csv/bidmc_01_Signals.csv",
+          "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Signals.csv",
+          "sha256": "21495169cc36e82352d8e12cc6430927946d02d240b030715088d02396ea2d5c",
+          "role": "observed_monitor_waveforms_in_author_exported_csv",
+          "checksum_evidence": "upstream SHA256SUMS.txt; byte verification pending acquisition"
+        },
+        {
+          "path": "bidmc_csv/bidmc_01_Breaths.csv",
+          "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Breaths.csv",
+          "sha256": "698846517e27e7789d855875bae9774db3c189900efae8e486c300ed5ce58037",
+          "role": "manual_impedance_breath_annotations",
+          "checksum_evidence": "upstream SHA256SUMS.txt; byte verification pending acquisition"
+        },
+        {
+          "path": "bidmc_csv/bidmc_01_Numerics.csv",
+          "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Numerics.csv",
+          "sha256": "27d43794cf2e7150db10e8bfe61d2bfdb26873a8f1629ffc5fbee5c9a4eb6ef5",
+          "role": "monitor_derived_numerics",
+          "checksum_evidence": "upstream SHA256SUMS.txt; byte verification pending acquisition"
+        },
+        {
+          "path": "bidmc_csv/bidmc_01_Fix.txt",
+          "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Fix.txt",
+          "sha256": "5acedc860fdf03ac117b333bc0ef6b6579fe066382ba89abfd14ccc863b83831",
+          "role": "source_subject_session_metadata",
+          "checksum_evidence": "upstream SHA256SUMS.txt; byte verification pending acquisition"
+        }
+      ],
+      "license": "ODC-By-1.0 plus legacy content copying terms",
+      "limitations": [
+        "125Hz waveforms;1Hz numerics",
+        "No contactless channel",
+        "Manual impedance breaths do not measure airflow",
+        "Possible MIMIC ancestry overlap"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/bidmc/1.0.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        },
+        {
+          "url": "https://physionet.org/content/bidmc/view-license/1.0.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        },
+        {
+          "url": "https://physionet.org/content/bidmc/1.0.0/LICENSE",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        },
+        {
+          "url": "https://archive.physionet.org/copying.shtml#data",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": null,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "eligible",
+          "conditions": "Bounded source-specific intake; preserve source terms and verify expected object hashes during Actions execution",
+          "exact_objects_verified": true,
+          "pinned_preservation_checksum": "e28756681318a18d9c682a68cdff65efcaccb3ece40cfccd380540b77a3fdd6d",
+          "expected_checksum_source": "https://physionet.org/files/bidmc/1.0.0/SHA256SUMS.txt",
+          "checksum_verification_scope": "source expected hashes; actual object byte verification pending"
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "ODC-By-1.0 plus legacy content copying terms",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "conditions": [
+          "Attribute dataset authors and PhysioNet.",
+          "Preserve original bytes and original source LICENSE.",
+          "Derived files must have distinct names and source/modification notices, retaining prior notices.",
+          "Do not attempt reidentification.",
+          "Model weight publication is not separately expressed; do not infer an unrestricted blanket grant from database license alone."
+        ],
+        "rights_evidence": [
+          "https://physionet.org/content/bidmc/view-license/1.0.0/",
+          "https://archive.physionet.org/copying.shtml#data"
+        ],
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required",
+          "redistribution": "Verbatim copying with attribution; derived files require distinct names and source/modification notices."
+        }
+      },
+      "identifiers": [
+        "10.13026/C2208R"
+      ],
+      "released_format_inventory": {
+        "formats": [
+          "WFDB",
+          "CSV",
+          "MATLAB"
+        ],
+        "size_display": "207.7 MB"
+      },
+      "dataset_id": "physionet:bidmc"
+    },
+    {
+      "id": "borealis-capnobase",
+      "title": "CapnoBase IEEE TBME Respiratory Rate Benchmark",
+      "canonical_url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/NLB8IT",
+      "source_version": "1.1",
+      "modalities": [
+        "PPG",
+        "ECG",
+        "CO2",
+        "expert_beat_breath_artifact_labels"
+      ],
+      "population": "clinical anesthesia",
+      "participants": {
+        "cases": 42,
+        "seconds_each": 480
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "MATLAB",
+          "TAB",
+          "PNG",
+          "README"
+        ],
+        "size_display": "133323425 bytes in current API"
+      },
+      "license": "custom_download_agreement",
+      "limitations": [
+        "Released2025-11-18;337files;42MATfiles",
+        "Do not train or tune; external benchmark only",
+        "TAB and original CSV bytes differ"
+      ],
+      "evidence": [
+        {
+          "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/NLB8IT",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        },
+        {
+          "url": "https://borealisdata.ca/api/datasets/:persistentId/?persistentId=doi:10.5683/SP2/NLB8IT",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": null,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "metadata_only_terms_admission_pending",
+          "exact_objects_verified": true,
+          "pinned_preservation_checksum": null,
+          "metadata_receipt": "Reference workstream obtained public Dataverse metadata; source version 1.1; no physiological objects acquired"
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "External testing only after terms admission; training and tuning prohibited",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "custom_download_agreement",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "prohibited_for_training_and_tuning; external_testing_only",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Do not train or tune: benchmark metadata explicitly reserves independent testing.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "physionet-vitaldb",
+      "title": "VitalDB",
+      "canonical_url": "https://physionet.org/content/vitaldb/1.0.0/",
+      "source_version": "1.0.0",
+      "modalities": [
+        "ECG",
+        "PPG",
+        "arterial_pressure",
+        "capnography",
+        "airway_pressure",
+        "EEG",
+        "clinical_variables"
+      ],
+      "population": "noncardiac surgery,Seoul",
+      "participants": {
+        "cases": 6388,
+        "subjects": 6090,
+        "group_by": "subjectid"
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "vital",
+          "CSV"
+        ],
+        "size_display": "95.4 GB"
+      },
+      "license": "CC-BY-4.0",
+      "limitations": [
+        "62.5\u2013500Hz waveforms;1\u20137s numeric intervals",
+        "Perioperative not ICU",
+        "Channels vary by case",
+        "Preserve timestamps; library resampling is a transform"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/vitaldb/1.0.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": 6090,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "eligible_selected_pinned_objects",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "not_prohibited_by_CC_BY",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "uq-vitalsigns",
+      "title": "University of Queensland Vital Signs",
+      "canonical_url": "https://outbox.eait.uq.edu.au/uqdliu3/uqvitalsignsdataset/index.html",
+      "source_version": "website_2026-12-30",
+      "modalities": [
+        "anesthesia_waveforms",
+        "trend_parameters"
+      ],
+      "population": "Royal Adelaide surgical anesthesia",
+      "participants": {
+        "cases": 32
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "waveforms",
+          "trends",
+          "plots"
+        ],
+        "size_display": "1.1 GB ZIP;5.5 GB uncompressed"
+      },
+      "license": "CC-BY-NC-3.0 plus supplemental terms",
+      "limitations": [
+        "10ms export resolution not sensor accuracy",
+        "Website permits commercial development but no dataset bundling without permission"
+      ],
+      "evidence": [
+        {
+          "url": "https://outbox.eait.uq.edu.au/uqdliu3/uqvitalsignsdataset/index.html",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": null,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "blocked",
+          "conditions": "metadata_only_exact_object_and_terms_freeze_pending",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC-BY-NC-3.0 plus supplemental terms",
+        "primary_terms_verified": false,
+        "primary_dataset_license_verified": false,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "physionet-mimic4wdb",
+      "title": "MIMIC-IV Waveform Database",
+      "canonical_url": "https://physionet.org/content/mimic4wdb/0.1.0/",
+      "source_version": "0.1.0",
+      "modalities": [
+        "ECG",
+        "PPG",
+        "respiration",
+        "pressure",
+        "numerics"
+      ],
+      "population": "BIDMC ICU",
+      "participants": {
+        "records": 200,
+        "patients": 198,
+        "group_by": "subject_id"
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "WFDB_FLAC",
+          "gzip_CSV"
+        ],
+        "size_display": "12.8 GB"
+      },
+      "license": "ODbL-1.0",
+      "limitations": [
+        "Linked clinical module separately credentialed",
+        "Numeric time uses counter ticks/header.counter_freq",
+        "Not automatically independent of MIMIC derivatives"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/mimic4wdb/0.1.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": 198,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "open_waveforms_ODbL_disposition_required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "ODbL-1.0",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "physionet-mimic3wdb-matched",
+      "title": "MIMIC-III matched waveforms",
+      "canonical_url": "https://physionet.org/content/mimic3wdb-matched/1.0/",
+      "source_version": "1.0",
+      "modalities": [
+        "ECG",
+        "PPG",
+        "ABP",
+        "respiration",
+        "numerics"
+      ],
+      "population": "BIDMC ICU",
+      "participants": {
+        "waveform_records": 22317,
+        "numeric_records": 22247,
+        "patients": 10282
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "WFDB",
+          "numeric_records"
+        ],
+        "size_display": "2.4 TB"
+      },
+      "license": "ODbL-1.0",
+      "limitations": [
+        "Linked clinical data separately credentialed",
+        "BIDMC and MIMIC-family overlap must be reconciled"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/mimic3wdb-matched/1.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": 10282,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "open_waveforms_ODbL_disposition_required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "ODbL-1.0",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "physionet-sleep-edfx",
+      "title": "Sleep-EDF Expanded",
+      "canonical_url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "source_version": "1.0.0",
+      "modalities": [
+        "EEG",
+        "EOG",
+        "EMG_envelope",
+        "sleep_stages",
+        "airflow_subset",
+        "temperature_subset"
+      ],
+      "population": "healthy aging and mild sleep difficulty",
+      "participants": {
+        "recordings": 197,
+        "group_by": "study_subject_across_nights"
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "EDF",
+          "EDFplus",
+          "XLS"
+        ],
+        "size_display": "8.1 GB"
+      },
+      "license": "ODC-By-1.0",
+      "limitations": [
+        "EEG/EOG100Hz;EMG envelope/airflow/temp1Hz",
+        "Repeated nights grouped",
+        "R&K labels require explicit mapping"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": null,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "eligible_after_channel_and_identity_inventory",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "ODC-By-1.0",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "physionet-apnea-ecg",
+      "title": "Apnea-ECG",
+      "canonical_url": "https://physionet.org/content/apnea-ecg/1.0.0/",
+      "source_version": "1.0.0",
+      "modalities": [
+        "ECG",
+        "minute_apnea_labels",
+        "effort_airflow_SpO2_subset"
+      ],
+      "population": "sleep",
+      "participants": {
+        "records": 70,
+        "respiratory_subset": 8
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "WFDB",
+          "apn",
+          "qrs"
+        ],
+        "size_display": "580.6 MB"
+      },
+      "license": "ODC-By-1.0",
+      "limitations": [
+        "c05/c06 same original recording with80s shift",
+        "QRS labels unaudited machine outputs",
+        "Minute apnea labels not precise events"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/apnea-ecg/1.0.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": null,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "conditional_duplicate_and_annotation_QC",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "ODC-By-1.0",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "physionet-capslpdb",
+      "title": "CAP Sleep Database",
+      "canonical_url": "https://physionet.org/content/capslpdb/1.0.0/",
+      "source_version": "1.0.0",
+      "modalities": [
+        "EEG",
+        "EOG",
+        "EMG",
+        "ECG",
+        "airflow",
+        "effort",
+        "SaO2",
+        "CAP_annotations"
+      ],
+      "population": "Parma sleep centre",
+      "participants": {
+        "recordings": 108,
+        "healthy_subjects": 16,
+        "pathological_recordings": 92
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "EDF",
+          "TXT",
+          "ST",
+          "XLSX"
+        ],
+        "size_display": "40.1 GB"
+      },
+      "license": "ODC-By-1.0",
+      "limitations": [
+        "Small clinical subgroups",
+        "Sleep physiology distinct from ICU"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/capslpdb/1.0.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": null,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "eligible_after_per_record_QC",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "ODC-By-1.0",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "physionet-nch-sleep",
+      "title": "NCH Sleep DataBank",
+      "canonical_url": "https://physionet.org/content/nch-sleep/3.1.0/",
+      "source_version": "3.1.0",
+      "modalities": [
+        "PSG",
+        "sleep_annotations",
+        "EHR"
+      ],
+      "population": "pediatric clinical sleep",
+      "participants": {
+        "studies": 3984,
+        "patients": 3673,
+        "group_by": "STUDY_PAT_ID"
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "EDF",
+          "WFDB",
+          "TSV",
+          "CSV"
+        ],
+        "size_display": null
+      },
+      "license": "PhysioNet Credentialed Health Data License1.5.0 and DUA1.5.0",
+      "limitations": [
+        "No restricted objects acquired",
+        "No agreement executed"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/nch-sleep/3.1.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": 3673,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "restricted",
+          "conditions": "metadata_only_credentialing_training_DUA_required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "PhysioNet Credentialed Health Data License1.5.0 and DUA1.5.0",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "nsrr-shhs",
+      "title": "Sleep Heart Health Study",
+      "canonical_url": "https://sleepdata.org/datasets/shhs",
+      "source_version": "landing_metadata_2026-12-30",
+      "modalities": [
+        "PSG",
+        "cardiovascular_outcomes"
+      ],
+      "population": "adults40+",
+      "participants": {
+        "available": 5804,
+        "enrolled": 6441
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "PSG",
+          "clinical_data"
+        ],
+        "size_display": null
+      },
+      "license": "access_agreement",
+      "limitations": [
+        "Available count differs from enrollment",
+        "Repeated visits grouped",
+        "No agreement executed"
+      ],
+      "evidence": [
+        {
+          "url": "https://sleepdata.org/datasets/shhs",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": null,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "restricted",
+          "conditions": "metadata_only_access_request_required",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "access_agreement",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": false,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "source_specific_terms_review_required",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "physionet-barcelona-sicu",
+      "title": "Barcelona surgical ICU waveforms",
+      "canonical_url": "https://physionet.org/content/barcelona-sicu-signals/1.0.0/",
+      "source_version": "1.0.0",
+      "modalities": [
+        "ECG",
+        "PPG",
+        "respiration",
+        "pressure",
+        "CO2",
+        "airway_flow_pressure",
+        "ICP",
+        "EEG"
+      ],
+      "population": "surgical ICU",
+      "participants": {
+        "recordings": 4349,
+        "estimated_episodes": [
+          200,
+          300
+        ],
+        "patient_ids": null
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "vital",
+          "metadata_CSV_JSON"
+        ],
+        "size_display": "80.2 GB"
+      },
+      "license": "CC-BY-4.0",
+      "limitations": [
+        "No patient grouping possible from release",
+        "BP numerics combine invasive/noninvasive origins",
+        "ECG lead variable",
+        "4349 records versus4348 privacy denominator"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/barcelona-sicu-signals/1.0.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": null,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "rights_eligible_participant_independence_unresolved",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "not_prohibited_by_CC_BY",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    },
+    {
+      "id": "physionet-vitaldb-arrhythmia",
+      "title": "VitalDB Arrhythmia Database",
+      "canonical_url": "https://physionet.org/content/vitaldb-arrhythmia/1.0.0/",
+      "source_version": "1.0.0",
+      "modalities": [
+        "expert_ECG_beat_rhythm_labels"
+      ],
+      "population": "intraoperative VitalDB derivative",
+      "participants": {
+        "group_by": "case_id mapped to VitalDB subjectid"
+      },
+      "representation": "released_author_waveform_or_annotation_products",
+      "released_objects": {
+        "formats": [
+          "annotations"
+        ],
+        "size_display": "3.4 MB"
+      },
+      "license": "CC-BY-4.0",
+      "limitations": [
+        "No raw ECG in package",
+        "Get ECG separately from VitalDB",
+        "Not independent of parent dataset"
+      ],
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/vitaldb-arrhythmia/1.0.0/",
+          "kind": "primary_source_reviewed_by_reference_workstream",
+          "reviewer": "reference_benchmark"
+        }
+      ],
+      "bytes_acquired": 0,
+      "assessed_on": "2026-12-30",
+      "source_type": "dataset",
+      "object_integrity": "not_verified",
+      "participant_count": null,
+      "admission": {
+        "metadata": {
+          "status": "admitted",
+          "basis": "primary_source_review",
+          "verified_on": "2026-12-30"
+        },
+        "acquisition": {
+          "status": "conditionally_eligible",
+          "conditions": "metadata_verified_exact_objects_pending",
+          "exact_objects_verified": false,
+          "pinned_preservation_checksum": null
+        },
+        "analysis": {
+          "status": "not_admitted",
+          "reason": "Task-specific QC, participant identity and frozen analysis required; no experiment executed by census",
+          "scope": "reference_only"
+        },
+        "publication": {
+          "status": "not_admitted",
+          "reason": "Source-specific rights, privacy and scientific receiving gate"
+        }
+      },
+      "rights_disposition": {
+        "dataset_license": "CC-BY-4.0",
+        "primary_terms_verified": true,
+        "primary_dataset_license_verified": true,
+        "license_verification_basis": "Primary source reviewed by reference workstream; exact licence edition and object checksums required at intake",
+        "redistribution": "Source-specific terms and privacy disposition required; no blanket public mirror admission",
+        "derivative_datasets": "Retain source terms, attribution and modification lineage; assess share-alike and content conditions where applicable",
+        "model_training": "not separately established; source-specific assessment required",
+        "model_weight_publication": "separate_source_specific_rights_and_privacy_review_required",
+        "commercial_use": "not_prohibited_by_CC_BY",
+        "privacy": "Preserve deidentification and access restrictions; do not infer person identity across unrelated sources",
+        "reference_workstream_assessment": {
+          "model_training": "Not specifically addressed in this review; apply the source-specific license and admission.",
+          "model_weight_publication": "release_specific_review_required"
+        }
+      }
+    }
+  ],
+  "search_status": "ongoing",
+  "updated_on": "2026-12-30",
+  "workstreams": [
+    "source_census",
+    "reference_benchmark"
+  ],
+  "duplicate_records_reconciled": [
+    {
+      "alias": "publication-smetana-2025-acoustics",
+      "canonical_id": "paediatric_stereo_psg",
+      "basis": "same primary publication; do not count twice"
+    },
+    {
+      "alias": "publication-cramer-2026-icu",
+      "canonical_id": "icu_video_validation",
+      "basis": "same primary publication; do not count twice"
+    }
+  ]
+}
