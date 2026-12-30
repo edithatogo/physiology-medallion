@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "record_type": "observed_discovery_execution_and_preservation",
+  "recorded_at_utc": "2026-12-30T11:58:18.440923+00:00",
+  "source_revision": "0fe2920526b72c99313f50d81e1d3d11ce665999",
+  "provider_revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+  "workflow_run": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740074289",
+  "execution_attempt": 1,
+  "execution_status": "failed",
+  "queries": {
+    "complete": 2,
+    "partial": 18,
+    "failed": 10
+  },
+  "reference_observations": 5856,
+  "publication_lead_candidates": 4880,
+  "retained_datacite_dataset_records": 0,
+  "admission": "metadata_candidates_only",
+  "rights_admission": "not_admitted",
+  "scientific_qualification": "not_assessed",
+  "github_release": {
+    "url": "https://github.com/edithatogo/physiology-medallion/releases/tag/census-run-52740074289-attempt-1",
+    "immutable": false,
+    "zip_sha256": "3fe861427257c2024bd692db16ab38525eea11419ea24b6d9a681b4fd8d92486"
+  },
+  "durable_preservation": {
+    "repository": "https://huggingface.co/datasets/edithatogo/physiology-medallion",
+    "immutable_revision": "57ef2d2abc5d605248ad4392106fac1edd0b0421",
+    "path": "discovery/runs/52740074289/attempt-1",
+    "independent_byte_readback": "passed",
+    "independent_readback_file": "source-census-hf-independent-readback.json"
+  },
+  "independent_reviews": [
+    {
+      "path": "source-census-timestamp-addendum.json",
+      "sha256": "bf3b507411643a3ad8f907411bdf5d622b233d89d350ac9f802e125f3886342d"
+    },
+    {
+      "path": "source-census-first-execution-review.json",
+      "sha256": "8fcc4278ff5a69aeb9a3ed33b86fcf3cef3e4492544b876f5cccc9403cc9ddb8"
+    },
+    {
+      "path": "source-census-live-verifier.py",
+      "sha256": "ab46b2f1780c936b09139c80f23e3981712dc4cc86bee206d814ca27bcd56749"
+    },
+    {
+      "path": "source-census-live-verification-output.json",
+      "sha256": "3fd4e333f79788adfc4ff0991f963801a225a786c9e037fbe814658b5c54aacf"
+    },
+    {
+      "path": "source-census-hf-independent-readback.json",
+      "sha256": "bc57acb5a2cfb190441e2122a76707681050f7a347cffd772d555d4309157060"
+    },
+    {
+      "path": "source-census-hf-preservation-addendum.json",
+      "sha256": "908553a231f0fff0afdccee0bf020d8872f6e6bb16e456914004344ac4f1b188"
+    },
+    {
+      "path": "source-census-manual-controls-review.json",
+      "sha256": "d75ef0eef58ae29d7707e258843621685b3596e540cb777004b86deb4cc2c694"
+    },
+    {
+      "path": "census-manual-controls-check.py",
+      "sha256": "c88cf1e7b56d6fea3e4800959832448ec1a61b73097470fdfc251a3c3518b53c"
+    },
+    {
+      "path": "census-manual-controls-check-output.json",
+      "sha256": "79de983f0de4afe776e704fe33ffb71b4b639e6a0cf762ec0878eff78651c2ad"
+    }
+  ],
+  "limitations": [
+    "The 4880 candidates are publication leads, not 4880 datasets.",
+    "Bounded queries, provider validation failures and timeouts preclude claims of comprehensive search or missing dataset absence.",
+    "Preservation does not change the failed execution outcome.",
+    "No physiological measurements or model execution occurred in this discovery attempt.",
+    "The separately frozen three-request DataCite diagnostic is not yet executed.",
+    "Receiving CI and protected integration require their own observed evidence."
+  ]
+}

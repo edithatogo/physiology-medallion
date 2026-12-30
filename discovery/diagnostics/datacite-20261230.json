@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "protocol_id": "physiology-datacite-diagnostic-20261230-v1",
+  "purpose": "Separately frozen, bounded DataCite diagnostic after the first census attempt; not a replacement census, source admission or demonstrated repair.",
+  "provider_repository": "https://github.com/edithatogo/searchright",
+  "provider_revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+  "recording_date": "2026-12-30",
+  "query_semantics": "One exact DOI positive control using the documented quoted prefix and suffix fields joined by AND, followed by the unchanged source-native radar and optical queries from the original census plan. SearchRight retains its fixed Dataset filter and all metadata validation. DOI-control success requires observing the exact target DOI in a successful original provider export; an empty successful query is not a passed positive control.",
+  "diagnostic_context": {
+    "original_protocol_id": "physiology-public-census-v1",
+    "original_plan_path": "discovery/plan.json",
+    "original_plan_sha256": "25097254d2e89e89b6791f7de42ee8e1ac41cceef8e13efac79a8c917c255511",
+    "original_workflow_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740074289",
+    "original_attempt_id": "gh-52740074289-1",
+    "original_dataset_export_sha256": "4dc58d01612a091088a39547a7d7afde34f485b2fb41610a8cc9bd005fe3bad9",
+    "observed_failure": "One invalid_response.datacite.metadata_text followed by nine budget_exceeded.total_timeout_seconds outcomes; no dataset observations retained.",
+    "budget_semantics": "The pinned provider starts a fresh total timeout for each query. The original run does not establish shared-budget contamination.",
+    "changed_dimensions": {
+      "page_size": {"original": 50, "diagnostic": 5},
+      "max_records_per_query": {"original": 300, "diagnostic": 5},
+      "max_pages_per_query": {"original": 6, "diagnostic": 1},
+      "request_selection": "A new DOI control and the two unchanged original queries, in the declared order. No other census groups are executed."
+    },
+    "causal_limit": "Page size, page count, record cap, query selection and observation time differ from the original attempt. A changed outcome cannot isolate the contribution of any one factor, establish a corrected parser, or show that process isolation repairs the original failure.",
+    "process_partition": "One existing source-collect manifest with three sequential requests. There is no new per-request process isolation or alternate HTTP route.",
+    "control_review": {
+      "request_id": "datacite.control-mobivital",
+      "expected_exact_identifier": "doi:10.5281/zenodo.15022885",
+      "query_syntax_evidence": {
+        "documentation_url": "https://support.datacite.org/docs/queries",
+        "rest_api_linkage_url": "https://support.datacite.org/docs/api-queries",
+        "assessed_on": "2026-12-30",
+        "documented_features": ["prefix field", "suffix field", "quoted exact matches", "AND operator"],
+        "scope": "Primary documentation supports the declared syntax. Actual search retrieval remains unexecuted until a separate Actions attempt."
+      },
+      "source_snapshot_path": "discovery/primary-evidence/mobivital-datacite-metadata.json",
+      "source_snapshot_sha256": "9012ade06625add7398ff06fceb37d2ef002b4f736db97c975990eec93c6d512",
+      "source_snapshot_observation": "Preserved DataCite metadata identify this exact DOI as a findable Dataset. The five strings checked against the pinned string-field guards have no observed mismatch.",
+      "success_criterion": "A successful provider outcome must retain the exact expected DOI, bound to the control request receipt. A related/version DOI, a result from another query, a process exit code of zero, or an empty complete result cannot satisfy this criterion.",
+      "assessment_boundary": "Control criteria require review of actual execution exports; the unchanged consumer does not automatically promote diagnostic success or source eligibility."
+    }
+  },
+  "policy": {
+    "live_enabled": false,
+    "max_records": 5,
+    "max_pages": 1,
+    "timeout_seconds": 15,
+    "total_timeout_seconds": 30,
+    "max_retries": 1,
+    "min_interval_ms": 1000,
+    "retry_base_delay_ms": 1500,
+    "retry_max_delay_ms": 5000,
+    "max_response_bytes": 2097152,
+    "replay_enabled": false,
+    "cache_write_enabled": false
+  },
+  "page_size": 5,
+  "requests": [
+    {
+      "request_id": "datacite.control-mobivital",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "diagnostic-positive-control",
+      "native_query": "prefix:\"10.5281\" AND suffix:\"zenodo.15022885\"",
+      "coverage_intent": ["Exact known DataCite DOI positive control; no census coverage claim"]
+    },
+    {
+      "request_id": "datacite.radar",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "radar",
+      "native_query": "(radar OR mmWave OR FMCW OR Doppler OR ultra-wideband OR \"Wi-Fi CSI\" OR RFID) AND (respiration OR cardiac OR heartbeat OR \"vital signs\")",
+      "coverage_intent": [
+        "CW Doppler", "FMCW", "MIMO mmWave", "UWB", "24/60/77/120 GHz", "Wi-Fi CSI", "RFID"
+      ]
+    },
+    {
+      "request_id": "datacite.optical",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "optical",
+      "native_query": "(\"remote photoplethysmography\" OR rPPG OR \"RGB video\" OR \"near infrared\" OR multispectral OR \"thermal imaging\") AND (physiological OR cardiac OR respiration OR \"vital signs\")",
+      "coverage_intent": ["RGB", "rPPG", "NIR", "multispectral", "thermal", "radiometric LWIR"]
+    }
+  ],
+  "admission": {
+    "metadata": "candidate",
+    "acquisition": "not_admitted",
+    "analysis": "not_admitted",
+    "publication": "not_admitted"
+  },
+  "deduplication": "Unchanged exact typed-identifier projection. Related publication/version DOIs do not satisfy the positive control or merge separate dataset identities.",
+  "limits": [
+    "Diagnostic only: this plan does not replace, complete, repair or erase the original census attempt.",
+    "Three declared requests cannot establish provider-wide reliability, census completeness or known-source recall.",
+    "Simultaneously reduced page size, page count and record cap prevent isolated causal attribution of any improvement.",
+    "The original failed exports do not identify the offending metadata field or timeout phase; neither is established by this diagnostic definition.",
+    "The DOI control has a preserved DataCite source identity but its search outcome must be observed; no live execution is implied by this file.",
+    "A successful small page does not establish that later pages, omitted records or other queries satisfy parser contracts.",
+    "All timeout, retry, rate, response-byte and validation guards remain unchanged; no fallback transport, cache replay or implicit live execution is permitted.",
+    "No full-text acquisition, dataset acquisition, licence admission, scientific qualification or clinical inference.",
+    "Original exports are normalized provider metadata, not byte-replay snapshots of all remote source pages. Original attempts remain immutable."
+  ]
+}

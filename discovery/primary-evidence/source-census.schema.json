@@ -1,0 +1,203 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/edithatogo/physiology-medallion/discovery/primary-evidence/source-census.schema.json",
+  "title": "Bounded reviewed physiological source census",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "catalogue_version",
+    "scope",
+    "assessed_on",
+    "total_sources",
+    "physical_data_objects_acquired",
+    "scientifically_qualified_sources",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "assessed_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "total_sources": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "physical_data_objects_acquired": {
+      "const": 0
+    },
+    "scientifically_qualified_sources": {
+      "const": 0
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/source"
+      }
+    }
+  },
+  "definitions": {
+    "stage": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "admitted",
+            "conditionally_eligible",
+            "blocked",
+            "not_admitted"
+          ]
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "canonical_url",
+        "license",
+        "participants",
+        "modalities",
+        "population",
+        "bytes_acquired",
+        "object_integrity",
+        "evidence",
+        "admission",
+        "rights_disposition"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "participants": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "modalities": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "bytes_acquired": {
+          "const": 0
+        },
+        "object_integrity": {
+          "const": "not_verified"
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "url"
+            ],
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          }
+        },
+        "admission": {
+          "type": "object",
+          "required": [
+            "metadata",
+            "acquisition",
+            "analysis",
+            "publication"
+          ],
+          "properties": {
+            "metadata": {
+              "$ref": "#/definitions/stage"
+            },
+            "acquisition": {
+              "$ref": "#/definitions/stage"
+            },
+            "analysis": {
+              "$ref": "#/definitions/stage"
+            },
+            "publication": {
+              "$ref": "#/definitions/stage"
+            }
+          }
+        },
+        "rights_disposition": {
+          "type": "object",
+          "required": [
+            "dataset_license",
+            "primary_dataset_license_verified",
+            "redistribution",
+            "derivative_datasets",
+            "model_training",
+            "model_weight_publication",
+            "commercial_use",
+            "privacy"
+          ],
+          "properties": {
+            "primary_dataset_license_verified": {
+              "type": "boolean"
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "admission": {
+                "properties": {
+                  "acquisition": {
+                    "properties": {
+                      "status": {
+                        "const": "conditionally_eligible"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "rights_disposition": {
+                "properties": {
+                  "primary_dataset_license_verified": {
+                    "const": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

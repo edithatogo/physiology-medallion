@@ -1,0 +1,364 @@
+[
+  {
+    "url": "https://zenodo.org/api/records/17176531",
+    "file": "smcs-zenodo-metadata.json",
+    "status": 200,
+    "bytes": 9098,
+    "sha256": "48d8543bb604bd9cad072c810768dcf399febe57e3107434a6519618eb9c9709",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "licence": {
+      "id": "cc-by-4.0"
+    },
+    "files": [
+      {
+        "key": "Dataset.zip",
+        "size": 308317564,
+        "checksum": "md5:61666728e77cef6dee205cce4f097c14"
+      },
+      {
+        "key": "Readme.pdf",
+        "size": 707134,
+        "checksum": "md5:40367cd239763b5325ba43640ac43d7e"
+      }
+    ],
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://zenodo.org/api/records/15022885",
+    "file": "mobivital-zenodo-metadata.json",
+    "status": 200,
+    "bytes": 5771,
+    "sha256": "ec90ab57917352521ff72e07fa41b1061edbf6cc1ba70b1984d68c9d5cb12448",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "licence": {
+      "id": "cc-by-4.0"
+    },
+    "files": [
+      {
+        "key": "handheld.zip",
+        "size": 3343312817,
+        "checksum": "md5:a5b61c140fa5e7636bc36597a56c0e89"
+      },
+      {
+        "key": "tripod.zip",
+        "size": 5700705593,
+        "checksum": "md5:b3fc803d13bd383e44d85ac9efc11e59"
+      }
+    ],
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://zenodo.org/api/records/20122379",
+    "file": "wifi-csi-zenodo-metadata.json",
+    "status": 200,
+    "bytes": 7313,
+    "sha256": "bf196d95dd66aeca41705aeb64ebe30e9f3e6c0ec4ae4254c843dec7c48fec01",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "licence": {
+      "id": "cc-by-4.0"
+    },
+    "files": [
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_20MHz_Empty.csv",
+        "size": 8927750,
+        "checksum": "md5:232aa8e9230a0bb5d1667bc2ae2b977e"
+      },
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_IFcomputer.csv",
+        "size": 7498292,
+        "checksum": "md5:73748c951606b181ed95314473ea7b6e"
+      },
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_160MHz_Empty.csv",
+        "size": 62056129,
+        "checksum": "md5:1ba8d7b2d1b8ba1c336a3bf7b417c862"
+      },
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSittingOneWalking.csv",
+        "size": 4231141,
+        "checksum": "md5:e73136f54041106c45a6ec4ddd862847"
+      },
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_160MHz_OneSitting_IFcomputer.csv",
+        "size": 29283307,
+        "checksum": "md5:ece8f19b1eda4756ef30946f7878b584"
+      },
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_160MHz_OneSittingOneWalking.csv",
+        "size": 24652822,
+        "checksum": "md5:8d39e6df102cfb6cdb232fd0fd94ad3b"
+      },
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_20MHz_Empty_for_WiSENSE26Paper.csv",
+        "size": 6789165,
+        "checksum": "md5:650c0bf6e0e5dd757fc9b94dba799959"
+      },
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_IFcomputer_for_WiSENSE26Paper.csv",
+        "size": 6351840,
+        "checksum": "md5:d579d1d2a59faf5dfcc54a076257a306"
+      },
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_for_WiSENSE26Paper.csv",
+        "size": 10331196,
+        "checksum": "md5:60e8df23e1add1b26fa174c60fd1b1af"
+      },
+      {
+        "key": "CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_OneWalking_for_WiSENSE26Paper.csv",
+        "size": 4999725,
+        "checksum": "md5:3a7ff34d2cc4d361b5c2eab45d63ee0c"
+      }
+    ],
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/danmcduff/scampsdataset/main/LICENSE.txt",
+    "file": "scamps-LICENSE.txt",
+    "status": 200,
+    "bytes": 3789,
+    "sha256": "4ca5e434d1faf7e964b14e4a2508ae33ef5447ecd84a9a9f6e25767a64498595",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "text": "Research Use of Data Agreement v1.0\n\nThis is the Research Use of Data Agreement, Version 1.0 (the \u201cR-UDA\u201d). Capitalized terms are defined in Section 5. Data Provider and you agree as follows:\n\n1. Provision of the Data\n1.1. You may use, modify, and distribute the Data made available to you by the Data Provider under this R-UDA for Research Use if you follow the R-UDA\u2019s terms.\n1.2. Data Provider will not sue you or any Downstream Recipient for any claim arising out of the use, modification, or distribution of the Data provided you meet the terms of the R-UDA.\n1.3. This R-UDA does not restrict your use, modification, or distribution of any portions of the Data that are in the public domain or that may be used, modified, or distributed under any other legal exception or limitation.\n\n2. Restrictions\n2.1. You agree that you will use the Data solely for Computational Use for non-commercial research. This restriction means that you may engage in non-commercial research activities (including non-commercial research undertaken by or funded via a commercial entity), but you may not use the Data or any Results in any commercial offering, including as part of a product or service (or to improve any product or service) you use or provide to others.\n2.2. You may not receive money or other consideration in exchange for use or redistribution of Data.\n\n3. Redistribution of Data\n3.1. You may redistribute the Data, so long as:\n3.1.1. You include with any Data you redistribute all credit or attribution information that you received with the Data, and your terms require any Downstream Recipient to do the same; and\n3.1.2. You bind each recipient to whom you redistribute the Data to the terms of the R-UDA.\n\n4. No Warranty, Limitation of Liability\n4.1. Data Provider does not represent or warrant that it has any rights whatsoever in the Data.\n4.2. THE DATA IS PROVIDED ON AN \u201cAS IS\u201d BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.\n4.3. NEITHER DATA PROVIDER NOR ANY UPSTREAM DATA PROVIDER SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING WITHOUT LIMITATION LOST PROFITS), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE DATA OR RESULTS, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\n\n5. Definitions\n5.1. \u201cComputational Use\u201d means activities necessary to enable the use of Data (alone or along with other material) for analysis by a computer.\n5.2. \u201cData\u201d means the material you receive under the R-UDA in modified or unmodified form, but not including Results.\n5.3. \u201cData Provider\u201d means the source from which you receive the Data and with whom you enter into the R-UDA.\n5.4. \u201cDownstream Recipient\u201d means any person or persons who receives the Data directly or indirectly from you in accordance with the R-UDA.\n5.5. \u201cResult\u201d means anything that you develop or improve from your use of Data that does not include more than a de minimis portion of the Data on which the use is based. Results may include de minimis portions of the Data necessary to report on or explain use that has been conducted with the Data, such as figures in scientific papers, but do not include more. Artificial intelligence models trained on Data (and which do not include more than a de minimis portion of Data) are Results.\n5.6. \u201cUpstream Data Providers\u201d means the source or sources from which the Data Provider directly or indirectly received, under the terms of the R-UDA, material that is included in the Data.\n",
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.17176531",
+    "file": "smcs-datacite-metadata.json",
+    "status": 200,
+    "bytes": 17798,
+    "sha256": "7a5e704cb6e1aeef934b1849af354361139ff77dc7060af22468b9836e09ca5c",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "licence": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "files": [],
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.15022885",
+    "file": "mobivital-datacite-metadata.json",
+    "status": 200,
+    "bytes": 10852,
+    "sha256": "9012ade06625add7398ff06fceb37d2ef002b4f736db97c975990eec93c6d512",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "licence": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "files": [],
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://zenodo.org/api/records/12705176",
+    "file": "omusense23-zenodo-metadata.json",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 6191,
+    "sha256": "7168f15f7810ebef9908af9e457b256cf95347faaed44cd94f42c0c3219af4af",
+    "licence": {
+      "id": "cc-by-4.0"
+    },
+    "version": null,
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://zenodo.org/api/records/18599983",
+    "file": "age-balanced-zenodo-metadata.json",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 9995,
+    "sha256": "e2c9fbb3f6d077e24e710dbfd5d98a3e5667bd48efbea5d37eaca0d0a9fee797",
+    "licence": {
+      "id": "cc-by-4.0"
+    },
+    "version": "1.1",
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://api.figshare.com/v2/articles/12186516",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "error": "HTTP Error 403: Forbidden",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "clinical-radar-figshare-metadata.json"
+  },
+  {
+    "url": "https://physionet.org/files/cebsdb/1.0.0/README.txt",
+    "file": "cebsdb-README.txt",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 2820,
+    "sha256": "074b0845543842d59126f19a1584bf1c1b8db03973a21089a31195e0c4c7a717",
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://physionet.org/files/cebsdb/1.0.0/RECORDS.txt",
+    "file": "cebsdb-RECORDS.txt",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 2150,
+    "sha256": "93b2a11eb738403f295fe4d47de84c22437446f80d2150ec730e7187ca5762c7",
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://physionet.org/files/picsdb/1.0.0/RECORDS",
+    "file": "picsdb-RECORDS",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 252,
+    "sha256": "8904842b9b16130b2fe44cb21f81568954ef7286d2236cc4dd816a5b0f57171a",
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://physionet.org/files/psg-ipa/1.0.0/RECORDS",
+    "file": "psg-ipa-RECORDS",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 754,
+    "sha256": "4957da17f9c2dd4a160d6f199ce8dc84128e5184e93811c494c20f56b4348d2a",
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://physionet.org/files/psg-ipa/1.0.0/LICENSE.txt",
+    "file": "psg-ipa-LICENSE.txt",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 14842,
+    "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2",
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://gitlab.com/api/v4/projects/Manulainen%2Fomusense_23",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 887,
+    "sha256": "ebb3db8ba5a0274ef7303a2842f3e2e21d4c97fde9135a3878c3e2d908b75be1",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "omusense-gitlab-project.json"
+  },
+  {
+    "file": "omusense-gitlab-tree.json",
+    "url": "https://gitlab.com/api/v4/projects/Manulainen%2Fomusense_23/repository/tree?recursive=true&per_page=100",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 895,
+    "sha256": "edb5406d3b85cda74876e33707ef7cbbdb31b3343748492a74cd0dba975f703a",
+    "preserved_in_this_package": true
+  },
+  {
+    "url": "https://gitlab.com/Manulainen/omusense_23/-/raw/main/README.md",
+    "retrieved_on": "2026-12-30",
+    "kind": "metadata_or_terms_only",
+    "status": 200,
+    "bytes": 1961,
+    "sha256": "054ff7f3cb39b4efc644a4f85d48600c883e8f91835f6002b67811b11134a283",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "omusense-author-README.md"
+  },
+  {
+    "url": "https://gitlab.com/api/v4/projects/71200908/repository/blobs/820b780f38e29526ab3b08952831570efadb4c88/raw",
+    "retrieved_on": "2026-12-30",
+    "kind": "public_author_code_inspection_only_not_redistribution_cleared",
+    "status": 200,
+    "bytes": 1837,
+    "sha256": "2caaf27b8efcc31c20930445d9d356f65c336ea82b1079364a2a37382a702cb2",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "LibBiometricData.py"
+  },
+  {
+    "url": "https://gitlab.com/api/v4/projects/71200908/repository/blobs/335d9beb43f63219166d1bd784a96dac67cb5b91/raw",
+    "retrieved_on": "2026-12-30",
+    "kind": "public_author_code_inspection_only_not_redistribution_cleared",
+    "status": 200,
+    "bytes": 3438,
+    "sha256": "a4ecdf95ca25455b8bc76d3f3c35b335dd4712fe8f8c1b31b06987a080a24901",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "LibCleaners.py"
+  },
+  {
+    "url": "https://gitlab.com/api/v4/projects/71200908/repository/blobs/985205f4c87ac16bff05b4eec557c687b3d4ad3a/raw",
+    "retrieved_on": "2026-12-30",
+    "kind": "public_author_code_inspection_only_not_redistribution_cleared",
+    "status": 200,
+    "bytes": 205,
+    "sha256": "7be667ae50b1e3b37cc50dfbd10f9b10d29fd9a36cbed01234719bb4ed3009de",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "LibConfig.py"
+  },
+  {
+    "url": "https://gitlab.com/api/v4/projects/71200908/repository/blobs/e0b94a7f259317278e9561968300210936b2a95f/raw",
+    "retrieved_on": "2026-12-30",
+    "kind": "public_author_code_inspection_only_not_redistribution_cleared",
+    "status": 200,
+    "bytes": 25034,
+    "sha256": "fd7406a69d154faa56537adc81dfd8b93a3288d136ba25ac589ac56d5e04f5be",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "LibExtractors.py"
+  },
+  {
+    "url": "https://gitlab.com/api/v4/projects/71200908/repository/blobs/0231db76f442689c722affb146965b61866207d0/raw",
+    "retrieved_on": "2026-12-30",
+    "kind": "public_author_code_inspection_only_not_redistribution_cleared",
+    "status": 200,
+    "bytes": 8172,
+    "sha256": "94ac358dc856f294faacb3fa10eafeab97112e32819282f5e34c7d3fe07e9370",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "LibOutils.py"
+  },
+  {
+    "url": "https://gitlab.com/api/v4/projects/71200908/repository/blobs/7ca2bb9a374fed5cccf2ea7e8f511a94b2f57357/raw",
+    "retrieved_on": "2026-12-30",
+    "kind": "public_author_code_inspection_only_not_redistribution_cleared",
+    "status": 200,
+    "bytes": 22766,
+    "sha256": "023c30c0483b4b95e80c9a87d4e6d69ed897908aa41952efec4a727186499202",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "MainOumslbio.py"
+  },
+  {
+    "url": "https://gitlab.com/api/v4/projects/71200908/repository/commits/main",
+    "retrieved_on": "2026-12-30",
+    "kind": "public_author_code_inspection_only_not_redistribution_cleared",
+    "status": 200,
+    "bytes": 718,
+    "sha256": "10f62ab4093b5f7a9738eda83952bcaa27ce910781bb215ac2edeac2fcca039d",
+    "preserved_in_this_package": false,
+    "preservation_note": "Identity and URL only; source code or redundant metadata not vendored; retrieval failure remains a failure",
+    "source_object_name": "omusense-commit.json"
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scope": "Independent anonymous HTTPS readback; no physiological acquisition or analysis",
+  "repository": "edithatogo/physiology-medallion",
+  "revision": "57ef2d2abc5d605248ad4392106fac1edd0b0421",
+  "root_receipt_sha256": "2bdc55b743eda4506ed31c4fc2fef9174b228d1f12138958c92be05fed3c9eb6",
+  "files": [
+    {
+      "path": "discovery/runs/52740074289/attempt-1/README.md",
+      "requested_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/57ef2d2abc5d605248ad4392106fac1edd0b0421/discovery/runs/52740074289/attempt-1/README.md",
+      "started_at_utc": "2026-12-30T11:50:49.555572+00:00",
+      "status": 200,
+      "final_host": "huggingface.co",
+      "reported_revision": "57ef2d2abc5d605248ad4392106fac1edd0b0421",
+      "bytes": 942,
+      "sha256": "809cc7c225f606f9408df2fd2bb981fe03240a20e4f751a1e4a542ea28c36596",
+      "matches_expected_bytes": true,
+      "finished_at_utc": "2026-12-30T11:50:59.109202+00:00"
+    },
+    {
+      "path": "discovery/runs/52740074289/attempt-1/archive-manifest.json",
+      "requested_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/57ef2d2abc5d605248ad4392106fac1edd0b0421/discovery/runs/52740074289/attempt-1/archive-manifest.json",
+      "started_at_utc": "2026-12-30T11:50:59.109734+00:00",
+      "status": 200,
+      "final_host": "huggingface.co",
+      "reported_revision": "57ef2d2abc5d605248ad4392106fac1edd0b0421",
+      "bytes": 1153,
+      "sha256": "542fa92fe387a1e5b1575bec331c35117a4480e80b073cb548e73f0a3e7e77e4",
+      "matches_expected_bytes": true,
+      "finished_at_utc": "2026-12-30T11:51:05.959072+00:00"
+    },
+    {
+      "path": "discovery/runs/52740074289/attempt-1/preservation-receipt.json",
+      "requested_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/57ef2d2abc5d605248ad4392106fac1edd0b0421/discovery/runs/52740074289/attempt-1/preservation-receipt.json",
+      "started_at_utc": "2026-12-30T11:51:05.960466+00:00",
+      "status": 200,
+      "final_host": "huggingface.co",
+      "reported_revision": "57ef2d2abc5d605248ad4392106fac1edd0b0421",
+      "bytes": 1301,
+      "sha256": "0373bca198a70175f3ce3c3cdf0674120d8e6c4ba2eeeb7708770cbd0713672a",
+      "matches_expected_bytes": true,
+      "finished_at_utc": "2026-12-30T11:51:13.256607+00:00"
+    },
+    {
+      "path": "discovery/runs/52740074289/attempt-1/source-census.zip",
+      "requested_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/57ef2d2abc5d605248ad4392106fac1edd0b0421/discovery/runs/52740074289/attempt-1/source-census.zip",
+      "started_at_utc": "2026-12-30T11:51:13.256900+00:00",
+      "status": 200,
+      "final_host": "us.aws.cdn.hf.co",
+      "reported_revision": null,
+      "bytes": 285994,
+      "sha256": "3fe861427257c2024bd692db16ab38525eea11419ea24b6d9a681b4fd8d92486",
+      "matches_expected_bytes": true,
+      "finished_at_utc": "2026-12-30T11:51:22.421234+00:00"
+    },
+    {
+      "path": "discovery/runs/52740074289/attempt-1/source-census.zip.sha256",
+      "requested_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/57ef2d2abc5d605248ad4392106fac1edd0b0421/discovery/runs/52740074289/attempt-1/source-census.zip.sha256",
+      "started_at_utc": "2026-12-30T11:51:22.422847+00:00",
+      "status": 200,
+      "final_host": "huggingface.co",
+      "reported_revision": "57ef2d2abc5d605248ad4392106fac1edd0b0421",
+      "bytes": 84,
+      "sha256": "380c4468cf3ef038b488ce1e569fd2fe0b96d339852e9f12ae5f755bcd899673",
+      "matches_expected_bytes": true,
+      "finished_at_utc": "2026-12-30T11:51:28.672003+00:00"
+    }
+  ],
+  "all_files_verified": true,
+  "zip_matches_checksum_and_prior_review": true
+}

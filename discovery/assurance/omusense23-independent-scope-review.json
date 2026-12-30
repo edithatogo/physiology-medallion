@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "review_id": "omusense23-independent-admission-scope-review-20261230",
+  "reviewed_at_utc": "2026-12-30T11:16:23.172074+00:00",
+  "source_evidence_sha256": "fb647b515398a34aa427baf202ffe8f0ca588a4baaa9db851aac8ec46679e07d",
+  "review_scope": "Independent read-only review of source-agent evidence and pinned author code; not a full rights review, archive inventory or scientific execution",
+  "author_code_hashes": [
+    {
+      "path": "/workspace/scratch/ac2afa90f0c3/census-research/author-code-inspection/LibBiometricData.py",
+      "expected_sha256": "2caaf27b8efcc31c20930445d9d356f65c336ea82b1079364a2a37382a702cb2",
+      "observed_sha256": "2caaf27b8efcc31c20930445d9d356f65c336ea82b1079364a2a37382a702cb2",
+      "matches": true
+    },
+    {
+      "path": "/workspace/scratch/ac2afa90f0c3/census-research/author-code-inspection/LibCleaners.py",
+      "expected_sha256": "a4ecdf95ca25455b8bc76d3f3c35b335dd4712fe8f8c1b31b06987a080a24901",
+      "observed_sha256": "a4ecdf95ca25455b8bc76d3f3c35b335dd4712fe8f8c1b31b06987a080a24901",
+      "matches": true
+    },
+    {
+      "path": "/workspace/scratch/ac2afa90f0c3/census-research/author-code-inspection/LibConfig.py",
+      "expected_sha256": "7be667ae50b1e3b37cc50dfbd10f9b10d29fd9a36cbed01234719bb4ed3009de",
+      "observed_sha256": "7be667ae50b1e3b37cc50dfbd10f9b10d29fd9a36cbed01234719bb4ed3009de",
+      "matches": true
+    },
+    {
+      "path": "/workspace/scratch/ac2afa90f0c3/census-research/author-code-inspection/LibExtractors.py",
+      "expected_sha256": "fd7406a69d154faa56537adc81dfd8b93a3288d136ba25ac589ac56d5e04f5be",
+      "observed_sha256": "fd7406a69d154faa56537adc81dfd8b93a3288d136ba25ac589ac56d5e04f5be",
+      "matches": true
+    },
+    {
+      "path": "/workspace/scratch/ac2afa90f0c3/census-research/author-code-inspection/LibOutils.py",
+      "expected_sha256": "94ac358dc856f294faacb3fa10eafeab97112e32819282f5e34c7d3fe07e9370",
+      "observed_sha256": "94ac358dc856f294faacb3fa10eafeab97112e32819282f5e34c7d3fe07e9370",
+      "matches": true
+    },
+    {
+      "path": "/workspace/scratch/ac2afa90f0c3/census-research/author-code-inspection/MainOumslbio.py",
+      "expected_sha256": "023c30c0483b4b95e80c9a87d4e6d69ed897908aa41952efec4a727186499202",
+      "observed_sha256": "023c30c0483b4b95e80c9a87d4e6d69ed897908aa41952efec4a727186499202",
+      "matches": true
+    }
+  ],
+  "decision": "proceed_only_to_bounded_source_archive_inventory_and_QC_after_source_admission",
+  "supported_scope": [
+    "Preserve exact eligible archive and licence/metadata edition; verify publisher checksum and compute preservation SHA256 in Actions.",
+    "Inspect actual archive inventory, CSV headers, subject/session/take linkage and native timestamps without executing author scripts.",
+    "After schema/pairing/privacy admission, study paired availability, agreement and timing sensitivity with explicit lack of independent measured physiological reference."
+  ],
+  "required_gates": [
+    {
+      "id": "OMU-01",
+      "requirement": "Effective temporal support/latency",
+      "detail": "Retain channel-specific firmware/filter window and update semantics. Common PC timestamps and reported alignment tolerance do not prove physiological simultaneity after processing."
+    },
+    {
+      "id": "OMU-02",
+      "requirement": "Session identity",
+      "detail": "Treat subject plus pose as provisional until actual files prove unique acquisitions/takes and CHROM/depth association."
+    },
+    {
+      "id": "OMU-03",
+      "requirement": "Protocol-label shortcuts",
+      "detail": "Future participant-separated protocol classifiers must exclude TIMER/task labels and filenames as physiological inputs and include elapsed-time/order-only baselines, shuffled controls and order sensitivity."
+    },
+    {
+      "id": "OMU-04",
+      "requirement": "Measurement/reference origin",
+      "detail": "Radar firmware outputs, colour-depth summaries and CHROM rPPG are derived. Firmware estimates are not independent truth for their source signals; unused code comments do not establish measured references."
+    },
+    {
+      "id": "OMU-05",
+      "requirement": "Publication boundary",
+      "detail": "Do not redistribute unlicensed author code. Archive-derived biometric details need output-specific privacy/rights review. Inner archive contents were not inspected."
+    }
+  ],
+  "unsupported": [
+    "Independent HR/RR measurement accuracy",
+    "Clinical apnoea detection",
+    "Desaturation prediction without released measured saturation",
+    "Calibrated depth/displacement, volume or flow from colour-map summaries",
+    "Diagnostic ECG reconstruction",
+    "Validated clinical biomarkers or utility"
+  ],
+  "conclusion": "The candidate can support a paired contactless data/QC pathway once admitted, but currently lacks the independent reference needed for accuracy qualification. Pairwise agreement cannot establish which measurement is correct.",
+  "analyses_executed": false,
+  "archive_inspected": false,
+  "author_code_executed": false
+}

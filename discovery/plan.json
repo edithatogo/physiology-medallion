@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "protocol_id": "physiology-public-census-v1",
+  "purpose": "Bounded, reproducible public metadata discovery; source objects and scientific eligibility require separate review.",
+  "provider_repository": "https://github.com/edithatogo/searchright",
+  "provider_revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+  "recording_date": "2026-12-30",
+  "query_semantics": "Explicit source-native plain Boolean queries. PubMed/Europe PMC include a dataset-publication concept; DataCite omits it because SearchRight already applies resource-type-id=dataset. No equivalence across indexes or comprehensive recall asserted.",
+  "policy": {
+    "live_enabled": false,
+    "max_records": 300,
+    "max_pages": 6,
+    "timeout_seconds": 15,
+    "total_timeout_seconds": 30,
+    "max_retries": 1,
+    "min_interval_ms": 1000,
+    "retry_base_delay_ms": 1500,
+    "retry_max_delay_ms": 5000,
+    "max_response_bytes": 2097152,
+    "replay_enabled": false,
+    "cache_write_enabled": false
+  },
+  "page_size": 50,
+  "requests": [
+    {
+      "request_id": "pubmed.radar",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "radar",
+      "native_query": "(radar OR mmWave OR FMCW OR Doppler OR ultra-wideband OR \"Wi-Fi CSI\" OR RFID) AND (respiration OR cardiac OR heartbeat OR \"vital signs\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "CW Doppler",
+        "FMCW",
+        "MIMO mmWave",
+        "UWB",
+        "24/60/77/120 GHz",
+        "Wi-Fi CSI",
+        "RFID"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.radar",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "radar",
+      "native_query": "(radar OR mmWave OR FMCW OR Doppler OR ultra-wideband OR \"Wi-Fi CSI\" OR RFID) AND (respiration OR cardiac OR heartbeat OR \"vital signs\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "CW Doppler",
+        "FMCW",
+        "MIMO mmWave",
+        "UWB",
+        "24/60/77/120 GHz",
+        "Wi-Fi CSI",
+        "RFID"
+      ]
+    },
+    {
+      "request_id": "datacite.radar",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "radar",
+      "native_query": "(radar OR mmWave OR FMCW OR Doppler OR ultra-wideband OR \"Wi-Fi CSI\" OR RFID) AND (respiration OR cardiac OR heartbeat OR \"vital signs\")",
+      "coverage_intent": [
+        "CW Doppler",
+        "FMCW",
+        "MIMO mmWave",
+        "UWB",
+        "24/60/77/120 GHz",
+        "Wi-Fi CSI",
+        "RFID"
+      ]
+    },
+    {
+      "request_id": "pubmed.optical",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "optical",
+      "native_query": "(\"remote photoplethysmography\" OR rPPG OR \"RGB video\" OR \"near infrared\" OR multispectral OR \"thermal imaging\") AND (physiological OR cardiac OR respiration OR \"vital signs\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "RGB",
+        "rPPG",
+        "NIR",
+        "multispectral",
+        "thermal",
+        "radiometric LWIR"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.optical",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "optical",
+      "native_query": "(\"remote photoplethysmography\" OR rPPG OR \"RGB video\" OR \"near infrared\" OR multispectral OR \"thermal imaging\") AND (physiological OR cardiac OR respiration OR \"vital signs\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "RGB",
+        "rPPG",
+        "NIR",
+        "multispectral",
+        "thermal",
+        "radiometric LWIR"
+      ]
+    },
+    {
+      "request_id": "datacite.optical",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "optical",
+      "native_query": "(\"remote photoplethysmography\" OR rPPG OR \"RGB video\" OR \"near infrared\" OR multispectral OR \"thermal imaging\") AND (physiological OR cardiac OR respiration OR \"vital signs\")",
+      "coverage_intent": [
+        "RGB",
+        "rPPG",
+        "NIR",
+        "multispectral",
+        "thermal",
+        "radiometric LWIR"
+      ]
+    },
+    {
+      "request_id": "pubmed.depth-event",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "depth-event",
+      "native_query": "(\"depth camera\" OR \"time of flight\" OR \"structured light\" OR \"stereo imaging\" OR \"event camera\" OR neuromorphic OR lidar OR \"laser speckle\") AND (respiration OR cardiac OR physiological) AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "structured light",
+        "iToF/dToF",
+        "stereo",
+        "event camera",
+        "neuromorphic",
+        "laser",
+        "LiDAR"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.depth-event",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "depth-event",
+      "native_query": "(\"depth camera\" OR \"time of flight\" OR \"structured light\" OR \"stereo imaging\" OR \"event camera\" OR neuromorphic OR lidar OR \"laser speckle\") AND (respiration OR cardiac OR physiological) AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "structured light",
+        "iToF/dToF",
+        "stereo",
+        "event camera",
+        "neuromorphic",
+        "laser",
+        "LiDAR"
+      ]
+    },
+    {
+      "request_id": "datacite.depth-event",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "depth-event",
+      "native_query": "(\"depth camera\" OR \"time of flight\" OR \"structured light\" OR \"stereo imaging\" OR \"event camera\" OR neuromorphic OR lidar OR \"laser speckle\") AND (respiration OR cardiac OR physiological)",
+      "coverage_intent": [
+        "structured light",
+        "iToF/dToF",
+        "stereo",
+        "event camera",
+        "neuromorphic",
+        "laser",
+        "LiDAR"
+      ]
+    },
+    {
+      "request_id": "pubmed.acoustic",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "acoustic",
+      "native_query": "(\"respiratory sound\" OR \"breathing sound\" OR \"lung sound\" OR \"microphone array\" OR \"ultrasonic sensing\" OR \"acoustic sensing\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "microphone arrays",
+        "respiratory sound",
+        "ultrasound",
+        "passive and active acoustic"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.acoustic",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "acoustic",
+      "native_query": "(\"respiratory sound\" OR \"breathing sound\" OR \"lung sound\" OR \"microphone array\" OR \"ultrasonic sensing\" OR \"acoustic sensing\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "microphone arrays",
+        "respiratory sound",
+        "ultrasound",
+        "passive and active acoustic"
+      ]
+    },
+    {
+      "request_id": "datacite.acoustic",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "acoustic",
+      "native_query": "(\"respiratory sound\" OR \"breathing sound\" OR \"lung sound\" OR \"microphone array\" OR \"ultrasonic sensing\" OR \"acoustic sensing\")",
+      "coverage_intent": [
+        "microphone arrays",
+        "respiratory sound",
+        "ultrasound",
+        "passive and active acoustic"
+      ]
+    },
+    {
+      "request_id": "pubmed.mechanical",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "mechanical",
+      "native_query": "(seismocardiography OR ballistocardiography OR \"bed sensor\" OR piezoelectric OR \"pressure mat\" OR accelerometer OR gyroscope) AND (respiration OR cardiac OR physiological) AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "SCG",
+        "BCG",
+        "accelerometry",
+        "gyroscopy",
+        "pressure/piezo surfaces",
+        "bed sensing"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.mechanical",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "mechanical",
+      "native_query": "(seismocardiography OR ballistocardiography OR \"bed sensor\" OR piezoelectric OR \"pressure mat\" OR accelerometer OR gyroscope) AND (respiration OR cardiac OR physiological) AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "SCG",
+        "BCG",
+        "accelerometry",
+        "gyroscopy",
+        "pressure/piezo surfaces",
+        "bed sensing"
+      ]
+    },
+    {
+      "request_id": "datacite.mechanical",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "mechanical",
+      "native_query": "(seismocardiography OR ballistocardiography OR \"bed sensor\" OR piezoelectric OR \"pressure mat\" OR accelerometer OR gyroscope) AND (respiration OR cardiac OR physiological)",
+      "coverage_intent": [
+        "SCG",
+        "BCG",
+        "accelerometry",
+        "gyroscopy",
+        "pressure/piezo surfaces",
+        "bed sensing"
+      ]
+    },
+    {
+      "request_id": "pubmed.reference",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "reference",
+      "native_query": "(ECG OR electrocardiography OR photoplethysmography OR \"blood pressure waveform\" OR capnography OR \"impedance cardiography\" OR airflow OR \"cardiac output\" OR \"stroke volume\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "ECG",
+        "PPG",
+        "SpO2",
+        "blood pressure",
+        "impedance",
+        "airflow",
+        "capnography",
+        "haemodynamics"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.reference",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "reference",
+      "native_query": "(ECG OR electrocardiography OR photoplethysmography OR \"blood pressure waveform\" OR capnography OR \"impedance cardiography\" OR airflow OR \"cardiac output\" OR \"stroke volume\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "ECG",
+        "PPG",
+        "SpO2",
+        "blood pressure",
+        "impedance",
+        "airflow",
+        "capnography",
+        "haemodynamics"
+      ]
+    },
+    {
+      "request_id": "datacite.reference",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "reference",
+      "native_query": "(ECG OR electrocardiography OR photoplethysmography OR \"blood pressure waveform\" OR capnography OR \"impedance cardiography\" OR airflow OR \"cardiac output\" OR \"stroke volume\")",
+      "coverage_intent": [
+        "ECG",
+        "PPG",
+        "SpO2",
+        "blood pressure",
+        "impedance",
+        "airflow",
+        "capnography",
+        "haemodynamics"
+      ]
+    },
+    {
+      "request_id": "pubmed.sleep",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "sleep",
+      "native_query": "(polysomnography OR \"sleep apnea\" OR \"sleep apnoea\" OR \"sleep staging\" OR \"sleep EEG\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "EEG",
+        "polysomnography",
+        "sleep respiration",
+        "apnoea annotations"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.sleep",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "sleep",
+      "native_query": "(polysomnography OR \"sleep apnea\" OR \"sleep apnoea\" OR \"sleep staging\" OR \"sleep EEG\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "EEG",
+        "polysomnography",
+        "sleep respiration",
+        "apnoea annotations"
+      ]
+    },
+    {
+      "request_id": "datacite.sleep",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "sleep",
+      "native_query": "(polysomnography OR \"sleep apnea\" OR \"sleep apnoea\" OR \"sleep staging\" OR \"sleep EEG\")",
+      "coverage_intent": [
+        "EEG",
+        "polysomnography",
+        "sleep respiration",
+        "apnoea annotations"
+      ]
+    },
+    {
+      "request_id": "pubmed.critical-care",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "critical-care",
+      "native_query": "(\"intensive care\" OR \"critical care\" OR perioperative OR \"emergency medicine\" OR \"mechanical ventilation\" OR \"ventilator waveform\") AND (waveform OR physiological OR respiration OR \"vital signs\" OR deterioration) AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "adult ICU",
+        "emergency",
+        "perioperative",
+        "ventilator",
+        "clinical events/outcomes"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.critical-care",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "critical-care",
+      "native_query": "(\"intensive care\" OR \"critical care\" OR perioperative OR \"emergency medicine\" OR \"mechanical ventilation\" OR \"ventilator waveform\") AND (waveform OR physiological OR respiration OR \"vital signs\" OR deterioration) AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "adult ICU",
+        "emergency",
+        "perioperative",
+        "ventilator",
+        "clinical events/outcomes"
+      ]
+    },
+    {
+      "request_id": "datacite.critical-care",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "critical-care",
+      "native_query": "(\"intensive care\" OR \"critical care\" OR perioperative OR \"emergency medicine\" OR \"mechanical ventilation\" OR \"ventilator waveform\") AND (waveform OR physiological OR respiration OR \"vital signs\" OR deterioration)",
+      "coverage_intent": [
+        "adult ICU",
+        "emergency",
+        "perioperative",
+        "ventilator",
+        "clinical events/outcomes"
+      ]
+    },
+    {
+      "request_id": "pubmed.paediatric-neonatal",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "paediatric-neonatal",
+      "native_query": "(paediatric OR pediatric OR neonatal OR infant OR child) AND (physiological OR waveform OR respiration OR \"vital signs\" OR \"respiratory sound\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "paediatric",
+        "neonatal",
+        "infant",
+        "child",
+        "population evidence"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.paediatric-neonatal",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "paediatric-neonatal",
+      "native_query": "(paediatric OR pediatric OR neonatal OR infant OR child) AND (physiological OR waveform OR respiration OR \"vital signs\" OR \"respiratory sound\") AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "paediatric",
+        "neonatal",
+        "infant",
+        "child",
+        "population evidence"
+      ]
+    },
+    {
+      "request_id": "datacite.paediatric-neonatal",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "paediatric-neonatal",
+      "native_query": "(paediatric OR pediatric OR neonatal OR infant OR child) AND (physiological OR waveform OR respiration OR \"vital signs\" OR \"respiratory sound\")",
+      "coverage_intent": [
+        "paediatric",
+        "neonatal",
+        "infant",
+        "child",
+        "population evidence"
+      ]
+    },
+    {
+      "request_id": "pubmed.physiological-state",
+      "kind": "references",
+      "provider_id": "pubmed",
+      "group": "physiological-state",
+      "native_query": "(\"multimodal physiology\" OR \"physiological signals\" OR cardiorespiratory OR \"cardiac respiration\") AND (exercise OR posture OR \"healthy volunteers\" OR recovery OR manoeuvre OR maneuver) AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "healthy volunteers",
+        "exercise",
+        "posture",
+        "manoeuvres",
+        "multimodal physiology"
+      ]
+    },
+    {
+      "request_id": "europe-pmc.physiological-state",
+      "kind": "references",
+      "provider_id": "europe-pmc",
+      "group": "physiological-state",
+      "native_query": "(\"multimodal physiology\" OR \"physiological signals\" OR cardiorespiratory OR \"cardiac respiration\") AND (exercise OR posture OR \"healthy volunteers\" OR recovery OR manoeuvre OR maneuver) AND (dataset OR database OR \"public data\" OR benchmark OR \"open data\")",
+      "coverage_intent": [
+        "healthy volunteers",
+        "exercise",
+        "posture",
+        "manoeuvres",
+        "multimodal physiology"
+      ]
+    },
+    {
+      "request_id": "datacite.physiological-state",
+      "kind": "datasets",
+      "provider_id": "datacite",
+      "group": "physiological-state",
+      "native_query": "(\"multimodal physiology\" OR \"physiological signals\" OR cardiorespiratory OR \"cardiac respiration\") AND (exercise OR posture OR \"healthy volunteers\" OR recovery OR manoeuvre OR maneuver)",
+      "coverage_intent": [
+        "healthy volunteers",
+        "exercise",
+        "posture",
+        "manoeuvres",
+        "multimodal physiology"
+      ]
+    }
+  ],
+  "admission": {
+    "metadata": "candidate",
+    "acquisition": "not_admitted",
+    "analysis": "not_admitted",
+    "publication": "not_admitted"
+  },
+  "deduplication": "Exact typed DOI (case-insensitive), PMID, PMCID or qualified GEO accession only. No title, related DOI, publication-dataset, version, participant or study inference. Unresolved observations retained.",
+  "uncovered_direct_routes": [
+    "Crossref",
+    "PhysioNet",
+    "Zenodo",
+    "Figshare",
+    "IEEE DataPort",
+    "Hugging Face",
+    "GitHub",
+    "institutional repositories"
+  ],
+  "limits": [
+    "Keyword strategies require later methodological sensitivity review; known-source recall is not yet measured.",
+    "DataCite Dataset filter finds only registered findable records; indexing does not establish open access.",
+    "Per-query caps and changing indexes prevent claims of exhaustive discovery.",
+    "No full-text acquisition, dataset acquisition, licence admission or clinical inference.",
+    "Original exports contain normalized metadata/projections, not byte-replay snapshots of all remote source pages.",
+    "PubMed/Europe PMC dataset-publication terms may miss eligible publications. DataCite omits that clause to avoid additionally excluding dataset records. Known-source recall has not been measured."
+  ]
+}

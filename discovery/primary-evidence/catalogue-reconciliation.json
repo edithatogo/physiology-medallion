@@ -1,0 +1,104 @@
+{
+  "schema_version": "0.1.0",
+  "assessed_on": "2026-12-30",
+  "baseline_sha256_when_checked": "d0bca918ed53622c52edd8605927f96ff5490a224e83c2684bed87aa9bf67e2d",
+  "changes_applied_to_baseline": false,
+  "findings": [
+    {
+      "source_id": "omusense23",
+      "finding": "Current specified Zenodo record explicitly declares CC-BY-4.0; older-version licence no longer needed as proxy",
+      "recommended_license": "CC-BY-4.0",
+      "version": "Zenodo record12705176; landing page v3; API metadata.version absent",
+      "released_objects": [
+        {
+          "name": "OMuSense-23-Zenodo.tar.gz",
+          "size_bytes": 120365332,
+          "expected_checksum": "md5:95b0019a23ca43052ab71b9be091e35e",
+          "content_verified": false
+        }
+      ],
+      "evidence": {
+        "url": "https://zenodo.org/api/records/12705176",
+        "local_file": "omusense23-zenodo-metadata.json",
+        "sha256": "7168f15f7810ebef9908af9e457b256cf95347faaed44cd94f42c0c3219af4af"
+      },
+      "remaining_gates": [
+        "Actual archive inventory",
+        "Native CSV headers and time audit",
+        "Privacy and task eligibility",
+        "No independent measured rate reference established"
+      ]
+    },
+    {
+      "source_id": "age_balanced_mmwave",
+      "finding": "Primary live API accessible; confirms version1.1,CC-BY-4.0,four exact objects",
+      "released_objects": [
+        {
+          "name": "ExampleCode.ipynb",
+          "size_bytes": 2365149,
+          "expected_checksum": "md5:e98a7ad1080f22d3a53983fc1d533d2c",
+          "content_verified": false
+        },
+        {
+          "name": "ParticipantsInfo.xlsx",
+          "size_bytes": 25841,
+          "expected_checksum": "md5:be3ee58975f7464f0f36f4b21c565df6",
+          "content_verified": false
+        },
+        {
+          "name": "helper_fns.py",
+          "size_bytes": 5669,
+          "expected_checksum": "md5:ebc79ccf3c7bfb011a023e8d3109657b",
+          "content_verified": false
+        },
+        {
+          "name": "db_records.zip",
+          "size_bytes": 245284102,
+          "expected_checksum": "md5:408c5b347c751c553abe6d0f640a6f98",
+          "content_verified": false
+        }
+      ],
+      "evidence": {
+        "url": "https://zenodo.org/api/records/18599983",
+        "local_file": "age-balanced-zenodo-metadata.json",
+        "sha256": "e2c9fbb3f6d077e24e710dbfd5d98a3e5667bd48efbea5d37eaca0d0a9fee797"
+      },
+      "remaining_gates": [
+        "Actual data checksum verification",
+        "Constrained parser for pickle/zlib",
+        "Task-specific QC"
+      ]
+    },
+    {
+      "source_id": "clinical_radar_24ghz",
+      "finding": "Figshare public API returned403;primary current licence and manifest not retrieved",
+      "recommended_action": "Keep metadata-only and current acquisition blocker",
+      "evidence_url": "https://api.figshare.com/v2/articles/12186516",
+      "receipt": "retrieval-receipts.json"
+    },
+    {
+      "source_id": "icu_video_validation",
+      "finding": "Publisher data-availability statement explicitly withholds identifiable recordings for privacy and ethics;baseline already has the reference-workstream finding",
+      "recommended_action": "Add exact publisher data-availability URL to evidence",
+      "evidence_url": "https://link.springer.com/article/10.1007/s10877-026-01440-0"
+    },
+    {
+      "source_id": "vitalsense_120ghz",
+      "finding": "Separate cardiology/raw-radar cohort described as coming soon/under construction is not the released healthy displacement cohort",
+      "recommended_action": "Keep cohort and release identities separate;no patient/raw-data admission based on description",
+      "evidence_url": "https://github.com/Rc-W024/VS_DATASET/blob/main/PATIENT.md",
+      "verification_status": "Primary author document read;current contents should be refreshed before later acquisition"
+    },
+    {
+      "source_id": "physionet-bidmc",
+      "finding": "Native Fix metadata identifies MIMIC source ID and segment;bidmc01 uses s01182. Breath CSV header does not resolve zero-versus-one-based sample origin",
+      "recommended_action": "Group source patient;check MIMIC overlap before external evaluation;retain unknown origin and8ms one-sample sensitivity;preserve60001-sample extent",
+      "evidence_urls": [
+        "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Fix.txt",
+        "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Breaths.csv",
+        "https://physionet.org/files/bidmc/1.0.0/bidmc01.hea"
+      ]
+    }
+  ],
+  "baseline_reference": "catalogue/sources.json in the separate active source-to-benchmark workstream; observed content hash retained"
+}

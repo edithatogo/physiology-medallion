@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "review_id": "source-census-independent-timestamp-addendum-20261230",
+  "reviewed_at_utc": "2026-12-30T11:37:56.898952+00:00",
+  "reviewer_role": "independent_agent_reviewer",
+  "verdict": "CENSUS-R03_resolved_observed_committed_and_hosted",
+  "previous_review": {
+    "path": "source-census-final-review.json",
+    "sha256": "c05a7d3c51218035fd166bdfd894a41b3de3c64a785637127dfe5f55ade12b35",
+    "modified_by_addendum": false
+  },
+  "repository": "edithatogo/physiology-medallion",
+  "source_revision": "0fe2920526b72c99313f50d81e1d3d11ce665999",
+  "resolved_finding": {
+    "id": "CENSUS-R03",
+    "severity": "low",
+    "path": "discovery/primary-evidence/validate.py",
+    "resolution": "Execution time is now computed as UTC at runtime in executed_at_utc; the fixed catalogue assessment date is separately reported as source_assessed_on.",
+    "static_source_inspected": true,
+    "hosted_output_independently_observed": true
+  },
+  "reviewed_files": [
+    {
+      "path": "discovery/primary-evidence/validate.py",
+      "sha256": "54f5981bf0825540ccbf51e8c08d6d000592f8813a16c8c14c4c6cc9f6611a11",
+      "bytes": 4737
+    },
+    {
+      "path": "discovery/primary-evidence/requirements.lock",
+      "sha256": "4f171b7aeb3df2b8343eb7a1c521b0075c4979404e28e4ee3e6f81d921a4eae6",
+      "bytes": 276
+    },
+    {
+      "path": "discovery/primary-evidence/evidence-manifest.json",
+      "sha256": "991d427da7567ae804e3704427fd1641ce9ac6302accf7bfb10f7d1168191f6e",
+      "bytes": 3821
+    },
+    {
+      "path": "discovery/primary-evidence/additional-sources.json",
+      "sha256": "2497bb1773f81ae1e3e014436e5bf130765c093da5bcd62eea7eb9f2c8b3b807",
+      "bytes": 69104
+    },
+    {
+      "path": "discovery/primary-evidence/source-census.schema.json",
+      "sha256": "0dfbb1b3e83f60eb5c1918a37414021a861433a87f63e8bc88f6312d1efaddfc",
+      "bytes": 4649
+    }
+  ],
+  "prior_six_target_bindings": [
+    {
+      "path": "discovery/plan.json",
+      "matches_prior_review": true
+    },
+    {
+      "path": "discovery/README.md",
+      "matches_prior_review": true
+    },
+    {
+      "path": "scripts/source_census.py",
+      "matches_prior_review": true
+    },
+    {
+      "path": "tests/test_source_census.py",
+      "matches_prior_review": true
+    },
+    {
+      "path": "conductor/tracks/public-source-discovery_20261230/index.md",
+      "matches_prior_review": true
+    },
+    {
+      "path": ".github/workflows/source-census.yml",
+      "matches_prior_review": true
+    }
+  ],
+  "hosted_execution": {
+    "run_id": 52740074289,
+    "attempt": 1,
+    "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740074289",
+    "head_sha": "0fe2920526b72c99313f50d81e1d3d11ce665999",
+    "event": "push",
+    "overall_run_status_at_observation": "completed",
+    "overall_run_conclusion_at_observation": "failure",
+    "reviewed_job_id": 163230784412,
+    "job_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740074289/job/163230784412",
+    "reviewed_job_steps_successful": true,
+    "synthetic_tests_reported_passed": 8,
+    "metadata_execution_timestamp": "2026-12-30T11:25:35.589522Z",
+    "metadata_timestamp_matches_log_within_one_second": true,
+    "validator_hash_matches_committed_file": true,
+    "manifest_hash_matches_committed_file": true,
+    "validator_emitted_receipt": {
+      "schema_version": "0.1.0",
+      "executed_at_utc": "2026-12-30T11:25:35.589522Z",
+      "source_assessed_on": "2026-12-30",
+      "activity": "metadata_schema_scope_and_hash_verification_only",
+      "passed": true,
+      "source_count": 12,
+      "query_count": 40,
+      "preserved_original_metadata_receipts": 14,
+      "manifest_objects_verified": 23,
+      "catalogue_sha256": "2497bb1773f81ae1e3e014436e5bf130765c093da5bcd62eea7eb9f2c8b3b807",
+      "schema_sha256": "0dfbb1b3e83f60eb5c1918a37414021a861433a87f63e8bc88f6312d1efaddfc",
+      "manifest_sha256": "991d427da7567ae804e3704427fd1641ce9ac6302accf7bfb10f7d1168191f6e",
+      "validator_sha256": "54f5981bf0825540ccbf51e8c08d6d000592f8813a16c8c14c4c6cc9f6611a11",
+      "schema_validator": "fastjsonschema==2.21.2",
+      "physical_source_objects_acquired_by_package": 0,
+      "physiological_analysis": "not_executed",
+      "scientific_qualification": "none",
+      "receiving_ci": "not_established_by_this_receipt",
+      "durable_preservation": "not_established_by_this_receipt"
+    }
+  },
+  "preserved_observations": [
+    {
+      "path": "source-census-run-52740074289-api.json",
+      "sha256": "d103529cc36051a91c11f513557f8733e57d375d48599c17f7e083d37e7dba32",
+      "bytes": 14125,
+      "representation": "GitHub connector decoded response; API JSON retained with terminal newline"
+    },
+    {
+      "path": "source-census-contracts-job-163230784412-decoded.log",
+      "sha256": "d6497a16f71a59c326eb780cbea64c898bf96761a9ed37f8e190987e25ef9ec3",
+      "bytes": 23229,
+      "representation": "GitHub connector decoded response; API JSON retained with terminal newline"
+    },
+    {
+      "path": "source-census-contracts-job-163230784412-steps.json",
+      "sha256": "002426ece2ed0da84df7767eae1794363474bf3eeb8f1c7163e08fdfd92309e0",
+      "bytes": 1440,
+      "representation": "GitHub connector decoded response; API JSON retained with terminal newline"
+    }
+  ],
+  "limits": [
+    "This addendum closes only timestamp provenance and observes the hosted contracts steps; it does not promote the overall workflow from failure to success.",
+    "The metadata validator checks catalogue schema, hashes and non-admission boundaries; its forty logged-query entries are not forty queries executed by this validation step.",
+    "No independent source-rights adjudication, physiological acquisition or analysis, scientific qualification, protected merge or durable source archive readback is implied.",
+    "Live query outcomes, actual retrieval completeness and release archive readback require separate review."
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "review_id": "source-census-first-execution-independent-review-20261230",
+  "reviewed_at_utc": "2026-12-30T11:48:04.893256+00:00",
+  "reviewer_role": "independent_agent_reviewer",
+  "verdict": "original_failed_attempt_integrity_verified_and_outcomes_reviewed",
+  "repository": "edithatogo/physiology-medallion",
+  "source_revision": "0fe2920526b72c99313f50d81e1d3d11ce665999",
+  "producer_revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+  "run_id": "6187a45ad78accfc7dbc04ad29295e9ed6103ab43cb6899523a00a6632eb5104",
+  "attempt_id": "gh-52740074289-1",
+  "workflow_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740074289",
+  "release_url": "https://github.com/edithatogo/physiology-medallion/releases/tag/census-run-52740074289-attempt-1",
+  "scope": "Preserved live public-metadata discovery, native query/result bindings, projection accounting, provider budget semantics and archive integrity. No physiological analysis or source admission.",
+  "observed_status": {
+    "contracts_job": "success",
+    "collection_job": "failure",
+    "preservation_job": "success",
+    "overall_workflow": "failure",
+    "wrapper_execution_status": "failed",
+    "scientific_qualification": "not_assessed",
+    "source_admission": "all_candidates_held",
+    "protected_receiving": "not_observed",
+    "immutable_hugging_face_preservation": "not_observed"
+  },
+  "independent_verification": {
+    "schema_version": 1,
+    "verified_at_utc": "2026-12-30T11:45:04.039454+00:00",
+    "scope": "Independent archived public metadata integrity and projection verification; no live retrieval or physiological analysis",
+    "checks_passed": true,
+    "source_revision": "0fe2920526b72c99313f50d81e1d3d11ce665999",
+    "producer_revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+    "run_id": "6187a45ad78accfc7dbc04ad29295e9ed6103ab43cb6899523a00a6632eb5104",
+    "attempt_id": "gh-52740074289-1",
+    "archive_sha256": "3fe861427257c2024bd692db16ab38525eea11419ea24b6d9a681b4fd8d92486",
+    "archive_bytes": 285994,
+    "archive_objects_verified_against_extraction": 18,
+    "inventory_objects_independently_rehashed": 16,
+    "release_asset_digests_verified": 3,
+    "release_immutable_flag": false,
+    "canonical_definition_id_verified": true,
+    "committed_consumer_bindings_verified": true,
+    "query_status_counts": {
+      "partial": 18,
+      "complete": 2,
+      "failed": 10
+    },
+    "observation_count": 5856,
+    "candidate_count": 4880,
+    "candidate_identifier_types": {
+      "pmcid": 61,
+      "pmid": 4728,
+      "null": 91
+    },
+    "exact_typed_identifiers": 4789,
+    "null_identifier_observations_preserved": 91,
+    "dataset_records_retained": 0,
+    "all_candidate_admissions_held": true,
+    "query_outcomes": [
+      {
+        "request_id": "pubmed.radar",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.radar",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 7
+      },
+      {
+        "request_id": "pubmed.optical",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.optical",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 14
+      },
+      {
+        "request_id": "pubmed.depth-event",
+        "status": "complete",
+        "observations": 202,
+        "pages": 5,
+        "warning_count": 0,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.depth-event",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 8
+      },
+      {
+        "request_id": "pubmed.acoustic",
+        "status": "complete",
+        "observations": 254,
+        "pages": 6,
+        "warning_count": 0,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.acoustic",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 24
+      },
+      {
+        "request_id": "pubmed.mechanical",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.mechanical",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 2
+      },
+      {
+        "request_id": "pubmed.reference",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.reference",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 14
+      },
+      {
+        "request_id": "pubmed.sleep",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.sleep",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 9
+      },
+      {
+        "request_id": "pubmed.critical-care",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.critical-care",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 5
+      },
+      {
+        "request_id": "pubmed.paediatric-neonatal",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.paediatric-neonatal",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 5
+      },
+      {
+        "request_id": "pubmed.physiological-state",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 0
+      },
+      {
+        "request_id": "europe-pmc.physiological-state",
+        "status": "partial",
+        "observations": 300,
+        "pages": 6,
+        "warning_count": 1,
+        "null_identifier_slots": 3
+      },
+      {
+        "request_id": "datacite.radar",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "invalid_response.datacite.metadata_text"
+      },
+      {
+        "request_id": "datacite.optical",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "budget_exceeded.total_timeout_seconds"
+      },
+      {
+        "request_id": "datacite.depth-event",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "budget_exceeded.total_timeout_seconds"
+      },
+      {
+        "request_id": "datacite.acoustic",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "budget_exceeded.total_timeout_seconds"
+      },
+      {
+        "request_id": "datacite.mechanical",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "budget_exceeded.total_timeout_seconds"
+      },
+      {
+        "request_id": "datacite.reference",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "budget_exceeded.total_timeout_seconds"
+      },
+      {
+        "request_id": "datacite.sleep",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "budget_exceeded.total_timeout_seconds"
+      },
+      {
+        "request_id": "datacite.critical-care",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "budget_exceeded.total_timeout_seconds"
+      },
+      {
+        "request_id": "datacite.paediatric-neonatal",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "budget_exceeded.total_timeout_seconds"
+      },
+      {
+        "request_id": "datacite.physiological-state",
+        "status": "failed",
+        "observations_retained": 0,
+        "error_code": "budget_exceeded.total_timeout_seconds"
+      }
+    ],
+    "limits": [
+      "Candidate count is not a dataset, independent-study or participant count.",
+      "Provider record digests remain opaque because projected references omit full source metadata.",
+      "The archive was downloaded by the integrator; this reviewer independently rehashed every extracted byte against it and checked the remote asset API digests.",
+      "GitHub release assets are currently mutable; immutable Hugging Face preservation is a separate gate.",
+      "No independent known-source recall or scientific eligibility measurement was performed."
+    ]
+  },
+  "budget_semantics": {
+    "conclusion": "A fresh total deadline is created for each query; no shared manifest-wide deadline was identified.",
+    "code_basis": [
+      "ProviderRegistry::execute initializes started = Instant::now() for each execute call.",
+      "append_source invokes registry.execute separately for every dataset request.",
+      "PageExecutionContext records actual rate admission and drops the scheduling guard before awaiting the operation. No shared rate-state defect was identified."
+    ],
+    "dataset_subprocess_seconds": 278.912201,
+    "timing_interpretation": "Approximately 279 seconds is compatible with nine independent 30-second expirations plus the first operation. No per-query timing or raw HTTP failure context is available to identify the exact causes.",
+    "process_isolation": "One-request process isolation may improve observability and retry boundaries, but is not demonstrated to repair these failures and must not be described as fixing a shared-manifest timeout."
+  },
+  "findings": [
+    {
+      "id": "CENSUS-EXEC-01",
+      "severity": "high",
+      "classification": "observed_failure_blocks_census_completion",
+      "path": "datasets.live.json",
+      "finding": "All ten DataCite operations failed; zero DataCite records were retained.",
+      "action": "Preserve the original attempt. Diagnose through a new frozen Actions definition without relaxing validation. Failure does not establish absence of matching datasets."
+    },
+    {
+      "id": "CENSUS-EXEC-02",
+      "severity": "medium",
+      "classification": "declared_bounded_retrieval_limit",
+      "path": "references.live.json",
+      "finding": "Eighteen bibliographic queries are partial at 300 records and six pages. Two complete provider receipts do not establish comprehensive recall.",
+      "action": "Prespecify any temporal/modality partitioning and known-source sensitivity evaluation. Preserve changing index snapshots separately."
+    },
+    {
+      "id": "CENSUS-EXEC-03",
+      "severity": "medium",
+      "classification": "unlocalized_provider_failure",
+      "path": "datasets.live.json",
+      "finding": "The metadata_text category identifies a text-shape/length/control-character validation rejection, but does not identify the raw record or field. Original source pages are not preserved.",
+      "action": "Do not attribute the failure to a particular title, newline or field without further evidence. Obtain bounded diagnostic evidence under the existing strict contract."
+    },
+    {
+      "id": "CENSUS-EXEC-04",
+      "severity": "medium",
+      "classification": "preservation_gate",
+      "path": "source-census.zip",
+      "finding": "Release bytes and tag are verified; GitHub reports immutable=false.",
+      "action": "Complete immutable Hugging Face preservation/readback separately. Retain the original execution receipt and its original preservation state."
+    }
+  ],
+  "provider_source_bindings": [
+    {
+      "repository": "edithatogo/searchright",
+      "revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+      "path": "crates/searchright/src/collection.rs",
+      "sha256": "4366ca287194cce9a885b1fd022023bbbf34775604a9f96593d90a0a30540410"
+    },
+    {
+      "repository": "edithatogo/searchright",
+      "revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+      "path": "crates/evidence-search-core/src/provider.rs",
+      "sha256": "783da7122344f78c6be9bc6612d8c24e018214ad62e7e7eb2c2bb35e77245828"
+    },
+    {
+      "repository": "edithatogo/searchright",
+      "revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+      "path": "crates/searchright-connectors/src/dataset_live.rs",
+      "sha256": "b503f92bf185ad03e8a0d3144ccb3e64e31eb82e29f8e1ce31970a1a7237143a"
+    },
+    {
+      "repository": "edithatogo/searchright",
+      "revision": "631703abf3313c4bd2608c3c67fe0c90942dfc64",
+      "path": "crates/searchright-connectors/src/datasets.rs",
+      "sha256": "18ef8401b9acdf5655f45ad6f58a7f0b7712ff015292c730781978a77b5e757a"
+    }
+  ],
+  "independent_verification_execution": {
+    "script": "source-census-live-verifier.py",
+    "exit_code": 0,
+    "metadata_only": true,
+    "new_live_queries": false,
+    "physiological_analysis": false
+  },
+  "limits": [
+    "The 4880 candidates are publication leads, including 91 unresolved identifiers, not 4880 independent studies, datasets, participants or admitted sources.",
+    "The 4789 exact identifiers comprise 4728 PMID and 61 PMCID identifiers. PMID/PMCID equivalence is not inferred.",
+    "Known-source recall, full-text eligibility and source rights remain unassessed.",
+    "Provider warning counts omit full warning text. Opaque result digests cannot be recomputed from reference projections.",
+    "The integrator downloaded the archive; this reviewer independently verified every extraction/archive byte and remote asset API digests. No redundant network download was performed.",
+    "Old review and original execution receipts were not edited. Independent agent review does not replace scientific, clinical, institutional or regulatory review."
+  ],
+  "evidence": [
+    {
+      "path": "source-census-live-verifier.py",
+      "sha256": "ab46b2f1780c936b09139c80f23e3981712dc4cc86bee206d814ca27bcd56749",
+      "bytes": 12110
+    },
+    {
+      "path": "source-census-live-verification-output.json",
+      "sha256": "3fd4e333f79788adfc4ff0991f963801a225a786c9e037fbe814658b5c54aacf",
+      "bytes": 7381
+    },
+    {
+      "path": "source-census-live-verification-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "source-census-run-52740074289-api.json",
+      "sha256": "d103529cc36051a91c11f513557f8733e57d375d48599c17f7e083d37e7dba32",
+      "bytes": 14125
+    },
+    {
+      "path": "source-census-first-run-jobs.json",
+      "sha256": "13879b24ae617586cf45424097cd714940b0a49cf676852420d84a773837bb93",
+      "bytes": 5752
+    },
+    {
+      "path": "source-census-collection-job-163230852620-decoded.log",
+      "sha256": "4557d63a8d5a5e591ecd27c7453ad2752ba84f6715a534b5cc642e10f7a43957",
+      "bytes": 69242
+    },
+    {
+      "path": "source-census-release-503838859-api.json",
+      "sha256": "d7cf149a2ee1f5161f96406865577469195c21c2af99454c337a5172ea822daf",
+      "bytes": 7550
+    },
+    {
+      "path": "source-census-release-tag-api.json",
+      "sha256": "e39a925f3c451a773252a3b725e020d677d4a04957c7816f7059fe78de6c9ef9",
+      "bytes": 454
+    },
+    {
+      "path": "source-census-timestamp-addendum.json",
+      "sha256": "bf3b507411643a3ad8f907411bdf5d622b233d89d350ac9f802e125f3886342d",
+      "bytes": 5967
+    }
+  ]
+}
