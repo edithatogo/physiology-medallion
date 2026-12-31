@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scope": "Original control files extracted without alteration from the failed Actions ZIP; physiological source payloads are not included in this metadata preservation",
+  "original_archive": {
+    "run_id": 52751104684,
+    "attempt": 1,
+    "artifact_id": 18242723885,
+    "filename": "bidmc-52751104684-1.zip",
+    "bytes": 39722456,
+    "sha256": "9b8e37f1ab66b4e5471e9c850f151e3649733934a6635bf843a15f6920d38bc8",
+    "durable_full_archive_preservation": "not_established"
+  },
+  "source_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "files": [
+    {
+      "path": "execution.json",
+      "bytes": 2206,
+      "sha256": "994e53350daca0ca09a11233e0cb644155284963f2ca73b8dec8ea8a8ae319ed"
+    },
+    {
+      "path": "execution-receipt.json",
+      "bytes": 1698,
+      "sha256": "885534261208160e77f92306bd1847401a39f8e139144df466e2856220dee58f"
+    },
+    {
+      "path": "acquisition-events.jsonl",
+      "bytes": 165828,
+      "sha256": "1c085d03d179d4c871332be680912d8ac2ae34900910f2e3c7c01fe5f9b5925a"
+    },
+    {
+      "path": "artifact-manifest.json",
+      "bytes": 46686,
+      "sha256": "929207a3292a2dce9e7d8180aa5bda03cd6297c48820ea64003349dc5e677658"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 3808,
+      "sha256": "c765eceb085bb91866c02cc7f7f227a5058d9756ea4192d7fc0ed2447c360b32"
+    },
+    {
+      "path": "definition.json",
+      "bytes": 2704,
+      "sha256": "208a5ef9d1caee1548cc6c14f7aa7483979628833576593f21f178822c13481d"
+    },
+    {
+      "path": "envelope.json",
+      "bytes": 6348,
+      "sha256": "8bd5ac0b0049cebb1e4f6cb3070f1aac26e851ed2fc9f239cf796bdf54dfc21c"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 588,
+      "sha256": "7b10483eb9f19694531c97a94fdbdfb58aa3988c153a3ebf691fb38f786f88d5"
+    },
+    {
+      "path": "start-receipt.json",
+      "bytes": 730,
+      "sha256": "e5c1a3300a472bb1418ffcafb77d789b30e12eae818f9e3d3ea08f42c31fe29a"
+    }
+  ],
+  "source_acquisition_completed": true,
+  "verified_source_objects": 218,
+  "verified_source_bytes": 153419014,
+  "released_record_files_acquired": 53,
+  "records_processed": 0,
+  "comparison_rows": 0,
+  "failure": {
+    "message": "waveform timestamps must be strictly increasing",
+    "stage": "silver_and_gold",
+    "type": "IntegrityError"
+  },
+  "frozen_python_version": {
+    "present": true,
+    "bytes": 8,
+    "sha256": "a05e0074505ce29f25abf3aebe4f7218d28e98411822f199e3272740be4e363c"
+  },
+  "interpretation": [
+    "Acquisition success is distinct from Silver/Gold execution and scientific qualification.",
+    "Non-increasing waveform timestamps caused the adapter to stop; rounding versus parser/source timing causes require further evidence.",
+    "The hidden frozen Python version is present; this alone is not a full independent archive inventory verification.",
+    "These are original control bytes, not the original whole ZIP."
+  ]
+}

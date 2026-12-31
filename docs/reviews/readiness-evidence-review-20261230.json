@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "review_id": "readiness-evidence-review-20261230",
+  "reviewed_at_utc": "2026-12-30T13:05:34.298083+00:00",
+  "reviewer_role": "independent_scientific_review_agent",
+  "receiving_base_commit": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "reviewed_state": "Unpublished receiving worktree; exact target hashes below",
+  "verdict": "accepted_within_readiness_and_evidence_consistency_scope",
+  "blocking_findings": [],
+  "scope": "Read-only reconciliation of the authoritative readiness register, copied original receipts, evidence path/hash bindings, source counts, admission holds and time-bounded receiving observations. No physiological analysis, new remote readback, source rights adjudication or clinical/institutional approval.",
+  "target_bindings": {
+    "conductor/readiness.json": {
+      "bytes": 19450,
+      "sha256": "72ab2d113b8ce8ce67006bedcce5d6b19a1c755f8fffbf22a02c0fa9bc39ce14"
+    },
+    "docs/reviews/research-preservation-receiving-manifest.json": {
+      "bytes": 7246,
+      "sha256": "fe02dbb8b3b3aba676f9d2317e8a5f4de0dc24ba5a9f11e0435c77afc9b2e5f6"
+    },
+    "conductor/evidence/current-receiving-20261230/observation-receipt.json": {
+      "bytes": 1305,
+      "sha256": "232a7814bd8d19aea10b94cac85dcda3a1d07cdeb888bca1df4368925798d0ba"
+    },
+    "discovery/assurance/datacite-diagnostic-52746644607/reference-map.json": {
+      "bytes": 742,
+      "sha256": "0e165e9dca3d5cf7b1769dc57ddeff39fda4040e067541b0c5362d8fd537bb9f"
+    },
+    "docs/reviews/hf-preservation-056a039f/reference-map.json": {
+      "bytes": 425,
+      "sha256": "b46a6f18f3c31a5e01bb2b27560e16e387098c80d7b56dcc4b2520589dad8250"
+    },
+    "docs/reviews/receiving-integration-20261230/execution-receipt.json": {
+      "bytes": 2339,
+      "sha256": "191509a0043452453377d9575a0b7ffabfec20054cd66a6ffae243da44ff9de1"
+    }
+  },
+  "verification": {
+    "metadata_checks_executed": 10,
+    "metadata_checks_passed": 10,
+    "files_hash_bound": 64,
+    "check_receipt": {
+      "filename": "readiness-evidence-reconciliation-checks.json",
+      "bytes": 14429,
+      "sha256": "487aa21b0d42d5dd6d2c124348e76a405c07aaf665ffd98f384887b2301cfb6f"
+    },
+    "reviewed_bundle_files_exact": 11,
+    "original_bundle_manifest_preserved_verbatim": true,
+    "root_validation_receipt_verified": {
+      "checks": 4,
+      "synthetic_tests_reported": 72,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "original_output_hashes_match": true,
+      "independently_rerun_in_this_review": false
+    },
+    "physiological_payloads_opened": 0,
+    "physiological_analyses_executed": 0,
+    "candidate_files_modified": 0,
+    "remote_mutations": 0
+  },
+  "resolved_findings": [
+    {
+      "id": "READINESS-E01",
+      "finding": "Copied DataCite review retained historical evidence filenames.",
+      "resolution": "Added reference-map.json binds both historical references to exact existing repository bytes; original review unchanged."
+    },
+    {
+      "id": "READINESS-E02",
+      "finding": "Copied HF preservation review retained its historical tree-evidence filename.",
+      "resolution": "Added reference-map.json binds that filename to tree-evidence.json with matching bytes and SHA256; original review unchanged."
+    },
+    {
+      "id": "READINESS-E03",
+      "finding": "Current attempt and branch-protection assertions needed an identified observation receipt.",
+      "resolution": "Readiness now links the timestamped root receipt and exact GitHub job/PR snapshots. Branch-protection evidence remains explicitly a root UI observation, with protection API readback unavailable."
+    }
+  ],
+  "confirmed_boundaries": [
+    "Latest completed BIDMC attempt 52747252860 remains failed before analysis with zero verified objects, records and comparison rows. Its original 18-of-19 inventory is still incomplete despite exact immutable ZIP readback.",
+    "Run 52751104684 is recorded as in progress at the retained 2026-12-30 12:59:13 UTC observation. This review does not assert its later or current outcome.",
+    "CORA 98-object / 32,448,215-byte acquisition is tied to the original reviewed run 52740064312 and source 36c643f. The 48 pairs are filename pairs; timing/reference qualification, analysis and publication remain held.",
+    "HF 056a039f lists four CORA originals totaling 697,316 bytes. The register does not turn listing metadata into independent source-byte verification or complete CORA preservation.",
+    "Catalogue 42 entries / 39 dataset descriptions / 3 publication-only entries match canonical metadata. Twelve additions retain eight conditional and four blocked acquisition states, with zero analytical/publication admissions.",
+    "The DataCite diagnostic retains failed control, failed radar and partial optical outcomes, five out-of-scope climate titles and no source admissions or qualified known-source recall.",
+    "Verification-only archive receiver remains implemented and independently reviewed, but its actual Actions execution, receiving and operational gates remain open; publication stays held.",
+    "All work-package scientific qualification fields remain not_assessed and operational fields remain not_operational. Core protected merge is not claimed."
+  ],
+  "limitations": [
+    "This review checks the content and integrity of retained evidence. It does not repeat its primary-source adjudication or external byte downloads.",
+    "Branch-protection settings were not independently re-observed through authenticated UI or protection API by this reviewer. The receipt accurately identifies root observation provenance and the API access limitation.",
+    "Historical bundle preparation paths and its applied:false field describe preparation-time state, not current integration authority; conductor/readiness.json remains authoritative.",
+    "Final receiving CI, a protected merge and later execution outcomes require separate observations. Approval here grants no source, scientific, publication or clinical qualification."
+  ],
+  "required_fixes": [],
+  "next_gates": [
+    "Fresh remote-head reconciliation and receiving CI",
+    "Ordinary protected integration",
+    "Separate trusted-main metadata-only archive receiver execution and original receipt review"
+  ]
+}

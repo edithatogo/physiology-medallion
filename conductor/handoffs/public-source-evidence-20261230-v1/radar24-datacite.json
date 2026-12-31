@@ -1,0 +1,386 @@
+{
+  "data": {
+    "id": "10.6084/m9.figshare.12186516.v2",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.6084/m9.figshare.12186516.v2",
+      "prefix": "10.6084",
+      "suffix": "m9.figshare.12186516.v2",
+      "identifiers": [],
+      "alternateIdentifiers": [],
+      "creators": [
+        {
+          "name": "Sven Schellenberger",
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0001-6884-6051",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ],
+          "affiliation": []
+        },
+        {
+          "name": "Kilin Shi",
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0001-9825-3927",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ],
+          "affiliation": []
+        },
+        {
+          "name": "Tobias Steigleder",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Anke Malessa",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Fabian Michler",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Laura Hameyer",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Nina Neumann",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Fabian Lurz",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Robert Weigel",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Christoph Ostgathe",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Alexander Koelpin",
+          "affiliation": [],
+          "nameIdentifiers": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "A dataset of clinically recorded radar vital signs with synchronised reference sensor signals"
+        }
+      ],
+      "publisher": "figshare",
+      "container": {},
+      "publicationYear": 2020,
+      "subjects": [
+        {
+          "subject": "Cardiology"
+        },
+        {
+          "subject": "90399 Biomedical Engineering not elsewhere classified",
+          "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+          "subjectScheme": "FOR"
+        },
+        {
+          "subject": "90609 Signal Processing",
+          "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+          "subjectScheme": "FOR"
+        },
+        {
+          "subject": "100505 Microwave and Millimetrewave Theory and Technology",
+          "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+          "subjectScheme": "FOR"
+        }
+      ],
+      "contributors": [],
+      "dates": [
+        {
+          "date": "2020-08-11",
+          "dateType": "Created"
+        },
+        {
+          "date": "2020-09-17",
+          "dateType": "Updated"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsIdenticalTo",
+          "relatedIdentifier": "10.6084/m9.figshare.12186516",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relatedItems": [],
+      "sizes": [
+        "6010107428 Bytes"
+      ],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "In a previous publication the database of our phase 0 study on the feasibility of non-contact vital signs monitoring was published. Based on the data it has been shown that besides pulse and respiration, radar systems are also capable to measure the heart sounds of the test persons. The heart sound offers a significant advantage when trying to measure the heartbeat as precisely as possible, as it has a very concise and sharp morphology. This precision is, e.g., very important for determining the parameters of heart rate variability.<br>Following a successful phase 0, a clinical evaluation of the radar has been planned and performed. In phase 1, 30 healthy subjects were measured with the radar and a synchronised reference device, the so-called Task Force Monitor. In addition to non-contact continuous blood pressure, the Task Force Monitor can measure ECG, ICG and impedance. It also evaluates the raw signals and determines additional values such as heart rate, stroke volume, cardiac output, thoracic fluid content, total peripheral resistance, and many more.<br>Besides a resting scenario, scenarios such as the Valsalva maneuver, tilt table test or breath holding were performed to evoke different triggers of the autonomic nervous system. The measurements were performed and monitored by medical professionals at the university hospital Erlangen. The study was approved by the ethics committee of the Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg (No. 85_15B). All research was performed in accordance with relevant guidelines and regulations. The informed consent was obtained from all subjects in human trials.<br><br>Due to size constrains the dataset is split in three zip files. Download the files and unzip them in one folder using a tool like \"7zip\" to get the whole database.<br>Important:<br>Information on how to use the database and the measurements can be found in the corresponding publication: https://www.nature.com/articles/s41597-020-00629-5<br>",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [
+        {
+          "awardTitle": "Collaborative project: Non-contact vital-parameter monitoring for a better quality of life for people in need of care - GUARDIAN -, subproject: Innovative non-contact monitoring of vital parameters",
+          "funderName": "Federal Ministry of Education and Research",
+          "awardNumber": "16SV7931",
+          "funderIdentifier": "grid.5586.e",
+          "funderIdentifierType": "GRID"
+        }
+      ],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjEvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC42MDg0L005LkZJR1NIQVJFLjEyMTg2NTE2LlYyPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+U3ZlbiBTY2hlbGxlbmJlcmdlcjwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cDovL29yY2lkLm9yZyI+MDAwMC0wMDAxLTY4ODQtNjA1MTwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPktpbGluIFNoaTwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cDovL29yY2lkLm9yZyI+MDAwMC0wMDAxLTk4MjUtMzkyNzwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPlRvYmlhcyBTdGVpZ2xlZGVyPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+QW5rZSBNYWxlc3NhPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+RmFiaWFuIE1pY2hsZXI8L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5MYXVyYSBIYW1leWVyPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+TmluYSBOZXVtYW5uPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+RmFiaWFuIEx1cno8L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5Sb2JlcnQgV2VpZ2VsPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+Q2hyaXN0b3BoIE9zdGdhdGhlPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+QWxleGFuZGVyIEtvZWxwaW48L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5BIGRhdGFzZXQgb2YgY2xpbmljYWxseSByZWNvcmRlZCByYWRhciB2aXRhbCBzaWducyB3aXRoIHN5bmNocm9uaXNlZCByZWZlcmVuY2Ugc2Vuc29yIHNpZ25hbHM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+SW4gYSBwcmV2aW91cyBwdWJsaWNhdGlvbiB0aGUgZGF0YWJhc2Ugb2Ygb3VyIHBoYXNlIDAgc3R1ZHkgb24gdGhlIGZlYXNpYmlsaXR5IG9mIG5vbi1jb250YWN0IHZpdGFsIHNpZ25zIG1vbml0b3Jpbmcgd2FzIHB1Ymxpc2hlZC4gQmFzZWQgb24gdGhlIGRhdGEgaXQgaGFzIGJlZW4gc2hvd24gdGhhdCBiZXNpZGVzIHB1bHNlIGFuZCByZXNwaXJhdGlvbiwgcmFkYXIgc3lzdGVtcyBhcmUgYWxzbyBjYXBhYmxlIHRvIG1lYXN1cmUgdGhlIGhlYXJ0IHNvdW5kcyBvZiB0aGUgdGVzdCBwZXJzb25zLiBUaGUgaGVhcnQgc291bmQgb2ZmZXJzIGEgc2lnbmlmaWNhbnQgYWR2YW50YWdlIHdoZW4gdHJ5aW5nIHRvIG1lYXN1cmUgdGhlIGhlYXJ0YmVhdCBhcyBwcmVjaXNlbHkgYXMgcG9zc2libGUsIGFzIGl0IGhhcyBhIHZlcnkgY29uY2lzZSBhbmQgc2hhcnAgbW9ycGhvbG9neS4gVGhpcyBwcmVjaXNpb24gaXMsIGUuZy4sIHZlcnkgaW1wb3J0YW50IGZvciBkZXRlcm1pbmluZyB0aGUgcGFyYW1ldGVycyBvZiBoZWFydCByYXRlIHZhcmlhYmlsaXR5LiZsdDticiZndDtGb2xsb3dpbmcgYSBzdWNjZXNzZnVsIHBoYXNlIDAsIGEgY2xpbmljYWwgZXZhbHVhdGlvbiBvZiB0aGUgcmFkYXIgaGFzIGJlZW4gcGxhbm5lZCBhbmQgcGVyZm9ybWVkLiBJbiBwaGFzZSAxLCAzMCBoZWFsdGh5IHN1YmplY3RzIHdlcmUgbWVhc3VyZWQgd2l0aCB0aGUgcmFkYXIgYW5kIGEgc3luY2hyb25pc2VkIHJlZmVyZW5jZSBkZXZpY2UsIHRoZSBzby1jYWxsZWQgVGFzayBGb3JjZSBNb25pdG9yLiBJbiBhZGRpdGlvbiB0byBub24tY29udGFjdCBjb250aW51b3VzIGJsb29kIHByZXNzdXJlLCB0aGUgVGFzayBGb3JjZSBNb25pdG9yIGNhbiBtZWFzdXJlIEVDRywgSUNHIGFuZCBpbXBlZGFuY2UuIEl0IGFsc28gZXZhbHVhdGVzIHRoZSByYXcgc2lnbmFscyBhbmQgZGV0ZXJtaW5lcyBhZGRpdGlvbmFsIHZhbHVlcyBzdWNoIGFzIGhlYXJ0IHJhdGUsIHN0cm9rZSB2b2x1bWUsIGNhcmRpYWMgb3V0cHV0LCB0aG9yYWNpYyBmbHVpZCBjb250ZW50LCB0b3RhbCBwZXJpcGhlcmFsIHJlc2lzdGFuY2UsIGFuZCBtYW55IG1vcmUuJmx0O2JyJmd0O0Jlc2lkZXMgYSByZXN0aW5nIHNjZW5hcmlvLCBzY2VuYXJpb3Mgc3VjaCBhcyB0aGUgVmFsc2FsdmEgbWFuZXV2ZXIsIHRpbHQgdGFibGUgdGVzdCBvciBicmVhdGggaG9sZGluZyB3ZXJlIHBlcmZvcm1lZCB0byBldm9rZSBkaWZmZXJlbnQgdHJpZ2dlcnMgb2YgdGhlIGF1dG9ub21pYyBuZXJ2b3VzIHN5c3RlbS4gVGhlIG1lYXN1cmVtZW50cyB3ZXJlIHBlcmZvcm1lZCBhbmQgbW9uaXRvcmVkIGJ5IG1lZGljYWwgcHJvZmVzc2lvbmFscyBhdCB0aGUgdW5pdmVyc2l0eSBob3NwaXRhbCBFcmxhbmdlbi4gVGhlIHN0dWR5IHdhcyBhcHByb3ZlZCBieSB0aGUgZXRoaWNzIGNvbW1pdHRlZSBvZiB0aGUgRnJpZWRyaWNoLUFsZXhhbmRlci1Vbml2ZXJzaXTDpHQgRXJsYW5nZW4tTsO8cm5iZXJnIChOby4gODVfMTVCKS4gQWxsIHJlc2VhcmNoIHdhcyBwZXJmb3JtZWQgaW4gYWNjb3JkYW5jZSB3aXRoIHJlbGV2YW50IGd1aWRlbGluZXMgYW5kIHJlZ3VsYXRpb25zLiBUaGUgaW5mb3JtZWQgY29uc2VudCB3YXMgb2J0YWluZWQgZnJvbSBhbGwgc3ViamVjdHMgaW4gaHVtYW4gdHJpYWxzLiZsdDticiZndDsmbHQ7YnImZ3Q7Jmx0O2RpdiZndDtEdWUgdG8gc2l6ZSBjb25zdHJhaW5zIHRoZSBkYXRhc2V0IGlzIHNwbGl0IGluIHRocmVlIHppcCBmaWxlcy4gRG93bmxvYWQgdGhlIGZpbGVzIGFuZCB1bnppcCB0aGVtIGluIG9uZSBmb2xkZXIgdXNpbmcgYSB0b29sIGxpa2UgIjd6aXAiIHRvIGdldCB0aGUgd2hvbGUgZGF0YWJhc2UuJmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDsmbHQ7YnImZ3Q7Jmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDtJbXBvcnRhbnQ6Jmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDsmbHQ7YnImZ3Q7Jmx0Oy9kaXYmZ3Q7Jmx0O2RpdiZndDtJbmZvcm1hdGlvbiBvbiBob3cgdG8gdXNlIHRoZSBkYXRhYmFzZSBhbmQgdGhlIG1lYXN1cmVtZW50cyBjYW4gYmUgZm91bmQgaW4gdGhlIGNvcnJlc3BvbmRpbmcgcHVibGljYXRpb246IGh0dHBzOi8vd3d3Lm5hdHVyZS5jb20vYXJ0aWNsZXMvczQxNTk3LTAyMC0wMDYyOS01Jmx0O2JyJmd0OyZsdDsvZGl2Jmd0OzwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Q+Q2FyZGlvbG9neTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHNjaGVtZVVSST0iaHR0cDovL3d3dy5hYnMuZ292LmF1L2F1c3N0YXRzL2Fic0AubnNmLzAvNkJCNDI3QUI5Njk2QzIyNUNBMjU3NDE4MDAwNDQ2M0UiIHN1YmplY3RTY2hlbWU9IkZPUiI+OTAzOTkgQmlvbWVkaWNhbCBFbmdpbmVlcmluZyBub3QgZWxzZXdoZXJlIGNsYXNzaWZpZWQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHA6Ly93d3cuYWJzLmdvdi5hdS9hdXNzdGF0cy9hYnNALm5zZi8wLzZCQjQyN0FCOTY5NkMyMjVDQTI1NzQxODAwMDQ0NjNFIiBzdWJqZWN0U2NoZW1lPSJGT1IiPjkwNjA5IFNpZ25hbCBQcm9jZXNzaW5nPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vd3d3LmFicy5nb3YuYXUvYXVzc3RhdHMvYWJzQC5uc2YvMC82QkI0MjdBQjk2OTZDMjI1Q0EyNTc0MTgwMDA0NDYzRSIgc3ViamVjdFNjaGVtZT0iRk9SIj4xMDA1MDUgTWljcm93YXZlIGFuZCBNaWxsaW1ldHJld2F2ZSBUaGVvcnkgYW5kIFRlY2hub2xvZ3k8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8cHVibGlzaGVyPmZpZ3NoYXJlPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDIwPC9wdWJsaWNhdGlvblllYXI+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IkNyZWF0ZWQiPjIwMjAtMDgtMTE8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCI+MjAyMC0wOS0xNzwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iRGF0YXNldCI+RGF0YXNldDwvcmVzb3VyY2VUeXBlPgogIDxzaXplcz4KICAgIDxzaXplPjYwMTAxMDc0MjggQnl0ZXM8L3NpemU+CiAgPC9zaXplcz4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzSWRlbnRpY2FsVG8iPjEwLjYwODQvbTkuZmlnc2hhcmUuMTIxODY1MTY8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIj5DQyBCWSA0LjA8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGZ1bmRpbmdSZWZlcmVuY2VzPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPkZlZGVyYWwgTWluaXN0cnkgb2YgRWR1Y2F0aW9uIGFuZCBSZXNlYXJjaDwvZnVuZGVyTmFtZT4KICAgICAgPGZ1bmRlcklkZW50aWZpZXIgZnVuZGVySWRlbnRpZmllclR5cGU9IkdSSUQiPmdyaWQuNTU4Ni5lPC9mdW5kZXJJZGVudGlmaWVyPgogICAgICA8YXdhcmROdW1iZXI+MTZTVjc5MzE8L2F3YXJkTnVtYmVyPgogICAgICA8YXdhcmRUaXRsZT5Db2xsYWJvcmF0aXZlIHByb2plY3Q6IE5vbi1jb250YWN0IHZpdGFsLXBhcmFtZXRlciBtb25pdG9yaW5nIGZvciBhIGJldHRlciBxdWFsaXR5IG9mIGxpZmUgZm9yIHBlb3BsZSBpbiBuZWVkIG9mIGNhcmUgLSBHVUFSRElBTiAtLCBzdWJwcm9qZWN0OiBJbm5vdmF0aXZlIG5vbi1jb250YWN0IG1vbml0b3Jpbmcgb2Ygdml0YWwgcGFyYW1ldGVyczwvYXdhcmRUaXRsZT4KICAgIDwvZnVuZGluZ1JlZmVyZW5jZT4KICA8L2Z1bmRpbmdSZWZlcmVuY2VzPgo8L3Jlc291cmNlPgo=",
+      "url": "https://figshare.com/articles/dataset/A_dataset_of_clinically_recorded_radar_vital_signs_with_synchronised_reference_sensor_signals/12186516/2",
+      "contentUrl": [],
+      "metadataVersion": 6,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 1787,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2025-02",
+          "total": 1
+        },
+        {
+          "yearMonth": "2025-02",
+          "total": 1
+        },
+        {
+          "yearMonth": "2025-03",
+          "total": 157
+        },
+        {
+          "yearMonth": "2025-03",
+          "total": 157
+        },
+        {
+          "yearMonth": "2025-04",
+          "total": 142
+        },
+        {
+          "yearMonth": "2025-04",
+          "total": 142
+        },
+        {
+          "yearMonth": "2025-05",
+          "total": 133
+        },
+        {
+          "yearMonth": "2025-06",
+          "total": 116
+        },
+        {
+          "yearMonth": "2025-09",
+          "total": 111
+        },
+        {
+          "yearMonth": "2025-12",
+          "total": 124
+        },
+        {
+          "yearMonth": "2026-01",
+          "total": 100
+        },
+        {
+          "yearMonth": "2026-03",
+          "total": 81
+        },
+        {
+          "yearMonth": "2026-05",
+          "total": 90
+        },
+        {
+          "yearMonth": "2026-06",
+          "total": 69
+        },
+        {
+          "yearMonth": "2026-07",
+          "total": 85
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 96
+        },
+        {
+          "yearMonth": "2026-11",
+          "total": 182
+        }
+      ],
+      "downloadCount": 556,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2025-02",
+          "total": 0
+        },
+        {
+          "yearMonth": "2025-02",
+          "total": 0
+        },
+        {
+          "yearMonth": "2025-03",
+          "total": 48
+        },
+        {
+          "yearMonth": "2025-03",
+          "total": 49
+        },
+        {
+          "yearMonth": "2025-04",
+          "total": 44
+        },
+        {
+          "yearMonth": "2025-04",
+          "total": 44
+        },
+        {
+          "yearMonth": "2025-05",
+          "total": 41
+        },
+        {
+          "yearMonth": "2025-06",
+          "total": 39
+        },
+        {
+          "yearMonth": "2025-09",
+          "total": 29
+        },
+        {
+          "yearMonth": "2025-12",
+          "total": 35
+        },
+        {
+          "yearMonth": "2026-01",
+          "total": 22
+        },
+        {
+          "yearMonth": "2026-03",
+          "total": 33
+        },
+        {
+          "yearMonth": "2026-05",
+          "total": 31
+        },
+        {
+          "yearMonth": "2026-06",
+          "total": 23
+        },
+        {
+          "yearMonth": "2026-07",
+          "total": 35
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 39
+        },
+        {
+          "yearMonth": "2026-11",
+          "total": 44
+        }
+      ],
+      "referenceCount": 0,
+      "citationCount": 2,
+      "citationsOverTime": [
+        {
+          "year": "2025",
+          "total": 1
+        },
+        {
+          "year": "2026",
+          "total": 1
+        }
+      ],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2020-08-11T11:12:33.000Z",
+      "registered": "2020-08-11T11:12:34.000Z",
+      "published": "2020",
+      "updated": "2026-10-22T11:17:58.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "figshare.ars",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "otjm",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.6084/m9.figshare.12186516.v2",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": [
+          {
+            "id": "10.25046/aj080304",
+            "type": "dois"
+          },
+          {
+            "id": "10.64898/2025.12.02.25341506",
+            "type": "dois"
+          }
+        ]
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

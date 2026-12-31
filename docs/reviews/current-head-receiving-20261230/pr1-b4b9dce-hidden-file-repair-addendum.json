@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "review_id": "pr1-b4b9dce-hidden-file-repair-addendum-20261230",
+  "reviewed_at_utc": "2026-12-30T12:31:12.245984+00:00",
+  "repository": "edithatogo/physiology-medallion",
+  "base_revision": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+  "reviewed_state": "Uncommitted receiving candidate identified by exact workflow SHA-256 and unchanged source hashes",
+  "verdict": "accepted_for_receiving_CI_and_new_hosted_execution",
+  "scope": "Independent read-only narrow workflow repair check. No candidate edits, local physiological analysis, cache execution or hosted artifact upload.",
+  "workflow": {
+    "path": ".github/workflows/research.yml",
+    "before_sha256": "8968b28915df9b31f96dec2ff09e92af15097b3ea2e78318e29774f9fc2643f1",
+    "after_sha256": "ab3592a0d36d65d844ccd5d2f9fe315c8468de62b62ffbe22b7fb2210315312c",
+    "observed_change": "Only include-hidden-files:true added to the existing bounded outputs/bidmc upload."
+  },
+  "yaml_semantic_comparison": {
+    "parser": "PyYAML",
+    "version": "6.0.3",
+    "loader": "BaseLoader",
+    "only_expected_property_added": true
+  },
+  "unchanged_current_head_files": [
+    {
+      "path": "src/physiology_medallion/intake.py",
+      "sha256": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d"
+    },
+    {
+      "path": "src/physiology_medallion/pipeline.py",
+      "sha256": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184"
+    },
+    {
+      "path": "tests/test_intake.py",
+      "sha256": "a5e21ae9f3d45ce27e36946755d210595d1580b2ae2b48af928ab35a94f8abd5"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "sha256": "31abe66b1ca95a4cb0c4c8c441153e8641a4935ea4142d672942601e9835b1d0"
+    },
+    {
+      "path": "schemas/recording.schema.json",
+      "sha256": "ca222b2e17b05fb6de027a4a964e2a2e516f84115f8a68cfee91338de6abf879"
+    },
+    {
+      "path": "conductor/readiness.json",
+      "sha256": "8732aa20476a202e78ded941d2824150aa6b76e9a6d3484a5031b57e75009946"
+    },
+    {
+      "path": "conductor/work-packages.json",
+      "sha256": "9f06ffeb2d02175789d849020fd364cdba4981f32775a8efd859d6e7ff87da3d"
+    },
+    {
+      "path": "docs/standards.md",
+      "sha256": "127c7ddd3e5a2317dd3b5c5d332f9f25b29fed79bee795976880ed11c81cf2f7"
+    },
+    {
+      "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/technical-review-v1.json",
+      "sha256": "d910d62abf31cc5e8232e8ca9c889adf4127a4ef6d1926b70143f85464a11360"
+    },
+    {
+      "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/methodological-review-v1.json",
+      "sha256": "cd2f1b251fe7a1b3780629d4f3244859c8b42178722f1b1a9cb2c0c360921f85"
+    },
+    {
+      "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/protocol-source-review-v1.json",
+      "sha256": "d569edebe16516536d932bd07b57027c2996b5aa54122b2c9eb12ced788117fe"
+    },
+    {
+      "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/recovery-record-v1.json",
+      "sha256": "d9fd63d7bbefb39c352076d147c20431a13edebc8be0d6cd6df2d1afb49aa025"
+    },
+    {
+      "path": "conductor/evidence/bidmc-acquisition-recovery-20261230/synthetic-tests.txt",
+      "sha256": "0da2841e805802e03a6773def3e6233d863543399c5d63ac93dc0173708a592e"
+    }
+  ],
+  "historical_current_head_review": {
+    "path": "pr1-current-head-b4b9dce-review.json",
+    "sha256": "86a5396a6bdb3c466f676dee4c7ede147b42f75dee85394bf13ea69f4aaae20b",
+    "modified": false
+  },
+  "finding_update": {
+    "id": "CURRENT-PR1-01",
+    "status": "implementation_remediated_new_artifact_readback_pending",
+    "evidence": "Pinned upload action recognizes this input and defaults it false. The current repair sets it true only for outputs/bidmc; newer analytical admission, instrument-estimated provenance and partial Bronze retention remain byte-identical."
+  },
+  "other_findings": "CURRENT-PR1-02 cache and CURRENT-PR1-03 Retry-After recommendations remain non-blocking follow-up. No new blocker found in this bounded repair.",
+  "unchanged_tests": "The 16 intake and 9 pipeline tests already executed against these exact unchanged files all passed; this addendum does not claim another test run.",
+  "remaining_gates": [
+    "Receiving CI on the final proposed commit",
+    "Download the new original hosted artifact and verify every declared inventory path, size and SHA-256, including frozen/.python-version",
+    "Keep the old 17-of-18 ZIP unchanged and explicitly incomplete for full replay",
+    "Source-specific eligible durable preservation disposition and independent immutable byte readback",
+    "Actual scientific result review remains separate"
+  ],
+  "excluded_changes": "Catalogue integration is separately reviewed; this addendum does not independently re-adjudicate source rights or catalogue rows."
+}

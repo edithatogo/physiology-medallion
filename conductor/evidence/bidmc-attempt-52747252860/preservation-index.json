@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "original_review_receipt": "receipt.json",
+  "retained_files": "All bound diagnostic/control/source snapshots are present unchanged except the original ZIP, held at its immutable external revision below.",
+  "archive": {
+    "path_in_original_review": "bidmc-failed-run-52747252860.zip",
+    "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/056a039f4be2a2c71fc4791e222904b55d057015/receiving/original-failures/bidmc-52747252860-attempt-1/bidmc-failed-run-52747252860.zip",
+    "bytes": 76477,
+    "sha256": "cd8f65e7a8ad590831591616f7714980112dafc2a84fc53c6c81968c99e45b29"
+  },
+  "archive_completeness": "18 of 19 declared members; original missing hidden Python version preserved as failure"
+}

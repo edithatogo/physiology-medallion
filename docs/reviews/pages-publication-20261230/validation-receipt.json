@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "scope": "Local synthetic software publication-boundary and public metadata build checks; no physiological analysis or deployment.",
+  "recorded_at_utc": "2026-12-30T13:07:35.698579+00:00",
+  "base_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "python_version": "3.12.16",
+  "pyyaml_version": "6.0.3",
+  "new_dependency_installations": false,
+  "candidate_file_sha256": {
+    ".github/workflows/pages.yml": "e0a7250abdf852360cb4163fb750d12912bac9046a02eacb0da4193ce1dd2df9",
+    "docs/publication.md": "fa70a0b5e2cd5c2a0ad590c859a20f9ab87521cf48c1c934f941a2595da9e729"
+  },
+  "validation_program_sha256": "71c6fa36dea6d0f80d12b32a44d6e7d42f08dddec5cbae3892b29b3f1595daf9",
+  "checks": [
+    {
+      "name": "synthetic-publication-boundary",
+      "started_at_utc": "2026-12-30T13:07:35.331626+00:00",
+      "finished_at_utc": "2026-12-30T13:07:35.522088+00:00",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/ac2afa90f0c3/pages-validation-20261230/validate_publication.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS: YAML structure, shell syntax, exact official action pins, permissions, same-run dependency, metadata-only command and trusted-main deployment gate.\n",
+      "stderr": "test_altered_readiness_copy_is_rejected (__main__.PublicationChecks.test_altered_readiness_copy_is_rejected) ... ok\ntest_event_revision_mismatch_is_rejected (__main__.PublicationChecks.test_event_revision_mismatch_is_rejected) ... ok\ntest_extra_synthetic_participant_payload_is_rejected (__main__.PublicationChecks.test_extra_synthetic_participant_payload_is_rejected) ... ok\ntest_result_input_is_rejected_even_without_extra_output (__main__.PublicationChecks.test_result_input_is_rejected_even_without_extra_output) ... ok\ntest_symbolic_link_cannot_substitute_a_generated_file (__main__.PublicationChecks.test_symbolic_link_cannot_substitute_a_generated_file) ... ok\ntest_valid_metadata_keeps_failed_states_and_separate_merge_head_lineage (__main__.PublicationChecks.test_valid_metadata_keeps_failed_states_and_separate_merge_head_lineage) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.030s\n\nOK\n"
+    },
+    {
+      "name": "existing-presentation-contract",
+      "started_at_utc": "2026-12-30T13:07:35.522118+00:00",
+      "finished_at_utc": "2026-12-30T13:07:35.606389+00:00",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_site.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_summary_availability_is_displayed_and_missing_result_is_explicit (test_site.SiteTests.test_summary_availability_is_displayed_and_missing_result_is_explicit) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+    },
+    {
+      "name": "canonical-catalogue-metadata",
+      "started_at_utc": "2026-12-30T13:07:35.606414+00:00",
+      "finished_at_utc": "2026-12-30T13:07:35.641559+00:00",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/validate_catalogue.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"validation\": \"passed\",\n  \"sources\": 42,\n  \"scientific_qualification\": \"not_assessed_by_catalogue_validation\",\n  \"errors\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "canonical-metadata-preview",
+      "started_at_utc": "2026-12-30T13:07:35.641584+00:00",
+      "finished_at_utc": "2026-12-30T13:07:35.689282+00:00",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/build_site.py",
+        "--output",
+        "/workspace/scratch/ac2afa90f0c3/pages-validation-20261230/canonical-preview"
+      ],
+      "returncode": 0,
+      "stdout": "{\"site\": \"/workspace/scratch/ac2afa90f0c3/pages-validation-20261230/canonical-preview\", \"sources\": 42, \"result_supplied\": false}\n",
+      "stderr": ""
+    },
+    {
+      "name": "diff-whitespace",
+      "started_at_utc": "2026-12-30T13:07:35.689306+00:00",
+      "finished_at_utc": "2026-12-30T13:07:35.692654+00:00",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "synthetic_boundary_tests": 6,
+  "existing_presentation_tests": 1,
+  "canonical_preview": {
+    "files": {
+      "build-manifest.json": "d2b972d614977dd6a71d5a28cae3f9d0407e60a5bb2bf1d0ec1b39aeb40ce932",
+      "index.html": "7353c17b3f4e8d951fc7c03b1ce46e809590bfa9d16bf6691d34042e747617fd",
+      "readiness.json": "8732aa20476a202e78ded941d2824150aa6b76e9a6d3484a5031b57e75009946",
+      "sources.json": "38c6f96e9cdaa4818611fbbce7922dd12846f77101749fb317281b323afc76dd"
+    },
+    "result_supplied": false,
+    "canonical_metadata_exact_byte_match": true
+  },
+  "initial_development_failure": {
+    "kind": "YAML scalar quoting",
+    "detail": "An initially unquoted pip command contained a colon followed by whitespace. The first parser check failed before any step executed. The command was quoted and the frozen candidate passed all checks."
+  },
+  "hosted_ci": "not_executed_for_candidate",
+  "deployment": "not_attempted",
+  "pages_configuration": "unchanged",
+  "scientific_qualification": "not_assessed"
+}

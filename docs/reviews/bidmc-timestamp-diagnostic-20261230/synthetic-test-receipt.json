@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "scope": "Synthetic timestamp/cache/receipt fixtures only; no local source acquisition or physiological analysis",
+  "started_at_utc": "2026-12-30T13:26:41.301881+00:00",
+  "elapsed_seconds": 3.0261394119988836,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_bidmc_timestamp_diagnostic.py",
+    "-v"
+  ],
+  "cwd": "/workspace/scratch/ac2afa90f0c3/physiology-zip-candidate",
+  "environment_overrides": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "src"
+  },
+  "exit_code": 0,
+  "base_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "candidate_files": {
+    ".github/workflows/bidmc-timestamp-diagnostic.yml": {
+      "sha256": "9190500690b5d0cf51b8ae9ac41ae4dd1cb55df8a8daaa7e453691b6ecfb0594",
+      "bytes": 2919
+    },
+    "experiments/bidmc-rates-v1/timestamp-diagnostic-v1.json": {
+      "sha256": "7a7ff6216add2cfba449bbb91841df4e57e9868637fdc9417a5a5f0b5c97bd8b",
+      "bytes": 7865
+    },
+    "scripts/bidmc_timestamp_diagnostic.py": {
+      "sha256": "bf89fc97211c888b4048be66ea401e975d97bc7ffa87fd73a4b3643272cc2cd8",
+      "bytes": 25141
+    },
+    "tests/test_bidmc_timestamp_diagnostic.py": {
+      "sha256": "264dfa5de29f977614a9ed9dc259cc57d1a30ad85658e09b94ff39ac03a4ca4a",
+      "bytes": 18419
+    }
+  },
+  "logs": {
+    "synthetic-tests.stdout.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "synthetic-tests.stderr.txt": {
+      "sha256": "1d0e662e6d3f68c3d3d17f3d81102de85fc6b90c43aeb0b7a819f208ed2978ba",
+      "bytes": 3734
+    }
+  },
+  "prior_candidate_test_observation": {
+    "session_id": 89474,
+    "exit_code": 1,
+    "tests": 20,
+    "failures": 2,
+    "errors": 5,
+    "cause": "adjacency classification accidentally shadowed waveform/numerics kind; corrected before final validation",
+    "original_output_location": "tool transcript, not a reconstructed test log"
+  }
+}

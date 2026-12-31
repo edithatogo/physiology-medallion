@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "source_base": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "scope": "Synthetic software fixtures, canonical metadata contracts and generated metadata-only view. No physiological analysis.",
+  "checks": [
+    {
+      "command": [
+        "/workspace/scratch/443a9b23757f/physiology-medallion/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started_at": "2026-12-30T13:00:20.751676+00:00",
+      "finished_at": "2026-12-30T13:00:23.474613+00:00",
+      "exit_code": 0,
+      "output": "docs/reviews/receiving-integration-20261230/check-1-original-output.txt",
+      "bytes": 19363,
+      "sha256": "5204228de14995726b22ec4263773334370014f90b22573b26649ce4b6442fb3"
+    },
+    {
+      "command": [
+        "/workspace/scratch/443a9b23757f/physiology-medallion/.venv/bin/python",
+        "conductor/verify_infrastructure.py"
+      ],
+      "started_at": "2026-12-30T13:00:23.474951+00:00",
+      "finished_at": "2026-12-30T13:00:23.610620+00:00",
+      "exit_code": 0,
+      "output": "docs/reviews/receiving-integration-20261230/check-2-original-output.txt",
+      "bytes": 654,
+      "sha256": "98615b4a63346f1320212eb154a04f6c75918e40418d5adf1a0134d62f76f7e1"
+    },
+    {
+      "command": [
+        "/workspace/scratch/443a9b23757f/physiology-medallion/.venv/bin/python",
+        "scripts/validate_catalogue.py"
+      ],
+      "started_at": "2026-12-30T13:00:23.610757+00:00",
+      "finished_at": "2026-12-30T13:00:23.643989+00:00",
+      "exit_code": 0,
+      "output": "docs/reviews/receiving-integration-20261230/check-3-original-output.txt",
+      "bytes": 132,
+      "sha256": "b05ea4eff356d593c9ffbe547bd1013e3b1d89edcf800af399e23ad39fdcba3f"
+    },
+    {
+      "command": [
+        "/workspace/scratch/443a9b23757f/physiology-medallion/.venv/bin/python",
+        "scripts/build_site.py",
+        "--output",
+        ".git/receiving-site-preview"
+      ],
+      "started_at": "2026-12-30T13:00:23.644103+00:00",
+      "finished_at": "2026-12-30T13:00:23.683328+00:00",
+      "exit_code": 0,
+      "output": "docs/reviews/receiving-integration-20261230/check-4-original-output.txt",
+      "bytes": 81,
+      "sha256": "e7d8cfef22b9ba38fe0ce84511ce1b10a6638b56f4eade595d0af008b0c341e9"
+    }
+  ],
+  "all_passed": true
+}

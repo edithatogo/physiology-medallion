@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from conductor/pipeline.json sha256:c7796862751ecea338323adb5552a630df3b9009df30f7ca57ce9445882ad1f0; descriptive, not executed. -->
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="urn:research-evidence:pipeline:v1">
+  <bpmn:process id="Process_1" isExecutable="false">
+    <bpmn:startEvent id="Start" name="Start" />
+    <bpmn:task id="Admission" name="Verify source edition rights and participant identity" />
+    <bpmn:task id="Bronze" name="Verify immutable Bronze source bytes" />
+    <bpmn:task id="Silver" name="Parse typed channels clocks and QC" />
+    <bpmn:task id="Gold" name="Execute frozen HR and RR benchmark in Actions" />
+    <bpmn:task id="Evidence" name="Retain results limits and original attempt receipt" />
+    <bpmn:task id="Review" name="Independent review and ordinary receiving checks" />
+    <bpmn:task id="Preservation" name="Verify permitted durable objects or record hold" />
+    <bpmn:task id="Readiness" name="Reconcile observed readiness and generated views" />
+    <bpmn:endEvent id="Finish" name="Finish" />
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="Start" targetRef="Admission" />
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="Admission" targetRef="Bronze" />
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="Bronze" targetRef="Silver" />
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="Silver" targetRef="Gold" />
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="Gold" targetRef="Evidence" />
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="Evidence" targetRef="Review" />
+    <bpmn:sequenceFlow id="Flow_7" sourceRef="Evidence" targetRef="Preservation" />
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="Review" targetRef="Readiness" />
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="Preservation" targetRef="Readiness" />
+    <bpmn:sequenceFlow id="Flow_10" sourceRef="Readiness" targetRef="Finish" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="Shape_Start" bpmnElement="Start">
+        <dc:Bounds x="360" y="20" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Admission" bpmnElement="Admission">
+        <dc:Bounds x="250" y="95" width="260" height="65" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Bronze" bpmnElement="Bronze">
+        <dc:Bounds x="250" y="200" width="260" height="65" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Silver" bpmnElement="Silver">
+        <dc:Bounds x="250" y="305" width="260" height="65" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Gold" bpmnElement="Gold">
+        <dc:Bounds x="250" y="410" width="260" height="65" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Evidence" bpmnElement="Evidence">
+        <dc:Bounds x="250" y="515" width="260" height="65" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Review" bpmnElement="Review">
+        <dc:Bounds x="80" y="630" width="260" height="65" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Preservation" bpmnElement="Preservation">
+        <dc:Bounds x="420" y="630" width="260" height="65" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Readiness" bpmnElement="Readiness">
+        <dc:Bounds x="250" y="750" width="260" height="65" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Finish" bpmnElement="Finish">
+        <dc:Bounds x="360" y="855" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Edge_Flow_1" bpmnElement="Flow_1">
+        <di:waypoint x="378" y="56" />
+        <di:waypoint x="380" y="95" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_2" bpmnElement="Flow_2">
+        <di:waypoint x="380" y="160" />
+        <di:waypoint x="380" y="200" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_3" bpmnElement="Flow_3">
+        <di:waypoint x="380" y="265" />
+        <di:waypoint x="380" y="305" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_4" bpmnElement="Flow_4">
+        <di:waypoint x="380" y="370" />
+        <di:waypoint x="380" y="410" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_5" bpmnElement="Flow_5">
+        <di:waypoint x="380" y="475" />
+        <di:waypoint x="380" y="515" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_6" bpmnElement="Flow_6">
+        <di:waypoint x="380" y="580" />
+        <di:waypoint x="210" y="630" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_7" bpmnElement="Flow_7">
+        <di:waypoint x="380" y="580" />
+        <di:waypoint x="550" y="630" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_8" bpmnElement="Flow_8">
+        <di:waypoint x="210" y="695" />
+        <di:waypoint x="380" y="750" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_9" bpmnElement="Flow_9">
+        <di:waypoint x="550" y="695" />
+        <di:waypoint x="380" y="750" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_10" bpmnElement="Flow_10">
+        <di:waypoint x="380" y="815" />
+        <di:waypoint x="378" y="855" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

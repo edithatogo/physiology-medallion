@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "purpose": "Preserve original review bytes and resolve its historical local filename references",
+  "mappings": [
+    {
+      "original_reference": "datacite-diagnostic-52746644607-hf-readback.json",
+      "repository_path": "discovery/assurance/datacite-diagnostic-52746644607/hf-readback.json",
+      "bytes": 2072,
+      "sha256": "4e8fc674c40a6251b6d28d269e2f8ff122db790c25a8ca2868222cb6589edb5f"
+    },
+    {
+      "original_reference": "datacite-diagnostic-52746644607-remote-metadata.json",
+      "repository_path": "discovery/assurance/datacite-diagnostic-52746644607/remote-metadata.json",
+      "bytes": 5195,
+      "sha256": "a95b045ef760bc252b10010dbad32d6ca33d73d99ba6fc93b6dfce357bf5c07d"
+    }
+  ]
+}

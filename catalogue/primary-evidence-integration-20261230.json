@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "activity": "Canonical source metadata integration; no acquisition or physiological analysis",
+  "source_base_commit": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "baseline_catalogue_sha256": "d0bca918ed53622c52edd8605927f96ff5490a224e83c2684bed87aa9bf67e2d",
+  "baseline_sources_canonical_sha256": "902ce14b0a30fd460535d653feea9cfc0ea812f202f1ff34a2dd7d758012e525",
+  "primary_evidence_revision": "0fe2920526b72c99313f50d81e1d3d11ce665999",
+  "primary_evidence_path": "discovery/primary-evidence/additional-sources.json",
+  "primary_evidence_sha256": "2497bb1773f81ae1e3e014436e5bf130765c093da5bcd62eea7eb9f2c8b3b807",
+  "canonical_catalogue_path": "catalogue/sources.json",
+  "canonical_catalogue_sha256": "38c6f96e9cdaa4818611fbbce7922dd12846f77101749fb317281b323afc76dd",
+  "counts": {
+    "previous_entries": 30,
+    "candidate_additions": 12,
+    "cross_set_identity_collisions": 0,
+    "new_entries": 12,
+    "final_entries": 42,
+    "dataset_descriptions": 39,
+    "publication_only_studies": 3,
+    "explicitly_synthetic_additions": 1
+  },
+  "added_ids": [
+    "physionet-cebsdb",
+    "physionet-picsdb",
+    "physionet-psg-ipa",
+    "physionet-peep-occlusion",
+    "pure-rppg",
+    "ibvp-rgb-thermal",
+    "scamps-synthetic",
+    "smart-mattress-cover",
+    "mobivital-uwb",
+    "intel-wifi-csi-presence",
+    "bcg-breathhold-mendeley",
+    "bed-bcg-carlson"
+  ],
+  "identity_reconciliation": {
+    "methods": [
+      "Exact source ID",
+      "HTTPS canonical URL with lower-case host, decoded path and trailing slash removed",
+      "Case-normalized explicit identifiers; shared publication/version identifiers trigger review, not automatic dataset merging"
+    ],
+    "cross_set_collisions": [],
+    "prior_alias_reconciliations_preserved": [
+      {
+        "alias": "publication-smetana-2025-acoustics",
+        "canonical_id": "paediatric_stereo_psg",
+        "basis": "same primary publication; do not count twice"
+      },
+      {
+        "alias": "publication-cramer-2026-icu",
+        "canonical_id": "icu_video_validation",
+        "basis": "same primary publication; do not count twice"
+      }
+    ],
+    "limits": [
+      "No fuzzy-title deduplication or inferred participant linkage.",
+      "Distinct datasets may have overlapping participants; cohort independence is not established.",
+      "Counts describe catalogue entries and resource descriptions, not acquired datasets or unique cohorts."
+    ]
+  },
+  "transformations": [
+    "Preserved every existing source record unchanged.",
+    "Retained original source-specific rights, released-object descriptions, measurement semantics and all admission dispositions.",
+    "Relabelled eligible_research_tasks as candidate_research_tasks with an explicit unadmitted task-eligibility note.",
+    "Qualified pairing claims as source-described and unverified against acquired recordings; kept SCAMPS explicitly synthetic.",
+    "Qualified preserved metadata paths to the repository root and added immutable source revision URLs; reused evidence rather than copying it."
+  ],
+  "preserved_metadata_bindings": [
+    {
+      "path": "discovery/primary-evidence/cebsdb-README.txt",
+      "sha256": "074b0845543842d59126f19a1584bf1c1b8db03973a21089a31195e0c4c7a717"
+    },
+    {
+      "path": "discovery/primary-evidence/cebsdb-RECORDS.txt",
+      "sha256": "93b2a11eb738403f295fe4d47de84c22437446f80d2150ec730e7187ca5762c7"
+    },
+    {
+      "path": "discovery/primary-evidence/picsdb-RECORDS",
+      "sha256": "8904842b9b16130b2fe44cb21f81568954ef7286d2236cc4dd816a5b0f57171a"
+    },
+    {
+      "path": "discovery/primary-evidence/psg-ipa-RECORDS",
+      "sha256": "4957da17f9c2dd4a160d6f199ce8dc84128e5184e93811c494c20f56b4348d2a"
+    },
+    {
+      "path": "discovery/primary-evidence/psg-ipa-LICENSE.txt",
+      "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2"
+    },
+    {
+      "path": "discovery/primary-evidence/scamps-LICENSE.txt",
+      "sha256": "4ca5e434d1faf7e964b14e4a2508ae33ef5447ecd84a9a9f6e25767a64498595"
+    },
+    {
+      "path": "discovery/primary-evidence/smcs-zenodo-metadata.json",
+      "sha256": "48d8543bb604bd9cad072c810768dcf399febe57e3107434a6519618eb9c9709"
+    },
+    {
+      "path": "discovery/primary-evidence/smcs-datacite-metadata.json",
+      "sha256": "7a5e704cb6e1aeef934b1849af354361139ff77dc7060af22468b9836e09ca5c"
+    },
+    {
+      "path": "discovery/primary-evidence/mobivital-zenodo-metadata.json",
+      "sha256": "ec90ab57917352521ff72e07fa41b1061edbf6cc1ba70b1984d68c9d5cb12448"
+    },
+    {
+      "path": "discovery/primary-evidence/mobivital-datacite-metadata.json",
+      "sha256": "9012ade06625add7398ff06fceb37d2ef002b4f736db97c975990eec93c6d512"
+    },
+    {
+      "path": "discovery/primary-evidence/wifi-csi-zenodo-metadata.json",
+      "sha256": "bf196d95dd66aeca41705aeb64ebe30e9f3e6c0ec4ae4254c843dec7c48fec01"
+    }
+  ],
+  "admission_counts_for_additions": {
+    "metadata_admitted": 12,
+    "acquisition_conditionally_eligible": 8,
+    "acquisition_blocked": 4,
+    "analysis_admitted": 0,
+    "publication_admitted": 0
+  },
+  "receiving_dependency": "Primary evidence is referenced at its immutable revision; receiving PR2 places the same evidence paths in the integrated repository. No evidence files are duplicated in this patch.",
+  "readiness_authority": "conductor/readiness.json remains unchanged and authoritative. This file records a metadata transformation only.",
+  "material_gaps": [
+    "Exact waveform/video object acquisition and checksums remain unverified for these additions.",
+    "All analytical/publication gates for additions remain unadmitted.",
+    "PURE, iBVP, SCAMPS and the Carlson BCG source retain acquisition blocks for their documented terms/access review.",
+    "Intel Wi-Fi CSI has no verified independent physiological reference; it is not rate-accuracy supervision.",
+    "PICS is a selected room-air preterm cohort; it does not establish broad neonatal or contactless clinical validity.",
+    "Source-described simultaneous channels do not establish clock uncertainty, reference independence or usable task pairing.",
+    "The base catalogue acquisition counters remain a historical discovery snapshot; later acquired objects and execution outcomes are governed by original receipts and readiness, not this extension."
+  ],
+  "physical_source_objects_acquired": 0,
+  "physiological_analysis_executed": false,
+  "scientific_qualification_granted": false
+}

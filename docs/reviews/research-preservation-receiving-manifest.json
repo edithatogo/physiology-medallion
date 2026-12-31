@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "bundle_id": "research-archive-receiver-receiving-be9eec1",
+  "prepared_at_utc": "2026-12-30T12:50:41.754038+00:00",
+  "receiving_base_commit": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "observed_receiving_worktree_clean": true,
+  "candidate_base_commit": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+  "reviewed_candidate_patch_sha256": "73a9f279bfa9b707833960f3c9d5c8dad74f6521c503a7706a6b793c44f57909",
+  "independent_review_sha256": "beaad5a365b4a97662e513fe1e66276693378f9d46bea19e1edf82241da7e9a7",
+  "scope": "Five reviewed implementation/documentation files plus six original independent review/test evidence files. No physiological payloads, numerical changes, source admission changes, publishing or integration performed.",
+  "file_count": 11,
+  "files": [
+    {
+      "repository_path": ".github/workflows/preserve-research.yml",
+      "bundle_path": "payload/.github/workflows/preserve-research.yml",
+      "role": "reviewed_candidate",
+      "bytes": 3846,
+      "sha256": "a0dc0908fbc6b2d9a555aae575cda4aaadf09f8b690acfc89cc8ef4424ab79bb",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "docs/reviews/research-preservation-validation.json",
+      "bundle_path": "payload/docs/reviews/research-preservation-validation.json",
+      "role": "reviewed_candidate",
+      "bytes": 4502,
+      "sha256": "00c89bd42117d2e6d5aa0fc67219831cbc25e90b63cd7bc4278cf5861480e873",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "docs/reviews/research-preservation.md",
+      "bundle_path": "payload/docs/reviews/research-preservation.md",
+      "role": "reviewed_candidate",
+      "bytes": 6361,
+      "sha256": "9a685b13eb184ced8c3daf5d72154175f005b23f9f77e5898609b11269a0c536",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "scripts/research_preservation.py",
+      "bundle_path": "payload/scripts/research_preservation.py",
+      "role": "reviewed_candidate",
+      "bytes": 23820,
+      "sha256": "880bfdb1509fbb27ec82a1c6651c6bf09d56672a03578d6a54d4489bda62e6c5",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "tests/test_research_preservation.py",
+      "bundle_path": "payload/tests/test_research_preservation.py",
+      "role": "reviewed_candidate",
+      "bytes": 17176,
+      "sha256": "baf9d2ec8763a19274f06067f7f9702c917fbe431af68dd9f4ab1b899dde3b57",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "docs/reviews/research-preservation-independent-review.json",
+      "bundle_path": "payload/docs/reviews/research-preservation-independent-review.json",
+      "role": "original_independent_review_evidence",
+      "bytes": 8299,
+      "sha256": "beaad5a365b4a97662e513fe1e66276693378f9d46bea19e1edf82241da7e9a7",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "docs/reviews/research-preservation-independent-test-execution.json",
+      "bundle_path": "payload/docs/reviews/research-preservation-independent-test-execution.json",
+      "role": "original_independent_review_evidence",
+      "bytes": 1766,
+      "sha256": "303cd5b513c54cdf73182e36e2d92493cf25261454e30c2c73ba593437c63811",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "docs/reviews/research-preservation-independent-synthetic-output.txt",
+      "bundle_path": "payload/docs/reviews/research-preservation-independent-synthetic-output.txt",
+      "role": "original_independent_review_evidence",
+      "bytes": 2571,
+      "sha256": "38c682343f7f986aff62cef390b47ca94909ccee13cf1ca0448880001f938d09",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "docs/reviews/research-preservation-independent-cli-probes.py",
+      "bundle_path": "payload/docs/reviews/research-preservation-independent-cli-probes.py",
+      "role": "original_independent_review_evidence",
+      "bytes": 4634,
+      "sha256": "b492c0891d8cd018801d5748877ee746b8ce104c5fe367f86086b778b50a8409",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "docs/reviews/research-preservation-independent-cli-execution.json",
+      "bundle_path": "payload/docs/reviews/research-preservation-independent-cli-execution.json",
+      "role": "original_independent_review_evidence",
+      "bytes": 1042,
+      "sha256": "6c3e50ca9365603eea08745900b2461716f4fb044ed6ff35581101c336ec6a9a",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    },
+    {
+      "repository_path": "docs/reviews/research-preservation-independent-cli-output.txt",
+      "bundle_path": "payload/docs/reviews/research-preservation-independent-cli-output.txt",
+      "role": "original_independent_review_evidence",
+      "bytes": 450,
+      "sha256": "9f0e2e57b41a21af008d32f324287196e89817e5558ec7c460df9c09d1b60c0d",
+      "operation": "create",
+      "expected_existing_state": "absent"
+    }
+  ],
+  "readiness_proposal": {
+    "path": "readiness-update-proposal.json",
+    "sha256": "20e8ee2f55e7d7dffcb95ab48d096e07576a595e21da065c82a8557cbcdd3161",
+    "patch_path": "readiness-update.patch",
+    "patch_sha256": "0936a135d98c5d378fbe1ababa1f6996b474d41ab8a7ed443163bfc4f256b0ab",
+    "expected_current_readiness_sha256": "8732aa20476a202e78ded941d2824150aa6b76e9a6d3484a5031b57e75009946",
+    "applied": false
+  },
+  "compatibility_checks": {
+    "original_five_file_patch_applies_cleanly": true,
+    "new_target_paths_absent": true,
+    "two_source_manifest_hashes_unchanged_from_review": true,
+    "current_catalogue_publication_dispositions": [
+      {
+        "source_id": "physionet-bidmc",
+        "publication_status": "not_admitted"
+      },
+      {
+        "source_id": "vitalsense_120ghz",
+        "publication_status": "not_admitted"
+      }
+    ],
+    "catalogue_sha256": "38c6f96e9cdaa4818611fbbce7922dd12846f77101749fb317281b323afc76dd",
+    "work_packages_sha256": "9f06ffeb2d02175789d849020fd364cdba4981f32775a8efd859d6e7ff87da3d",
+    "pipeline_sha256": "c7796862751ecea338323adb5552a630df3b9009df30f7ca57ce9445882ad1f0"
+  },
+  "historical_probe_source_note": "The independent CLI probe source is preserved verbatim as historical evidence. It originally ran from a review directory adjacent to the physiology-preservation checkout. It is not a repository CI entry point; the implemented CI fixture is tests/test_research_preservation.py.",
+  "integration_preconditions": [
+    "Root rechecks the fresh remote head and receiving working tree before applying",
+    "Require listed target paths absent, or exact identical bytes if already received; do not overwrite divergent files",
+    "Copy only listed payload files with exact hashes",
+    "Apply the optional additive readiness patch only against its expected digest; otherwise reconcile the same component manually with current authority",
+    "Observe receiving CI and ordinary protected integration separately; preserve publication and scientific holds"
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:physiology-medallion:recording:1",
+  "title": "Physiological recording metadata v1",
+  "description": "Metadata beside native waveform arrays or Silver tables; values are not inline. Cross-field identifier equality and participant grouping require adapter QC.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dataset_id",
+    "source_version",
+    "source_role",
+    "participant_id",
+    "group_id",
+    "group_basis",
+    "session_id",
+    "recording_id",
+    "population",
+    "sensors",
+    "clocks",
+    "channels",
+    "pairing",
+    "rights_ref",
+    "input_objects",
+    "transformations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "dataset_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*:[A-Za-z0-9._:-]+$"
+    },
+    "source_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_role": {
+      "enum": [
+        "clinical_reference_only",
+        "healthy_reference_only",
+        "contactless_only",
+        "paired_contactless_reference",
+        "synthetic"
+      ]
+    },
+    "participant_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*(?::[A-Za-z0-9._-]+){2,}$"
+    },
+    "group_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*(?::[A-Za-z0-9._-]+){2,}$"
+    },
+    "group_basis": {
+      "enum": [
+        "documented_source_subject",
+        "documented_participant_linkage",
+        "record_only_identity_unresolved",
+        "synthetic_identity"
+      ]
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "recording_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "population": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cohort",
+        "clinical_context",
+        "age_scope"
+      ],
+      "properties": {
+        "cohort": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clinical_context": {
+          "type": "string",
+          "minLength": 1
+        },
+        "age_scope": {
+          "enum": [
+            "adult",
+            "paediatric",
+            "neonatal",
+            "mixed",
+            "unknown",
+            "synthetic"
+          ]
+        }
+      }
+    },
+    "sensors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/sensor"
+      }
+    },
+    "clocks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/clock"
+      }
+    },
+    "channels": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/channel"
+      }
+    },
+    "pairing": {
+      "$ref": "#/definitions/pairing"
+    },
+    "rights_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_objects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/source_object"
+      }
+    },
+    "transformations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/transformation"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "definitions": {
+    "source_object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "representation"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "representation": {
+          "enum": [
+            "source_native",
+            "author_processed",
+            "source_documentation",
+            "derived",
+            "synthetic"
+          ]
+        },
+        "source_url": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "sensor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "modality",
+        "instrument",
+        "purpose"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "modality": {
+          "enum": [
+            "electrical_contact",
+            "optical_contact",
+            "radar",
+            "optical_remote",
+            "depth",
+            "thermal",
+            "acoustic",
+            "mechanical",
+            "clinical_numeric",
+            "synthetic",
+            "unknown"
+          ]
+        },
+        "instrument": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "purpose": {
+          "enum": [
+            "measurement",
+            "reference",
+            "annotation",
+            "simulation"
+          ]
+        }
+      }
+    },
+    "clock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "time_origin",
+        "original_unit",
+        "timing_uncertainty_seconds",
+        "uncertainty_disposition",
+        "alignment_status",
+        "applied_offset_seconds",
+        "missing_intervals"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "time_origin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timing_uncertainty_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "uncertainty_disposition": {
+          "enum": [
+            "documented",
+            "estimated",
+            "unknown"
+          ]
+        },
+        "alignment_status": {
+          "enum": [
+            "source_timebase_preserved",
+            "source_documented_synchronous",
+            "correction_applied",
+            "unknown"
+          ]
+        },
+        "applied_offset_seconds": {
+          "type": "number"
+        },
+        "drift_ppm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "missing_intervals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "start_seconds",
+              "end_seconds",
+              "reason"
+            ],
+            "properties": {
+              "start_seconds": {
+                "type": "number"
+              },
+              "end_seconds": {
+                "type": "number"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "uncertainty_disposition": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "timing_uncertainty_seconds": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "timing_uncertainty_seconds": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "channel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sensor_id",
+        "clock_id",
+        "measurement_semantics",
+        "unit",
+        "nominal_sample_rate_hz",
+        "value_origin",
+        "source_columns",
+        "source_object_sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "sensor_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "clock_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "measurement_semantics": {
+          "enum": [
+            "electrical_cardiac_activity",
+            "peripheral_pulsatile_blood_flow",
+            "contact_photoplethysmogram",
+            "respiratory_impedance_effort_surrogate",
+            "airflow",
+            "displacement",
+            "tidal_volume",
+            "gas_exchange",
+            "heart_rate",
+            "pulse_rate",
+            "respiratory_rate",
+            "oxygen_saturation",
+            "blood_pressure",
+            "breath_event",
+            "other"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nominal_sample_rate_hz": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "value_origin": {
+          "enum": [
+            "observed",
+            "deterministically_derived",
+            "manually_annotated",
+            "model_estimated",
+            "instrument_estimated",
+            "simulated",
+            "unknown"
+          ]
+        },
+        "source_columns": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source_object_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "quality_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "pairing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "channel_ids",
+        "evidence_ref",
+        "timing_limitations"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "simultaneous_paired",
+            "partially_overlapping",
+            "same_participant_non_simultaneous",
+            "unpaired",
+            "synthetic",
+            "unknown"
+          ]
+        },
+        "channel_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256
+          }
+        },
+        "pair_group_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timing_limitations": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "transformation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "implementation_ref",
+        "input_sha256",
+        "output_sha256",
+        "parameters_ref"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "implementation_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_sha256": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "output_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "parameters_ref": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "source_role": {
+            "const": "synthetic"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "group_basis": {
+            "const": "synthetic_identity"
+          },
+          "population": {
+            "properties": {
+              "age_scope": {
+                "const": "synthetic"
+              }
+            }
+          },
+          "channels": {
+            "items": {
+              "properties": {
+                "value_origin": {
+                  "const": "simulated"
+                }
+              }
+            }
+          },
+          "pairing": {
+            "properties": {
+              "kind": {
+                "const": "synthetic"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "group_basis": {
+            "const": "record_only_identity_unresolved"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "limitations"
+        ],
+        "properties": {
+          "limitations": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

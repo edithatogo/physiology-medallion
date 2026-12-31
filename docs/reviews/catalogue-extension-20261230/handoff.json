@@ -1,0 +1,105 @@
+{
+  "activity": "Frozen canonical catalogue extension; no source acquisition or physiological analysis",
+  "frozen_at_utc": "2026-12-30T12:15:05.302601Z",
+  "source_assessment_date": "2026-12-30",
+  "base_commit": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "primary_evidence_revision": "0fe2920526b72c99313f50d81e1d3d11ce665999",
+  "candidate_form": "Uncommitted isolated-checkout patch; no remote refs changed",
+  "patch": "catalogue-extension.patch",
+  "patch_sha256": "bf166f4275f3da7b78fbd74d3c79e8f20dd6235304e3c9c2b9b71907ed4510fe",
+  "changed_files": [
+    {
+      "path": "catalogue/primary-evidence-integration-20261230.json",
+      "sha256": "fb24d24875b61d28a7df488d4f9e5e19add17554c68e3bfcf9241d650b3fb909",
+      "bytes": 6482
+    },
+    {
+      "path": "catalogue/sources.json",
+      "sha256": "38c6f96e9cdaa4818611fbbce7922dd12846f77101749fb317281b323afc76dd",
+      "bytes": 228855
+    },
+    {
+      "path": "tests/test_catalogue.py",
+      "sha256": "d9fc0e3ee0a5d16539a06944af848390ee293b0e5feea03eba8c585916026c74",
+      "bytes": 3146
+    }
+  ],
+  "counts": {
+    "previous_entries": 30,
+    "candidate_additions": 12,
+    "cross_set_identity_collisions": 0,
+    "new_entries": 12,
+    "final_entries": 42,
+    "dataset_descriptions": 39,
+    "publication_only_studies": 3,
+    "explicitly_synthetic_additions": 1
+  },
+  "validation_receipt": "validation-receipt.json",
+  "validation_receipt_sha256": "41d38f9862ca327e1e70e0205a26ff7c2130b2743f4e0cd2e848e0e336d84778",
+  "validation_summary": "Existing catalogue validator passed; 3 synthetic catalogue admission tests and 1 existing presentation test passed; metadata-only dashboard generated with all 42 entries and no supplied benchmark results; original 30 source values and all 12 source rights/admissions unchanged; 11 preserved metadata file hashes verified; diff whitespace and patch reversal checks passed.",
+  "local_paths_present_in_candidate_files": false,
+  "scientific_or_acquisition_status_promoted": false,
+  "physiological_analysis_executed": false,
+  "independent_review": "pending",
+  "receiving_ci": "pending",
+  "protected_integration": "pending",
+  "durable_preservation": "pending_receiving_for_eligible_metadata_only",
+  "receiving_dependency": "Receive the primary-evidence package from PR2, then apply the patch to PR1; no core pipeline/workflow/readiness/schema/generator changes are part of this candidate.",
+  "artifacts": [
+    {
+      "path": "catalogue-extension.patch",
+      "sha256": "bf166f4275f3da7b78fbd74d3c79e8f20dd6235304e3c9c2b9b71907ed4510fe",
+      "bytes": 92344
+    },
+    {
+      "path": "catalogue-validation.log",
+      "sha256": "b05ea4eff356d593c9ffbe547bd1013e3b1d89edcf800af399e23ad39fdcba3f",
+      "bytes": 132
+    },
+    {
+      "path": "metadata-site-build.log",
+      "sha256": "f7ce98d169b637c2e1e0212f3fcec4508db68ab4b763e149bb97a639581d7c85",
+      "bytes": 130
+    },
+    {
+      "path": "patch-check.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "site/build-manifest.json",
+      "sha256": "04cd4fcaa614e24fa5a39f3567b06e23fc710b320e94c1fdc769b66222e87cb3",
+      "bytes": 619
+    },
+    {
+      "path": "site/index.html",
+      "sha256": "88d46acb1953dfb91bc4ec7f4311ba64fe892e60d771eee8064c2fcbb4c25090",
+      "bytes": 50696
+    },
+    {
+      "path": "site/readiness.json",
+      "sha256": "8a4bacfbf9a711aa0e00ba5e06b59f667cde76dcb2cb3272c6c51b626961f86b",
+      "bytes": 11302
+    },
+    {
+      "path": "site/sources.json",
+      "sha256": "38c6f96e9cdaa4818611fbbce7922dd12846f77101749fb317281b323afc76dd",
+      "bytes": 228855
+    },
+    {
+      "path": "synthetic-catalogue-tests.log",
+      "sha256": "a9d224ab63e6ef4b2432e5ac6fcb99a005aa00e7bd801bb599ff1ab11f08d56a",
+      "bytes": 613
+    },
+    {
+      "path": "synthetic-presentation-test.log",
+      "sha256": "734d07daaa1c24ba741017bb316a22d6daef786e1e9674e89fa4aa97b5b66dd1",
+      "bytes": 266
+    },
+    {
+      "path": "validation-receipt.json",
+      "sha256": "41d38f9862ca327e1e70e0205a26ff7c2130b2743f4e0cd2e848e0e336d84778",
+      "bytes": 3828
+    }
+  ]
+}

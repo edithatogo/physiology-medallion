@@ -1,0 +1,41 @@
+erDiagram
+    DATASET ||--o{ RECORDING : contains
+    PARTICIPANT ||--o{ RECORDING : contributes
+    PARTICIPANT_GROUP ||--o{ PARTICIPANT : groups_before_windows
+    SESSION ||--o{ RECORDING : groups
+    RECORDING ||--|{ CHANNEL : contains
+    SENSOR ||--o{ CHANNEL : measures
+    CLOCK ||--o{ CHANNEL : timestamps
+    CLOCK ||--o{ MISSING_INTERVAL : records
+    PAIRING ||--|{ CHANNEL : relates_with_evidence
+    SOURCE_OBJECT ||--o{ CHANNEL : supplies
+    RIGHTS_DISPOSITION ||--o{ RECORDING : governs
+    TRANSFORMATION }o--|{ SOURCE_OBJECT : consumes
+    TRANSFORMATION ||--o{ DERIVED_OBJECT : produces
+    DATASET {
+        string dataset_id PK
+        string source_version PK
+        string source_role
+    }
+    RECORDING {
+        string recording_id PK
+        string participant_id FK
+        string group_id FK
+        string session_id FK
+        string rights_ref FK
+    }
+    CHANNEL {
+        string id PK
+        string sensor_id FK
+        string clock_id FK
+        string measurement_semantics
+        string unit
+        string value_origin
+        float nominal_sample_rate_hz
+    }
+    CLOCK {
+        string id PK
+        string time_origin
+        float timing_uncertainty_seconds
+        string uncertainty_disposition
+    }

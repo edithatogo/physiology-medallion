@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-30T13:13:30.918670+00:00",
+  "scope": "Metadata, ZIP central-directory entries, original README/LICENSE and runtime marker only; no waveform, annotation or fixed-participant objects streamed or parsed",
+  "run_id": 52751104684,
+  "run_attempt": 1,
+  "source_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "archive": {
+    "filename": "bidmc-52751104684-1.zip",
+    "bytes": 39722456,
+    "sha256_reported_by_root": "9b8e37f1ab66b4e5471e9c850f151e3649733934a6635bf843a15f6920d38bc8",
+    "full_archive_independently_hashed_in_this_review": false
+  },
+  "metadata_bindings": {
+    "acquisition-events.jsonl": {
+      "bytes": 165828,
+      "sha256": "1c085d03d179d4c871332be680912d8ac2ae34900910f2e3c7c01fe5f9b5925a"
+    },
+    "artifact-manifest.json": {
+      "bytes": 46686,
+      "sha256": "929207a3292a2dce9e7d8180aa5bda03cd6297c48820ea64003349dc5e677658"
+    },
+    "definition.json": {
+      "bytes": 2704,
+      "sha256": "208a5ef9d1caee1548cc6c14f7aa7483979628833576593f21f178822c13481d"
+    },
+    "envelope.json": {
+      "bytes": 6348,
+      "sha256": "8bd5ac0b0049cebb1e4f6cb3070f1aac26e851ed2fc9f239cf796bdf54dfc21c"
+    },
+    "environment.json": {
+      "bytes": 588,
+      "sha256": "7b10483eb9f19694531c97a94fdbdfb58aa3988c153a3ebf691fb38f786f88d5"
+    },
+    "execution-receipt.json": {
+      "bytes": 1698,
+      "sha256": "885534261208160e77f92306bd1847401a39f8e139144df466e2856220dee58f"
+    },
+    "execution.json": {
+      "bytes": 2206,
+      "sha256": "994e53350daca0ca09a11233e0cb644155284963f2ca73b8dec8ea8a8ae319ed"
+    },
+    "start-receipt.json": {
+      "bytes": 730,
+      "sha256": "e5c1a3300a472bb1418ffcafb77d789b30e12eae818f9e3d3ea08f42c31fe29a"
+    },
+    "verification.json": {
+      "bytes": 3808,
+      "sha256": "c765eceb085bb91866c02cc7f7f227a5058d9756ea4192d7fc0ed2447c360b32"
+    }
+  },
+  "pinned_inputs_sha256": "d2bcf38570f5866eb30e27b82b01f415ef17a57343ec9ea67e3eb1fbcdd96391",
+  "inventory": {
+    "declared_members": 237,
+    "source_objects": 218,
+    "source_bytes": 153419014,
+    "all_source_paths_and_expected_hashes_match": true,
+    "all_verified_journal_identities_and_sizes_match": true,
+    "all_inventory_members_listed_in_zip": true,
+    "member_size_mismatches": [],
+    "noninventory_nondirectory_members": [
+      {
+        "path": "artifact-manifest.json",
+        "bytes": 46686
+      },
+      {
+        "path": "envelope.json",
+        "bytes": 6348
+      },
+      {
+        "path": "execution.json",
+        "bytes": 2206
+      },
+      {
+        "path": "site/build-manifest.json",
+        "bytes": 619
+      },
+      {
+        "path": "site/index.html",
+        "bytes": 50803
+      },
+      {
+        "path": "site/readiness.json",
+        "bytes": 12040
+      },
+      {
+        "path": "site/sources.json",
+        "bytes": 228855
+      },
+      {
+        "path": "verification.json",
+        "bytes": 3808
+      }
+    ],
+    "silver_gold_members": 0,
+    "original_source_payload_members_rehashed_by_reviewer": false
+  },
+  "allowed_document_member_readback": [
+    {
+      "path": "bronze/physionet-bidmc/1.0.0/README",
+      "bytes": 3948,
+      "sha256": "866f7ea4c3eca75e748620782752dc9e19aabc1a33f790dc962abc74a6f15456"
+    },
+    {
+      "path": "bronze/physionet-bidmc/1.0.0/LICENSE",
+      "bytes": 939,
+      "sha256": "76576a17b505dce71773415a18e965982bc8c0c9a60da71f1adb9df7644332a0"
+    },
+    {
+      "path": "frozen/.python-version",
+      "bytes": 8,
+      "sha256": "a05e0074505ce29f25abf3aebe4f7218d28e98411822f199e3272740be4e363c"
+    }
+  ],
+  "journal_events": {
+    "started": 218,
+    "verified": 218,
+    "retrying": 2
+  },
+  "conclusion": "Original released-object payload plus execution/frozen/control/site metadata; no Silver or Gold result members. Supports scoped preservation review, not automatic permission or complete payload rehash qualification."
+}

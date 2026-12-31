@@ -1,0 +1,47 @@
+{
+  "schema_version": "physiology.source-evidence-manifest.v1",
+  "created_at_utc": "2026-12-30T12:03:31.402844+00:00",
+  "files": [
+    {
+      "path": "figshare-12186516-metadata.json",
+      "bytes": 8558,
+      "sha256": "d54654f6141cc7df739d433e7a725449925520306e102621da5b7d82afc74bba"
+    },
+    {
+      "path": "medical-radar-datacite.json",
+      "bytes": 6892,
+      "sha256": "805d0bf1af8717abb074de535c3c3d9c539412e5436687faa4a45a9a74b935cb"
+    },
+    {
+      "path": "multifrequency-datacite.json",
+      "bytes": 15019,
+      "sha256": "cb6169b7df49be899610ed0bc7d9ee2134ad6e68ce46b3b92684d755012178cc"
+    },
+    {
+      "path": "multifrequency-v3-datacite.json",
+      "bytes": 12223,
+      "sha256": "db38368ca666f9e68ac482bddfa673a79ab70616054ccd9338d910a7dea78fc3"
+    },
+    {
+      "path": "query-log-v1.json",
+      "bytes": 3798,
+      "sha256": "15e9fb1b1551aecc3a3fcfc2485f568604b4c8898096769a1a829f9ca7250c20"
+    },
+    {
+      "path": "radar24-datacite.json",
+      "bytes": 18669,
+      "sha256": "e252d9a34e0c64eec7aae56c08e4019a6e023281ecd8e91f21f6eb55138daff0"
+    },
+    {
+      "path": "source-evidence-handoff-v1.json",
+      "bytes": 12025,
+      "sha256": "cc7375a98061cc3570cb474d4a0954cfc21b6c3424660ccf5f5ba52085bb9c94"
+    },
+    {
+      "path": "supplemental-retrievals.json",
+      "bytes": 776,
+      "sha256": "51de4231ed31e885540df077524df36f6b37da1fd99d278820ff836202c6a4b5"
+    }
+  ],
+  "validation": "JSON parse and exact identity correspondence only; not source admission, payload integrity verification or scientific qualification"
+}

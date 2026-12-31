@@ -1,0 +1,48 @@
+{
+  "artifact_retention": "ephemeral",
+  "attempt_id": "gh-52740064312-1-266d990b",
+  "comparison_rows": 0,
+  "control_receipts": {
+    "artifact-manifest.json": "a0cfc1e3b5181be253c84252d87762a8a0ee014df9a8c083051d518c13039419",
+    "envelope.json": "0ae3c29f2f3686fb8c250ca33a64e7abf6e195fb169342197a3634536a0a6f73",
+    "execution-receipt.json": "04ce411405ec6ac7b839c7e25690e5be92d859f0701aa709fa204033b28db2b5",
+    "verification.json": "62e91cad47628661e2349fef0c11d7c3fdbc30fdec0a83bf7aa982718f2d52a7"
+  },
+  "data_execution_status": "failed",
+  "durable_preservation_verified": false,
+  "duration_seconds": 762.991941245,
+  "execution": {
+    "execution_mode": "github_actions",
+    "github_run_attempt": "1",
+    "github_run_id": "52740064312",
+    "job": "reference-benchmark",
+    "repository": "edithatogo/physiology-medallion",
+    "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312/attempts/1"
+  },
+  "execution_status": "failed",
+  "experiment_id": "bidmc-rates-v1",
+  "failure": {
+    "message": "HTTP Error 502: Bad Gateway",
+    "stage": "acquisition",
+    "type": "HTTPError"
+  },
+  "finished_at": "2026-12-30T11:38:53.456612Z",
+  "limitations": [
+    "Clinical reference-only; no contactless measurement or clinical validation.",
+    "Manual breaths annotate the same impedance trace used by the RR estimator.",
+    "Device numeric agreement is not independent clinical accuracy.",
+    "Annotation sample origin and device timing uncertainty are not source-qualified.",
+    "Execution and artifact verification do not establish scientific validity.",
+    "Artifacts are ephemeral pending permitted durable preservation and independent readback."
+  ],
+  "publication_status": "not_published",
+  "records_processed": 0,
+  "run_id": "sha256:048ff58717cf2855883b1d50a76f79df3bd9188bba98176e4cb7bb6930c859a9",
+  "schema_version": 1,
+  "scientific_status": "not_assessed",
+  "source_acquisition_completed": false,
+  "source_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "started_at": "2026-12-30T11:26:10.464665Z",
+  "verification_error": null,
+  "verification_status": "passed"
+}

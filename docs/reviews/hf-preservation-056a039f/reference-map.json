@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "purpose": "Resolve the original independent review filename without rewriting original evidence",
+  "mappings": [
+    {
+      "original_reference": "hf-preservation-056a039f-tree-evidence.json",
+      "repository_path": "docs/reviews/hf-preservation-056a039f/tree-evidence.json",
+      "bytes": 16852,
+      "sha256": "e32c3d05beec5e4939b9e3c2ca55377c5db52492387672b790fa5f5e2c4ee7e7"
+    }
+  ]
+}

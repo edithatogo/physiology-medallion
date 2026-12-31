@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-30T13:04:43.994046+00:00",
+  "source_base": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "scope": "Read-only local metadata, hash and status consistency; no physiological payloads or analysis; no new remote observations",
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "name": "readiness_paths",
+      "status": "passed",
+      "detail": {
+        "count": 32,
+        "missing": []
+      }
+    },
+    {
+      "name": "bundle",
+      "status": "passed",
+      "detail": {
+        "files": 11,
+        "manifest_verbatim": true
+      }
+    },
+    {
+      "name": "bidmc_failure",
+      "status": "passed",
+      "detail": {
+        "local_bound_files": 14,
+        "external_zip_mapped": true,
+        "zero_objects_records_comparisons": true,
+        "incomplete_replay_preserved": true
+      }
+    },
+    {
+      "name": "hf_distinctions",
+      "status": "passed",
+      "detail": {
+        "bidmc_original_exact_readback_reported": true,
+        "bidmc_inventory_incomplete": true,
+        "cora_only_listed_objects": 4,
+        "cora_only_listed_bytes": 697316,
+        "historical_tree_reference_resolved": true
+      }
+    },
+    {
+      "name": "datacite",
+      "status": "passed",
+      "detail": {
+        "outcomes": [
+          "failed",
+          "failed",
+          "partial"
+        ],
+        "optical_leads": 5,
+        "admissions": false,
+        "root_independent_hashes_match": true,
+        "original_and_repacked_archives_distinct": true,
+        "historical_references_resolved": true
+      }
+    },
+    {
+      "name": "catalogue",
+      "status": "passed",
+      "detail": {
+        "entries": 42,
+        "dataset_descriptions": 39,
+        "publication_only": 3,
+        "added_acquisition": {
+          "conditionally_eligible": 8,
+          "blocked": 4
+        },
+        "new_analysis_publication_admissions": 0
+      }
+    },
+    {
+      "name": "cora_intake",
+      "status": "passed",
+      "detail": {
+        "objects": 98,
+        "mat_objects": 96,
+        "native_bytes": 32448215,
+        "filename_pairing_only": true,
+        "science_and_publication_held": true
+      }
+    },
+    {
+      "name": "current_observation",
+      "status": "passed",
+      "detail": {
+        "run": 52751104684,
+        "bidmc": "in_progress_at_recorded_observation",
+        "software": "success",
+        "branch_protection": "root_UI_observation_only; not independently reverified here"
+      }
+    },
+    {
+      "name": "root_validation_receipt",
+      "status": "passed",
+      "detail": {
+        "checks": 4,
+        "synthetic_tests_reported": 72,
+        "independent_rerun": false
+      }
+    },
+    {
+      "name": "no_status_promotion",
+      "status": "passed",
+      "detail": {
+        "scientific_qualification": "not_assessed",
+        "archive_receiver_real_execution": "not_run",
+        "archive_receiver_publication": "held"
+      }
+    }
+  ],
+  "target_bindings": {
+    ".github/workflows/preserve-research.yml": {
+      "bytes": 3846,
+      "sha256": "a0dc0908fbc6b2d9a555aae575cda4aaadf09f8b690acfc89cc8ef4424ab79bb"
+    },
+    "catalogue/primary-evidence-integration-20261230.json": {
+      "bytes": 6482,
+      "sha256": "fb24d24875b61d28a7df488d4f9e5e19add17554c68e3bfcf9241d650b3fb909"
+    },
+    "catalogue/search-log.json": {
+      "bytes": 11198,
+      "sha256": "5d3b7edb755310910cb010b13674bc36e50760235cf5a9b6cf17662f48d1a7a3"
+    },
+    "catalogue/sources.json": {
+      "bytes": 228855,
+      "sha256": "38c6f96e9cdaa4818611fbbce7922dd12846f77101749fb317281b323afc76dd"
+    },
+    "catalogue/validation-receipt.json": {
+      "bytes": 132,
+      "sha256": "49891b3da9283ac085a12431f6405f3f8d8abac615edd0f58f74a1b64f4d5480"
+    },
+    "conductor/evidence/bidmc-acquisition-recovery-20261230/recovery-record-v1.json": {
+      "bytes": 2498,
+      "sha256": "d9fd63d7bbefb39c352076d147c20431a13edebc8be0d6cd6df2d1afb49aa025"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/diagnosis.json": {
+      "bytes": 6666,
+      "sha256": "5aab7c19520c83f0cff25af33add3e4560cc6151b22f923666177ade9f2b6769"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/diagnosis.md": {
+      "bytes": 5119,
+      "sha256": "9277dd7edbaaf447364c9aa264da42364b289ffccddaaf21a9711819a3a72ba6"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/metadata-verification.json": {
+      "bytes": 3242,
+      "sha256": "3e66e709159d84dbdafad7957bae4f8fdd5a1f3af70c512d018eeab5e3dfabfe"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/original-job-163260641729.log": {
+      "bytes": 28581,
+      "sha256": "1a7bb3f9002445c3172119a44bc8dae3bfbf41a2ae343bb1831fda07a63d4483"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/original-metadata/acquisition-events.jsonl": {
+      "bytes": 1506,
+      "sha256": "105edafb81d8014abf0a174cca74c8f712710a5670751b47076a783c4dc025e0"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/original-metadata/artifact-manifest.json": {
+      "bytes": 3491,
+      "sha256": "8ac76bff4fafc5a41663eed281f8590298743a6523c42421d086403c218fe1a6"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/original-metadata/execution-receipt.json": {
+      "bytes": 1727,
+      "sha256": "4f41c3da22db8fb041f691bf6b155dc4d3c3058f463dc0977b289188852ff6df"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/original-metadata/execution.json": {
+      "bytes": 2235,
+      "sha256": "1abe6fc14720548f6f6d67d4e5f12a0e65b36880adc4a49ea85335967ede9dbc"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/original-metadata/frozen/experiments/bidmc-rates-v1/admission.json": {
+      "bytes": 1487,
+      "sha256": "f92901b7110a8ea631ccb648b15d76b92923b68f3ba3b33c9fb9fa7f8b74152a"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/original-provider-metadata.json": {
+      "bytes": 41723,
+      "sha256": "390292cad676fe063e22670598b5a24808220b9c290063ff37f0e53f38548391"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/preservation-index.json": {
+      "bytes": 754,
+      "sha256": "8781829931404c722dfd51d45467dbf1f3ab02eedafbfce255c03782b029a80f"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/receipt.json": {
+      "bytes": 2692,
+      "sha256": "80b83d42e93b69cf34067fe23f5be46c3f30316c64738a6a2c55a356b10a8e7e"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/source-b4b9dce-intake.py": {
+      "bytes": 21423,
+      "sha256": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/source-b4b9dce-pipeline.py": {
+      "bytes": 35304,
+      "sha256": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/source-b4b9dce-research.yml": {
+      "bytes": 4608,
+      "sha256": "8968b28915df9b31f96dec2ff09e92af15097b3ea2e78318e29774f9fc2643f1"
+    },
+    "conductor/evidence/bidmc-attempt-52747252860/source-be9eec-intake.py": {
+      "bytes": 21423,
+      "sha256": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d"
+    },
+    "conductor/evidence/current-receiving-20261230/observation-receipt.json": {
+      "bytes": 1305,
+      "sha256": "232a7814bd8d19aea10b94cac85dcda3a1d07cdeb888bca1df4368925798d0ba"
+    },
+    "conductor/evidence/current-receiving-20261230/original-jobs-52751104684.json": {
+      "bytes": 8361,
+      "sha256": "0c946810f52c2e2c6eccf2112ab8ebb74559a98affadc874e08171d1e7326e17"
+    },
+    "conductor/evidence/current-receiving-20261230/original-pr1.json": {
+      "bytes": 20190,
+      "sha256": "7cb18309569a8f037302c37c7f7ae83c01c68d47305bf3643184f77196904486"
+    },
+    "conductor/evidence/infrastructure-validation-20261230.json": {
+      "bytes": 3040,
+      "sha256": "ef1f09ed3f42b113b78ac0c5320e5f33b99bbc10ef60a2d3b4ca3e5f343c27b9"
+    },
+    "conductor/pipeline.json": {
+      "bytes": 1936,
+      "sha256": "c7796862751ecea338323adb5552a630df3b9009df30f7ca57ce9445882ad1f0"
+    },
+    "conductor/readiness.json": {
+      "bytes": 19450,
+      "sha256": "72ab2d113b8ce8ce67006bedcce5d6b19a1c755f8fffbf22a02c0fa9bc39ce14"
+    },
+    "conductor/tracks/public-source-discovery_20261230/index.md": {
+      "bytes": 2468,
+      "sha256": "efc78453b277c519a67173b6c99b6fb8aad49c22b0ff52ea5e6bf3a156482b5b"
+    },
+    "conductor/work-packages.json": {
+      "bytes": 7771,
+      "sha256": "9f06ffeb2d02175789d849020fd364cdba4981f32775a8efd859d6e7ff87da3d"
+    },
+    "discovery/assurance/datacite-diagnostic-52746644607/hf-readback.json": {
+      "bytes": 2072,
+      "sha256": "4e8fc674c40a6251b6d28d269e2f8ff122db790c25a8ca2868222cb6589edb5f"
+    },
+    "discovery/assurance/datacite-diagnostic-52746644607/independent-review.json": {
+      "bytes": 9359,
+      "sha256": "63c6df0edbca67583324cd4aed08dbc67c0b6ecab101440d8324083f28ffe1f3"
+    },
+    "discovery/assurance/datacite-diagnostic-52746644607/reference-map.json": {
+      "bytes": 742,
+      "sha256": "0e165e9dca3d5cf7b1769dc57ddeff39fda4040e067541b0c5362d8fd537bb9f"
+    },
+    "discovery/assurance/datacite-diagnostic-52746644607/remote-metadata.json": {
+      "bytes": 5195,
+      "sha256": "a95b045ef760bc252b10010dbad32d6ca33d73d99ba6fc93b6dfce357bf5c07d"
+    },
+    "discovery/assurance/datacite-diagnostic-52746644607/root-hf-readback.json": {
+      "bytes": 1427,
+      "sha256": "daf89b2911d5eef92d948c15f4760ea25bf5b46ce1fbe061941cf33a40dd754c"
+    },
+    "discovery/assurance/source-census-hf-independent-readback.json": {
+      "bytes": 3762,
+      "sha256": "bc57acb5a2cfb190441e2122a76707681050f7a347cffd772d555d4309157060"
+    },
+    "docs/reviews/cora120-intake-source-review.json": {
+      "bytes": 9152,
+      "sha256": "bc5d58bbd5a10855856f12a210438b6b32018b434049e412583dd45c0a3a14fe"
+    },
+    "docs/reviews/hf-preservation-056a039f/independent-review.json": {
+      "bytes": 12124,
+      "sha256": "3ffa09d74d7043f1398853922f8797538c56671bc79c294a136c738372f32eee"
+    },
+    "docs/reviews/hf-preservation-056a039f/reference-map.json": {
+      "bytes": 425,
+      "sha256": "b46a6f18f3c31a5e01bb2b27560e16e387098c80d7b56dcc4b2520589dad8250"
+    },
+    "docs/reviews/hf-preservation-056a039f/tree-evidence.json": {
+      "bytes": 16852,
+      "sha256": "e32c3d05beec5e4939b9e3c2ca55377c5db52492387672b790fa5f5e2c4ee7e7"
+    },
+    "docs/reviews/receiving-integration-20261230/check-1-original-output.txt": {
+      "bytes": 19363,
+      "sha256": "5204228de14995726b22ec4263773334370014f90b22573b26649ce4b6442fb3"
+    },
+    "docs/reviews/receiving-integration-20261230/check-2-original-output.txt": {
+      "bytes": 654,
+      "sha256": "98615b4a63346f1320212eb154a04f6c75918e40418d5adf1a0134d62f76f7e1"
+    },
+    "docs/reviews/receiving-integration-20261230/check-3-original-output.txt": {
+      "bytes": 132,
+      "sha256": "b05ea4eff356d593c9ffbe547bd1013e3b1d89edcf800af399e23ad39fdcba3f"
+    },
+    "docs/reviews/receiving-integration-20261230/check-4-original-output.txt": {
+      "bytes": 81,
+      "sha256": "e7d8cfef22b9ba38fe0ce84511ce1b10a6638b56f4eade595d0af008b0c341e9"
+    },
+    "docs/reviews/receiving-integration-20261230/execution-receipt.json": {
+      "bytes": 2339,
+      "sha256": "191509a0043452453377d9575a0b7ffabfec20054cd66a6ffae243da44ff9de1"
+    },
+    "docs/reviews/research-preservation-independent-cli-execution.json": {
+      "bytes": 1042,
+      "sha256": "6c3e50ca9365603eea08745900b2461716f4fb044ed6ff35581101c336ec6a9a"
+    },
+    "docs/reviews/research-preservation-independent-cli-output.txt": {
+      "bytes": 450,
+      "sha256": "9f0e2e57b41a21af008d32f324287196e89817e5558ec7c460df9c09d1b60c0d"
+    },
+    "docs/reviews/research-preservation-independent-cli-probes.py": {
+      "bytes": 4634,
+      "sha256": "b492c0891d8cd018801d5748877ee746b8ce104c5fe367f86086b778b50a8409"
+    },
+    "docs/reviews/research-preservation-independent-review.json": {
+      "bytes": 8299,
+      "sha256": "beaad5a365b4a97662e513fe1e66276693378f9d46bea19e1edf82241da7e9a7"
+    },
+    "docs/reviews/research-preservation-independent-synthetic-output.txt": {
+      "bytes": 2571,
+      "sha256": "38c682343f7f986aff62cef390b47ca94909ccee13cf1ca0448880001f938d09"
+    },
+    "docs/reviews/research-preservation-independent-test-execution.json": {
+      "bytes": 1766,
+      "sha256": "303cd5b513c54cdf73182e36e2d92493cf25261454e30c2c73ba593437c63811"
+    },
+    "docs/reviews/research-preservation-receiving-manifest.json": {
+      "bytes": 7246,
+      "sha256": "fe02dbb8b3b3aba676f9d2317e8a5f4de0dc24ba5a9f11e0435c77afc9b2e5f6"
+    },
+    "docs/reviews/research-preservation-validation.json": {
+      "bytes": 4502,
+      "sha256": "00c89bd42117d2e6d5aa0fc67219831cbc25e90b63cd7bc4278cf5861480e873"
+    },
+    "docs/reviews/research-preservation.md": {
+      "bytes": 6361,
+      "sha256": "9a685b13eb184ced8c3daf5d72154175f005b23f9f77e5898609b11269a0c536"
+    },
+    "docs/source-census.md": {
+      "bytes": 10076,
+      "sha256": "19fba12127f7c4547c1e3a6139ed26c35462d929b7014c0d47bc798f4f51cb99"
+    },
+    "experiments/bidmc-rates-v1/admission.json": {
+      "bytes": 1487,
+      "sha256": "f92901b7110a8ea631ccb648b15d76b92923b68f3ba3b33c9fb9fa7f8b74152a"
+    },
+    "experiments/bidmc-rates-v1/inputs.json": {
+      "bytes": 83309,
+      "sha256": "d2bcf38570f5866eb30e27b82b01f415ef17a57343ec9ea67e3eb1fbcdd96391"
+    },
+    "experiments/bidmc-rates-v1/protocol.md": {
+      "bytes": 7610,
+      "sha256": "78bcd549a54ba57a709753f8d471fe6a77743ba5603d279c0d0d87ea92fafb09"
+    },
+    "schemas/recording.schema.json": {
+      "bytes": 13066,
+      "sha256": "ca222b2e17b05fb6de027a4a964e2a2e516f84115f8a68cfee91338de6abf879"
+    },
+    "scripts/build_site.py": {
+      "bytes": 11121,
+      "sha256": "167dce8282f6e931c1de9c61f8aea51cc4cbdb70a4b728d3fe28d38c6bb55cb9"
+    },
+    "scripts/research_preservation.py": {
+      "bytes": 23820,
+      "sha256": "880bfdb1509fbb27ec82a1c6651c6bf09d56672a03578d6a54d4489bda62e6c5"
+    },
+    "tests/test_research_preservation.py": {
+      "bytes": 17176,
+      "sha256": "baf9d2ec8763a19274f06067f7f9702c917fbe431af68dd9f4ab1b899dde3b57"
+    },
+    "tests/test_site.py": {
+      "bytes": 1554,
+      "sha256": "53b2f5b940d5120562e3e1a52b92bac792e894248d1cb4ff6857847a8e04e79d"
+    },
+    "vendor/repository_standards/provenance.json": {
+      "bytes": 2096,
+      "sha256": "acffab54142539706e74297cec61033ad1daae13daf8695142288c509de37b8c"
+    }
+  },
+  "mutation_performed": false
+}

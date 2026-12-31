@@ -1,0 +1,23 @@
+[
+  {
+    "name": "medical-radar-page",
+    "url": "https://data.mendeley.com/datasets/6rp6wrd2pr/2",
+    "time_utc": "2026-12-30T12:01:32.762464+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "multifrequency-current",
+    "url": "https://zenodo.org/api/records/23055388",
+    "time_utc": "2026-12-30T12:01:32.763198+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "multifrequency-v3-datacite",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.23055388",
+    "time_utc": "2026-12-30T12:01:32.763827+00:00",
+    "status": 200,
+    "bytes": 12223,
+    "sha256": "db38368ca666f9e68ac482bddfa673a79ab70616054ccd9338d910a7dea78fc3",
+    "path": "/workspace/scratch/dca93c4f1bc1/census-work/multifrequency-v3-datacite.json"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "original_failed_execution_archive",
+  "repository": "edithatogo/physiology-medallion",
+  "source_revision": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+  "run_id": 52747252860,
+  "run_attempt": 1,
+  "job_id": 163260641729,
+  "artifact_id": 18241140741,
+  "original_filename": "bidmc-failed-run-52747252860.zip",
+  "bytes": 76477,
+  "sha256": "cd8f65e7a8ad590831591616f7714980112dafc2a84fc53c6c81968c99e45b29",
+  "execution_status": "failed_during_acquisition_before_analysis",
+  "failure": "The first source object LICENSE timed out on three attempts; no HTTP status was recorded.",
+  "verified_source_objects": 0,
+  "verified_source_bytes": 0,
+  "records_processed": 0,
+  "comparison_rows": 0,
+  "scientific_qualification": "not_assessed",
+  "archive_verification": {
+    "present_inventory_members": 18,
+    "declared_inventory_members": 19,
+    "all_present_members_verified": true,
+    "missing_members": [
+      "frozen/.python-version"
+    ],
+    "completeness": "incomplete_original_archive_preserved_unchanged"
+  },
+  "rights_scope": "Public software, source manifests and failed-attempt control evidence only. No physiological waveform or derived physiological output is present.",
+  "independent_review_receipt_sha256": "80b83d42e93b69cf34067fe23f5be46c3f30316c64738a6a2c55a356b10a8e7e",
+  "interpretation": [
+    "Exact-byte preservation of this original ZIP does not make its inventory complete.",
+    "No source physiological object was requested after the licence failure.",
+    "The failure does not identify DNS, connection, TLS, origin-server or intermediary responsibility.",
+    "No successful physiological experiment or clinical qualification is asserted."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "task": "BIDMC second failed acquisition metadata diagnosis",
+  "source_revision": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+  "artifact_sha256": "cd8f65e7a8ad590831591616f7714980112dafc2a84fc53c6c81968c99e45b29",
+  "observation_status": "read_only_diagnosis_complete",
+  "physiological_analysis": false,
+  "repository_edits": false,
+  "remote_writes": false,
+  "files": {
+    "bidmc-failed-run-52747252860.zip": {
+      "bytes": 76477,
+      "sha256": "cd8f65e7a8ad590831591616f7714980112dafc2a84fc53c6c81968c99e45b29"
+    },
+    "diagnosis.json": {
+      "bytes": 6666,
+      "sha256": "5aab7c19520c83f0cff25af33add3e4560cc6151b22f923666177ade9f2b6769"
+    },
+    "diagnosis.md": {
+      "bytes": 5119,
+      "sha256": "9277dd7edbaaf447364c9aa264da42364b289ffccddaaf21a9711819a3a72ba6"
+    },
+    "metadata-verification.json": {
+      "bytes": 3242,
+      "sha256": "3e66e709159d84dbdafad7957bae4f8fdd5a1f3af70c512d018eeab5e3dfabfe"
+    },
+    "original-job-163260641729.log": {
+      "bytes": 28581,
+      "sha256": "1a7bb3f9002445c3172119a44bc8dae3bfbf41a2ae343bb1831fda07a63d4483"
+    },
+    "original-metadata/acquisition-events.jsonl": {
+      "bytes": 1506,
+      "sha256": "105edafb81d8014abf0a174cca74c8f712710a5670751b47076a783c4dc025e0"
+    },
+    "original-metadata/artifact-manifest.json": {
+      "bytes": 3491,
+      "sha256": "8ac76bff4fafc5a41663eed281f8590298743a6523c42421d086403c218fe1a6"
+    },
+    "original-metadata/execution-receipt.json": {
+      "bytes": 1727,
+      "sha256": "4f41c3da22db8fb041f691bf6b155dc4d3c3058f463dc0977b289188852ff6df"
+    },
+    "original-metadata/execution.json": {
+      "bytes": 2235,
+      "sha256": "1abe6fc14720548f6f6d67d4e5f12a0e65b36880adc4a49ea85335967ede9dbc"
+    },
+    "original-metadata/frozen/experiments/bidmc-rates-v1/admission.json": {
+      "bytes": 1487,
+      "sha256": "f92901b7110a8ea631ccb648b15d76b92923b68f3ba3b33c9fb9fa7f8b74152a"
+    },
+    "original-provider-metadata.json": {
+      "bytes": 41723,
+      "sha256": "390292cad676fe063e22670598b5a24808220b9c290063ff37f0e53f38548391"
+    },
+    "source-b4b9dce-intake.py": {
+      "bytes": 21423,
+      "sha256": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d"
+    },
+    "source-b4b9dce-pipeline.py": {
+      "bytes": 35304,
+      "sha256": "4d55b5e5f59bd91091763b5f2abfeb914ac193e63992434c69a0afba9c688184"
+    },
+    "source-b4b9dce-research.yml": {
+      "bytes": 4608,
+      "sha256": "8968b28915df9b31f96dec2ff09e92af15097b3ea2e78318e29774f9fc2643f1"
+    },
+    "source-be9eec-intake.py": {
+      "bytes": 21423,
+      "sha256": "66011d4c33b51a4e81842694b93b2f79297edb4e2cd2ba6d6d7ff0cebdc16e6d"
+    }
+  }
+}

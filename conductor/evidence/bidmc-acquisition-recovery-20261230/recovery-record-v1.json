@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "baseline_source_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "receiving_main_observed": "8cd55fc30834c3a49b0ada436793eca26ea48bf2",
+  "original_run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312/attempts/1",
+  "original_artifact_zip_sha256": "3d18dcfc202136fc72591274d10975e0acaa453c7d47769d40306af0874ffaed",
+  "failure_stage": "acquisition",
+  "failure": "HTTP Error 502: Bad Gateway",
+  "original_records_processed": 0,
+  "local_validation": {
+    "test_count": 56,
+    "status": "passed",
+    "scope": "Synthetic software only; no real acquisition or physiological analysis"
+  },
+  "files": [
+    {
+      "path": "methodological-review-v1.json",
+      "sha256": "cd2f1b251fe7a1b3780629d4f3244859c8b42178722f1b1a9cb2c0c360921f85"
+    },
+    {
+      "path": "original-52740064312-artifact-manifest.json",
+      "sha256": "a0cfc1e3b5181be253c84252d87762a8a0ee014df9a8c083051d518c13039419"
+    },
+    {
+      "path": "original-52740064312-environment.json",
+      "sha256": "7b10483eb9f19694531c97a94fdbdfb58aa3988c153a3ebf691fb38f786f88d5"
+    },
+    {
+      "path": "original-52740064312-execution-receipt.json",
+      "sha256": "04ce411405ec6ac7b839c7e25690e5be92d859f0701aa709fa204033b28db2b5"
+    },
+    {
+      "path": "original-52740064312-execution.json",
+      "sha256": "655a4dd743b379c893a85d92dbbdb7817695cb387ee54d27c654ee5bd56df4e8"
+    },
+    {
+      "path": "original-52740064312-verification.json",
+      "sha256": "62e91cad47628661e2349fef0c11d7c3fdbc30fdec0a83bf7aa982718f2d52a7"
+    },
+    {
+      "path": "protocol-source-review-v1.json",
+      "sha256": "d569edebe16516536d932bd07b57027c2996b5aa54122b2c9eb12ced788117fe"
+    },
+    {
+      "path": "received-main-metadata-validation.json",
+      "sha256": "5a2f84e104f7c7e0a9e841d05b1e9dca48259374d9a1d9979c8c049ebf017c09"
+    },
+    {
+      "path": "reference-source-evidence-v1.json",
+      "sha256": "ee0689ba4ab17bd7a4fa07595731e067bba61655c2f875d77844f46fc6ee7aa2"
+    },
+    {
+      "path": "synthetic-tests.txt",
+      "sha256": "0da2841e805802e03a6773def3e6233d863543399c5d63ac93dc0173708a592e"
+    },
+    {
+      "path": "technical-review-v1.json",
+      "sha256": "d910d62abf31cc5e8232e8ca9c889adf4127a4ef6d1926b70143f85464a11360"
+    }
+  ],
+  "held": [
+    "Actual recovery execution",
+    "Published CSV timing qualification",
+    "Independent result review",
+    "Durable source and result preservation",
+    "Protected receiving"
+  ]
+}

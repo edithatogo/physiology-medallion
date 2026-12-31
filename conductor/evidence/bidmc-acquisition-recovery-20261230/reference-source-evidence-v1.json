@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "record_type": "primary_source_evidence_followup",
+  "review_date": "2026-12-30",
+  "existing_catalogue_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "source_checks": [
+    {
+      "source": "BIDMC PPG and Respiration",
+      "version": "1.0.0",
+      "url": "https://physionet.org/content/bidmc/1.0.0/",
+      "role": "best bounded reference-only first slice",
+      "license": "ODC-By-1.0",
+      "license_url": "https://physionet.org/content/bidmc/view-license/1.0.0/",
+      "reference_semantics": "Two manual annotation sets on respiratory impedance, plus monitor-derived numerics",
+      "independence": "Group repeated records by original MIMIC subject identity. Do not interpret 53 records as 53 independent participants.",
+      "new_evidence_urls": [
+        "https://peterhcharlton.github.io/RRest/bidmc_dataset.html",
+        "https://github.com/peterhcharlton/RRest/blob/f5022e7029c5b6d6b8159b665dccc2c8f267976e/RRest_v3.0/Data_Import_Scripts/BIDMC_data_importer.m",
+        "https://www.mathworks.com/help/matlab/ref/dlmwrite.html",
+        "https://physionet.org/content/wfdb-matlab/0.10.0/mcode/wrann.m"
+      ]
+    },
+    {
+      "source": "VitalDB",
+      "version": "1.0.0",
+      "url": "https://physionet.org/content/vitaldb/1.0.0/",
+      "license": "CC-BY-4.0",
+      "eligibility": "Existing metadata candidate; no new acquisition admission",
+      "scope": "Perioperative cases, not an ICU cohort merely because it contains invasive waveforms",
+      "independence": "Use the source subject identifier across multiple cases; case identifiers alone are insufficient.",
+      "timing": "Retain source device clocks and any uncertainty; simultaneous recorder capture alone does not establish all physiological latencies."
+    },
+    {
+      "source": "MIMIC-III Waveform Database Matched Subset",
+      "version": "1.0",
+      "url": "https://physionet.org/content/mimic3wdb-matched/1.0/",
+      "license": "ODbL-1.0",
+      "eligibility": "Open waveform source, distinct from separately governed linked clinical tables",
+      "independence": "Group subject directories and investigate overlap with extracted MIMIC-derived resources."
+    },
+    {
+      "source": "MIMIC-IV Waveform Database",
+      "version": "0.1.0",
+      "url": "https://physionet.org/content/mimic4wdb/0.1.0/",
+      "license": "ODbL-1.0",
+      "eligibility": "Open waveform source, distinct from separately governed linked clinical tables",
+      "independence": "200 records are described for 198 patients; group patient identity."
+    },
+    {
+      "source": "Sleep-EDF Expanded",
+      "version": "1.0.0",
+      "url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "license": "ODC-By-1.0",
+      "eligibility": "Existing metadata candidate; no new acquisition admission",
+      "reference_semantics": "Manual hypnograms accompany PSG; respiratory channels are available only in portions of the collection.",
+      "independence": "Group repeated nights by participant.",
+      "guard": "Do not relabel sound classification or limited physiological channels as independently verified EEG-defined sleep staging."
+    },
+    {
+      "source": "CapnoBase",
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/NLB8IT",
+      "curator_url": "https://www.uni-ulm.de/in/bmt/daten-tools/datenbanken-benchmarks/",
+      "evidence_status": "Curator linkage verified; direct Borealis page failed in this review. Existing catalogue's version-specific custom terms were not newly independently retrieved here.",
+      "guard": "Retain the existing external-test-only/no-train-or-tune disposition unless primary terms are requalified; do not replace with a generic open licence."
+    },
+    {
+      "source": "Prospective ICU video study",
+      "pmid": "42126775",
+      "doi": "10.1007/s10877-026-01440-0",
+      "url": "https://link.springer.com/article/10.1007/s10877-026-01440-0",
+      "eligibility": "Publication-only evidence; acquisition blocked",
+      "reason": "The primary article data-availability statement says source data are not public because of sensitivity, identifiability and ethical restrictions.",
+      "reference_semantics": "Mixed respiratory reference instruments; preserve ventilation-dependent reference differences.",
+      "numerical_discrepancy": "Respiratory-rate agreement values in narrative results differ from the abstract/table. Cite a specified location and do not harmonise silently.",
+      "rights": "Article CC-BY-4.0 is not a source-data licence."
+    }
+  ],
+  "new_metadata_candidate": {
+    "id": "physionet:picsdb",
+    "name": "Preterm Infant Cardio-Respiratory Signals Database",
+    "version": "1.0.0",
+    "doi": "10.13026/C2QQ2M",
+    "url": "https://physionet.org/content/picsdb/1.0.0/",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/content/picsdb/view-license/1.0.0/",
+    "admission": {
+      "metadata": "candidate_for_integration",
+      "acquisition": "held_pending_source_specific_review",
+      "analysis": "held_pending_protocol_and_reference_qualification",
+      "publication": "held_pending_artifact_specific_rights_review"
+    },
+    "population": "Ten preterm NICU infants, postconceptional age 29 3/7 to 34 2/7 weeks; spontaneously breathing room air with stated exclusions.",
+    "structure": "Group infant identifiers; keep repeated long recordings and windows within infant.",
+    "modalities": "ECG and respiration in WFDB; source reports aligned recording starts.",
+    "reference_labels": {
+      "qrsc": "Algorithmic ECG R detections with subsequent visual inspection",
+      "resp": "Algorithmic respiratory peaks explicitly not manually vetted",
+      "atr": "Rule-defined bradycardia onsets; event-clustering definition must be preserved"
+    },
+    "heterogeneity": "Infants 1 and 5 have compound ECG at 250 Hz instead of 500 Hz ECG. Infant 1 respiration comes from the patient monitor at 500 Hz; other respiration is abdominal inductance at 50 Hz.",
+    "scientific_guard": "A neonatal reference-signal source, not contactless recordings or independently adjudicated clinical apnoea. Do not pool heterogeneous respiration instruments as equivalent airflow.",
+    "official_hash_manifest_url": "https://physionet.org/files/picsdb/1.0.0/SHA256SUMS.txt",
+    "object_receipt_status": "Source-published object identities only. No payload downloads or checksum readbacks were performed.",
+    "exact_small_objects": [
+      {
+        "path": "infant10_ecg.hea",
+        "url": "https://physionet.org/files/picsdb/1.0.0/infant10_ecg.hea",
+        "source_reported_bytes": 81,
+        "source_reported_sha256": "3c641df47d8380f4e053ce9dc950be96cf3b3721fb41081d6775992c282862f2"
+      },
+      {
+        "path": "infant10_resp.hea",
+        "url": "https://physionet.org/files/picsdb/1.0.0/infant10_resp.hea",
+        "source_reported_bytes": 91,
+        "source_reported_sha256": "a3f76550e0bb2d4f8f5ba03efafcd64e3055f3dbb6a5d80913ae103cb1ad8a76"
+      },
+      {
+        "path": "infant10_ecg.atr",
+        "url": "https://physionet.org/files/picsdb/1.0.0/infant10_ecg.atr",
+        "source_reported_bytes": 416,
+        "source_reported_sha256": "4174ea55839672a590ad2ffa23d4eb430d8b5c9acab3bd13f92fc83e8e21797d"
+      },
+      {
+        "path": "ANNOTATORS",
+        "url": "https://physionet.org/files/picsdb/1.0.0/ANNOTATORS",
+        "source_reported_bytes": 118,
+        "source_reported_sha256": "b8922132d8a352dbabffd75cdf7c411f51de072e618bdfce932473b9cb46d98e"
+      },
+      {
+        "path": "RECORDS",
+        "url": "https://physionet.org/files/picsdb/1.0.0/RECORDS",
+        "source_reported_bytes": 252,
+        "source_reported_sha256": "8904842b9b16130b2fe44cb21f81568954ef7286d2236cc4dd816a5b0f57171a"
+      }
+    ],
+    "payload_objects_for_future_bounded_qualification": [
+      {
+        "path": "infant10_ecg.dat",
+        "url": "https://physionet.org/files/picsdb/1.0.0/infant10_ecg.dat",
+        "source_reported_sha256": "3311efe639cc700f65035af918874cb166463af41f49762576d202fa69301f4b"
+      },
+      {
+        "path": "infant10_resp.dat",
+        "url": "https://physionet.org/files/picsdb/1.0.0/infant10_resp.dat",
+        "source_reported_sha256": "29ac12ec821228e2ce77b39f1d650fec211986a4ef04e0e4d524de5b7daef18a"
+      },
+      {
+        "path": "infant10_ecg.qrsc",
+        "url": "https://physionet.org/files/picsdb/1.0.0/infant10_ecg.qrsc",
+        "source_reported_sha256": "15d0d18ad4a7a14b077ff5815a2a28963e64597c7fadf19003f70f1a44fde7f6"
+      },
+      {
+        "path": "infant10_resp.resp",
+        "url": "https://physionet.org/files/picsdb/1.0.0/infant10_resp.resp",
+        "source_reported_sha256": "e4bc947e45d6991d1bbcc8605e1ce9f0c7b7a30396702f18f2d0a993d02afded"
+      }
+    ],
+    "object_selection_status": "An example exact record inventory only; not a representative analytical sample."
+  },
+  "source_index": [
+    {
+      "url": "https://physionet.org/content/picsdb/1.0.0/",
+      "web_ref": "turn324573358view0"
+    },
+    {
+      "url": "https://physionet.org/content/picsdb/1.0.0/SHA256SUMS.txt",
+      "web_ref": "turn128705940view0"
+    },
+    {
+      "url": "https://physionet.org/content/picsdb/1.0.0/infant10_ecg.hea",
+      "web_ref": "turn128705940view1"
+    },
+    {
+      "url": "https://physionet.org/content/picsdb/1.0.0/infant10_resp.hea",
+      "web_ref": "turn128705940view2"
+    },
+    {
+      "url": "https://physionet.org/content/picsdb/view-license/1.0.0/",
+      "web_ref": "turn128705940view3"
+    },
+    {
+      "url": "https://peterhcharlton.github.io/RRest/bidmc_dataset.html",
+      "web_ref": "turn324573358view2"
+    },
+    {
+      "url": "https://physionet.org/content/wfdb-matlab/0.10.0/mcode/wrann.m",
+      "web_ref": "turn324573358view1"
+    },
+    {
+      "url": "https://www.mathworks.com/help/matlab/ref/dlmwrite.html",
+      "web_ref": "turn136687427view0"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s10877-026-01440-0",
+      "web_ref": "turn861119697view1"
+    }
+  ],
+  "licence_scope_note": "Each licence identifier is a verified primary-page declaration, not a universal legal clearance. Database licences do not automatically resolve all individual-content, privacy, biometric or model-output rights.",
+  "review_limit": "Bounded follow-up of existing records; not a systematic census completion claim."
+}

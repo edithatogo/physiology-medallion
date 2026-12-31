@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "record_type": "integrator_synthetic_verification",
+  "observed_at_utc": "2026-12-30T12:34:10.883477+00:00",
+  "base_revision": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+  "changes": [
+    "Bounded BIDMC upload includes declared hidden frozen input.",
+    "Three independently reviewed catalogue files integrate 12 metadata-only additions without changing the original 30 source records.",
+    "Original review and readback evidence is preserved."
+  ],
+  "core_numerical_intake_pipeline_schema_and_admission_unchanged": true,
+  "synthetic_tests": {
+    "count": 59,
+    "passed": 59,
+    "skipped": 0
+  },
+  "catalogue_validation": "passed_42entries",
+  "infrastructure_validation": "passed",
+  "prior_local_attempt": "Primary runtime lacked fastjsonschema; original failure retained. Successful rerun used the existing project environment.",
+  "scientific_execution": false,
+  "new_hosted_artifact_inventory_verification": "pending",
+  "protected_integration": "pending",
+  "evidence": [
+    {
+      "path": "current-catalogue-validation.txt",
+      "sha256": "b05ea4eff356d593c9ffbe547bd1013e3b1d89edcf800af399e23ad39fdcba3f"
+    },
+    {
+      "path": "current-infrastructure-validation.txt",
+      "sha256": "98615b4a63346f1320212eb154a04f6c75918e40418d5adf1a0134d62f76f7e1"
+    },
+    {
+      "path": "current-synthetic-tests.txt",
+      "sha256": "b28dea5abf870cf748e93799ce5654a03635cc688d7f3be8af6458199477f32d"
+    },
+    {
+      "path": "pr1-b4b9dce-core-test-execution.json",
+      "sha256": "e86b14ae1801373aa2f5960d49a63489eac5e86ba976a37c32c1a3468d689c61"
+    },
+    {
+      "path": "pr1-b4b9dce-hidden-file-repair-addendum.json",
+      "sha256": "bb5f09247173f80df4849245de5a79890a1e3d2ef602fe1f1defecd764501335"
+    },
+    {
+      "path": "pr1-b4b9dce-test_intake-output.txt",
+      "sha256": "eb92cc08616cfe9c2bdadf78e9ff380e14f1640cbc67af26e19a065d4b6f064f"
+    },
+    {
+      "path": "pr1-b4b9dce-test_pipeline-output.txt",
+      "sha256": "25ab42cfb3729d642bdb63a14f652c98353b58a8210fb4147858cb0a583c88ec"
+    },
+    {
+      "path": "pr1-current-head-b4b9dce-review.json",
+      "sha256": "86a5396a6bdb3c466f676dee4c7ede147b42f75dee85394bf13ea69f4aaae20b"
+    },
+    {
+      "path": "primary-runtime-missing-dependency.txt",
+      "sha256": "c8804b180829c980b818ef08f9da40e9e4e44e3e2c653be172a9731cb2212a0b"
+    }
+  ]
+}

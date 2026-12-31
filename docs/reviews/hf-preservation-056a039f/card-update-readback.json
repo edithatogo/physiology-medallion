@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "revision": "420938e6358288d93ccbdbf1de9ecea975e2e2d2",
+  "scope": "Metadata card and original independent review text only",
+  "files": [
+    {
+      "path": "README.md",
+      "uri": "hf://datasets/edithatogo/physiology-medallion@420938e6358288d93ccbdbf1de9ecea975e2e2d2/README.md",
+      "bytes": 3014,
+      "readback": "exact_original_text_and_utf8_bytes_match"
+    },
+    {
+      "path": "receiving/reviews/056a039f/hf-preservation-056a039f-independent-review.json",
+      "uri": "hf://datasets/edithatogo/physiology-medallion@420938e6358288d93ccbdbf1de9ecea975e2e2d2/receiving/reviews/056a039f/hf-preservation-056a039f-independent-review.json",
+      "bytes": 12124,
+      "readback": "exact_original_text_and_utf8_bytes_match"
+    },
+    {
+      "path": "receiving/reviews/056a039f/hf-preservation-056a039f-independent-review.md",
+      "uri": "hf://datasets/edithatogo/physiology-medallion@420938e6358288d93ccbdbf1de9ecea975e2e2d2/receiving/reviews/056a039f/hf-preservation-056a039f-independent-review.md",
+      "bytes": 3927,
+      "readback": "exact_original_text_and_utf8_bytes_match"
+    },
+    {
+      "path": "receiving/reviews/056a039f/hf-preservation-056a039f-tree-evidence.json",
+      "uri": "hf://datasets/edithatogo/physiology-medallion@420938e6358288d93ccbdbf1de9ecea975e2e2d2/receiving/reviews/056a039f/hf-preservation-056a039f-tree-evidence.json",
+      "bytes": 16852,
+      "readback": "exact_original_text_and_utf8_bytes_match"
+    }
+  ],
+  "physiological_payload_transferred": false
+}
