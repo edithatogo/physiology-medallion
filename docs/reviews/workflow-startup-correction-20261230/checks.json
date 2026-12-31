@@ -1,0 +1,23 @@
+{
+  "pyyaml_version": "6.0.3",
+  "yaml_loader": "BaseLoader; syntax/structure checks only, not GitHub server execution",
+  "workflow_yaml_parse_count": 6,
+  "workflow_names": [
+    "bidmc-timestamp-diagnostic.yml",
+    "discovery.yml",
+    "pages.yml",
+    "preserve-research.yml",
+    "research.yml",
+    "source-census.yml"
+  ],
+  "original_diagnostic_yaml_failure_reproduced": {
+    "type": "ScannerError",
+    "message": "mapping values are not allowed here\n  in \"<byte string>\", line 44, column 71:\n     ... equire-hashes --only-binary=:all: -r requirements.lock\n                                         ^"
+  },
+  "pages_parsed_semantics_changed_only_at": "jobs.build.env.PAGES_SITE",
+  "pages_output_path_absent_from_tracked_base": true,
+  "all_permissions_and_deployment_gate_unchanged": true,
+  "exact_two_line_change_confirmed": true,
+  "six_pages_boundary_tests": "Root reports passed; not independently rerun in this narrow review",
+  "source_execution_performed": false
+}

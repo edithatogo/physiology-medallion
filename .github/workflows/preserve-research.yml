@@ -1,0 +1,108 @@
+name: Research archive receiving contracts
+
+on:
+  pull_request:
+    paths:
+      - scripts/research_preservation.py
+      - tests/test_research_preservation.py
+      - .github/workflows/preserve-research.yml
+      - docs/reviews/research-preservation.md
+  push:
+    branches: [main]
+    paths:
+      - scripts/research_preservation.py
+      - tests/test_research_preservation.py
+      - .github/workflows/preserve-research.yml
+      - docs/reviews/research-preservation.md
+  workflow_dispatch:
+    inputs:
+      source:
+        type: choice
+        options: [bidmc, cora120]
+        required: true
+      run_id:
+        type: string
+        required: true
+      run_attempt:
+        type: string
+        required: true
+      artifact_id:
+        type: string
+        required: true
+      source_sha:
+        description: Exact checked-out source SHA from the original execution receipt
+        type: string
+        required: true
+      archive_sha256:
+        description: Exact original Actions ZIP SHA-256 from the artifact API
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-receiving-${{ github.ref }}-${{ inputs.artifact_id || github.run_id }}
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  contracts:
+    name: Research archive synthetic contracts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version-file: .python-version
+      - run: python -m unittest discover -s tests -p test_research_preservation.py -v
+
+  receive:
+    name: Verify original archive; publication held
+    needs: contracts
+    if: >-
+      github.repository == 'edithatogo/physiology-medallion' &&
+      github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version-file: .python-version
+      - name: Receive original bytes and verify declared identities
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE: ${{ inputs.source }}
+          SOURCE_RUN: ${{ inputs.run_id }}
+          SOURCE_ATTEMPT: ${{ inputs.run_attempt }}
+          SOURCE_ARTIFACT: ${{ inputs.artifact_id }}
+          SOURCE_SHA: ${{ inputs.source_sha }}
+          ARCHIVE_SHA256: ${{ inputs.archive_sha256 }}
+        run: |
+          python scripts/research_preservation.py \
+            --source "$SOURCE" --run-id "$SOURCE_RUN" --run-attempt "$SOURCE_ATTEMPT" \
+            --artifact-id "$SOURCE_ARTIFACT" --source-sha "$SOURCE_SHA" \
+            --archive-sha256 "$ARCHIVE_SHA256" --output "$RUNNER_TEMP/research-receiving"
+      - name: Retain metadata-only receiving evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: research-receiving-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/research-receiving/*.json
+          if-no-files-found: error
+          retention-days: 90
+      - name: Record the unresolved public release gate
+        if: always()
+        run: |
+          echo 'Original payload was not published. This job verifies an Actions archive without repacking or interpreting physiological values. Source-specific public-archive eligibility, independent review and durable preservation remain separate gates.' >> "$GITHUB_STEP_SUMMARY"

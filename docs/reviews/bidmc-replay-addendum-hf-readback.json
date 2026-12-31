@@ -1,0 +1,7 @@
+{
+  "observed_at_utc": "2026-12-30T12:06:02.084011+00:00",
+  "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/246197afc1c6ac395973ba74ff8fd8a5601ad762/receiving/original-failures/bidmc-52740064312-attempt-1/replay-completeness-addendum.json",
+  "bytes": 1466,
+  "sha256": "43cf769a83f3a8cd39260d64f23eb8fa3c39645859fb5180032bba9c0382985b",
+  "readback": "matched"
+}

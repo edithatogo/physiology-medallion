@@ -1,0 +1,49 @@
+{
+  "artifact_retention": "ephemeral",
+  "attempt_id": "gh-52751104684-1-873e5792",
+  "comparison_rows": 0,
+  "control_receipts": {
+    "artifact-manifest.json": "929207a3292a2dce9e7d8180aa5bda03cd6297c48820ea64003349dc5e677658",
+    "envelope.json": "8bd5ac0b0049cebb1e4f6cb3070f1aac26e851ed2fc9f239cf796bdf54dfc21c",
+    "execution-receipt.json": "885534261208160e77f92306bd1847401a39f8e139144df466e2856220dee58f",
+    "verification.json": "c765eceb085bb91866c02cc7f7f227a5058d9756ea4192d7fc0ed2447c360b32"
+  },
+  "data_execution_status": "failed",
+  "durable_preservation_verified": false,
+  "duration_seconds": 992.839672356,
+  "execution": {
+    "execution_mode": "github_actions",
+    "github_run_attempt": "1",
+    "github_run_id": "52751104684",
+    "job": "reference-benchmark",
+    "repository": "edithatogo/physiology-medallion",
+    "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52751104684/attempts/1"
+  },
+  "execution_status": "failed",
+  "experiment_id": "bidmc-rates-v1",
+  "failure": {
+    "message": "waveform timestamps must be strictly increasing",
+    "stage": "silver_and_gold",
+    "type": "IntegrityError"
+  },
+  "finished_at": "2026-12-30T13:03:28.090877Z",
+  "limitations": [
+    "Clinical reference-only; no contactless measurement or clinical validation.",
+    "Manual breaths annotate the same impedance trace used by the RR estimator.",
+    "Device numeric agreement is not independent clinical accuracy.",
+    "Annotation sample origin and device timing uncertainty are not source-qualified.",
+    "Execution and artifact verification do not establish scientific validity.",
+    "Artifacts are ephemeral pending permitted durable preservation and independent readback."
+  ],
+  "publication_status": "not_published",
+  "records_processed": 0,
+  "run_id": "sha256:dc0ed11fa7214423cfb25fd9e133c2a2903750299be3edfdbd8f4722f8bbe8fe",
+  "schema_version": 1,
+  "scientific_status": "not_assessed",
+  "source_acquisition_completed": true,
+  "source_objects_preserved": 218,
+  "source_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+  "started_at": "2026-12-30T12:46:55.251201Z",
+  "verification_error": null,
+  "verification_status": "passed"
+}

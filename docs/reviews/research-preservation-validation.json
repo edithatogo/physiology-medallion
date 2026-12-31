@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "activity": "Synthetic research-archive receiver contracts and workflow structure validation only",
+  "executed_at_utc": "2026-12-30T12:36:54.112303Z",
+  "completed_at_utc": "2026-12-30T12:36:54.241531Z",
+  "assessment_date": "2026-12-30",
+  "base_commit": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+  "python_version": "3.12.16",
+  "source_files": [
+    {
+      "path": "scripts/research_preservation.py",
+      "sha256": "880bfdb1509fbb27ec82a1c6651c6bf09d56672a03578d6a54d4489bda62e6c5"
+    },
+    {
+      "path": "tests/test_research_preservation.py",
+      "sha256": "baf9d2ec8763a19274f06067f7f9702c917fbe431af68dd9f4ab1b899dde3b57"
+    },
+    {
+      "path": ".github/workflows/preserve-research.yml",
+      "sha256": "a0dc0908fbc6b2d9a555aae575cda4aaadf09f8b690acfc89cc8ef4424ab79bb"
+    },
+    {
+      "path": "docs/reviews/research-preservation.md",
+      "sha256": "9a685b13eb184ced8c3daf5d72154175f005b23f9f77e5898609b11269a0c536"
+    }
+  ],
+  "test_command": "python -m unittest discover -s tests -p test_research_preservation.py -v",
+  "test_exit_code": 0,
+  "test_count": 13,
+  "original_test_output": "test_api_identity_mismatch_and_archive_replacement_fail (test_research_preservation.ResearchPreservationTests.test_api_identity_mismatch_and_archive_replacement_fail) ... ok\ntest_cora_checks_both_original_and_object_store_copies (test_research_preservation.ResearchPreservationTests.test_cora_checks_both_original_and_object_store_copies) ... ok\ntest_cora_native_checksum_and_frozen_manifest_are_independent_constraints (test_research_preservation.ResearchPreservationTests.test_cora_native_checksum_and_frozen_manifest_are_independent_constraints) ... ok\ntest_failed_attempt_status_is_preserved (test_research_preservation.ResearchPreservationTests.test_failed_attempt_status_is_preserved) ... ok\ntest_honestly_reinventoried_but_altered_native_source_fails_expected_hash (test_research_preservation.ResearchPreservationTests.test_honestly_reinventoried_but_altered_native_source_fails_expected_hash) ... ok\ntest_local_cli_refuses_before_network_or_output_and_json_is_strict (test_research_preservation.ResearchPreservationTests.test_local_cli_refuses_before_network_or_output_and_json_is_strict) ... ok\ntest_missing_hidden_frozen_input_fails_even_when_api_zip_digest_matches (test_research_preservation.ResearchPreservationTests.test_missing_hidden_frozen_input_fails_even_when_api_zip_digest_matches) ... ok\ntest_original_transfer_has_exact_bounds_and_refuses_overwrite (test_research_preservation.ResearchPreservationTests.test_original_transfer_has_exact_bounds_and_refuses_overwrite) ... ok\ntest_publication_always_refuses_without_exact_review_even_if_canonical_admitted (test_research_preservation.ResearchPreservationTests.test_publication_always_refuses_without_exact_review_even_if_canonical_admitted) ... ok\ntest_supported_post_inventory_site_is_bound_to_its_hashes (test_research_preservation.ResearchPreservationTests.test_supported_post_inventory_site_is_bound_to_its_hashes) ... ok\ntest_unexplained_extra_or_missing_control_is_rejected (test_research_preservation.ResearchPreservationTests.test_unexplained_extra_or_missing_control_is_rejected) ... ok\ntest_unsafe_paths_symlinks_duplicate_names_and_resource_bounds_fail (test_research_preservation.ResearchPreservationTests.test_unsafe_paths_symlinks_duplicate_names_and_resource_bounds_fail) ... ok\ntest_valid_bidmc_inventory_keeps_source_trigger_and_publication_distinct (test_research_preservation.ResearchPreservationTests.test_valid_bidmc_inventory_keeps_source_trigger_and_publication_distinct) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.029s\n\nOK\n",
+  "validation_duration_seconds": 0.13205,
+  "workflow_validation": {
+    "yaml_parser": "PyYAML",
+    "yaml_parser_version": "6.0.3",
+    "loader": "BaseLoader",
+    "parsed": true,
+    "receiving_main_only": true,
+    "manual_only": true,
+    "permissions_read_only": true,
+    "uploaded_files_metadata_json_only": true,
+    "publishing_job_present": false,
+    "GitHub_receiving_CI": "pending"
+  },
+  "real_source_archives_opened": 0,
+  "live_archive_transfers": 0,
+  "physiological_analysis_executed": false,
+  "source_publication_gates_promoted": false,
+  "durable_archive_preservation": "not_performed",
+  "platform_immutability": "not_assessed_or_changed",
+  "independent_review": "pending",
+  "scientific_qualification": "not_assessed_by_synthetic_tests"
+}

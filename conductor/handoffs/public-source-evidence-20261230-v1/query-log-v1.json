@@ -1,0 +1,54 @@
+{
+  "schema_version": "physiology.source-review-query-log.v1",
+  "assessed_on": "2026-12-30",
+  "scope": "Manual primary-source verification and nonduplicating delta to existing SearchRight work; not an executed systematic census",
+  "searchright_executed_by_this_agent": false,
+  "queries_executed": [
+    "\"18599983\" radar dataset",
+    "\"12186516\" radar dataset",
+    "\"s41597-026-07016-6\"",
+    "\"OMuSense-23\" dataset",
+    "site.nature.com/articles/s41597-026-07016-6 \"Data availability\"",
+    "\"OMuSense-23\" \"license\"",
+    "\"A dataset of clinically recorded radar\" \"30\" \"healthy\"",
+    "site.zenodo.org radar ECG respiration dataset 24 GHz dataset",
+    "\"12186516\" \"CC BY\"",
+    "\"120 GHz\" \"dataset\" \"zenodo\"",
+    "\"12705176\" \"Creative Commons\"",
+    "\"OMuSense-23\" \"processed\" signals",
+    "\"Multi-frequency continuous-wave radar dataset\" \"Scientific Data\"",
+    "\"Medical radar signal dataset\" \"6rp6wrd2pr\"",
+    "site.zenodo.org/records/23055388",
+    "\"21869774\" \"Files\"",
+    "\"6rp6wrd2pr\" \"files\""
+  ],
+  "failed_direct_retrievals": [
+    {"url": "https://zenodo.org/api/records/18599983", "outcome": "HTTP 403", "consequence": "Reused previous owning-workstream metadata; no additional acquisition claim"},
+    {"url": "https://zenodo.org/api/records/12705176", "outcome": "HTTP 403", "consequence": "Reused previous owning-workstream evidence; no duplicate record"},
+    {"url": "https://data.mendeley.com/datasets/6rp6wrd2pr/2", "outcome": "HTTP 403 from shell; indexed and rendered primary web metadata accessible", "consequence": "Exact file inventory remains unresolved"},
+    {"url": "https://zenodo.org/api/records/23055388", "outcome": "HTTP 403", "consequence": "DataCite exact-version metadata available; native release inventory unresolved"}
+  ],
+  "successful_metadata_retrievals": [
+    {"url": "https://api.figshare.com/v2/articles/12186516", "status": 200, "local_file": "figshare-12186516-metadata.json", "stored_representation": "parsed JSON reserialized with indent=2"},
+    {"url": "https://api.datacite.org/dois/10.6084/m9.figshare.12186516.v2", "status": 200, "local_file": "radar24-datacite.json", "stored_representation": "parsed JSON reserialized with indent=2"},
+    {"url": "https://api.datacite.org/dois/10.17632/6rp6wrd2pr.2", "status": 200, "local_file": "medical-radar-datacite.json", "stored_representation": "parsed JSON reserialized with indent=2"},
+    {"url": "https://api.datacite.org/dois/10.5281/zenodo.21869774", "status": 200, "local_file": "multifrequency-datacite.json", "stored_representation": "parsed JSON reserialized with indent=2"},
+    {"url": "https://api.datacite.org/dois/10.5281/zenodo.23055388", "status": 200, "local_file": "multifrequency-v3-datacite.json", "stored_representation": "unmodified HTTP response bytes", "receipt": "supplemental-retrievals.json"}
+  ],
+  "primary_evidence_not_new_work": [
+    "Age-balanced source release semantics already recorded",
+    "EMPD nine-part release and laser/event distinction already recorded",
+    "MMECG institutional agreement and partial release already recorded",
+    "PhysDrive fork/upstream and public/raw distinction already recorded",
+    "OMuSense processed-only and missing independent reference already recorded",
+    "Paediatric stereo acoustic study is author-request data and sound classification, already recorded",
+    "CORA 120 GHz public mirror and representation already more fully verified by first-slice workstream"
+  ],
+  "limitations": [
+    "No recall or comprehensive coverage estimate",
+    "No new raw physiological data accessed",
+    "No model training or numerical experiment",
+    "Two added candidates have unresolved exact-object inventories",
+    "No source was admitted by this agent"
+  ]
+}

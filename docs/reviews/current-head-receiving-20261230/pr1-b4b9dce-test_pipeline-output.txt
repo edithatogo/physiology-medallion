@@ -1,0 +1,14 @@
+test_actions_gate_precedes_output_or_acquisition (test_pipeline.PipelineTests.test_actions_gate_precedes_output_or_acquisition) ... ok
+test_definition_identity_stable_across_attempts (test_pipeline.PipelineTests.test_definition_identity_stable_across_attempts) ... ok
+test_denied_or_unknown_analysis_blocks_acquisition_and_estimation (test_pipeline.PipelineTests.test_denied_or_unknown_analysis_blocks_acquisition_and_estimation) ... ok
+test_failed_acquisition_retains_verified_failure_receipt (test_pipeline.PipelineTests.test_failed_acquisition_retains_verified_failure_receipt) ... ok
+test_later_record_failure_retains_completed_record_windows (test_pipeline.PipelineTests.test_later_record_failure_retains_completed_record_windows) ... ok
+test_native_tables_windows_summary_and_shared_verifier (test_pipeline.PipelineTests.test_native_tables_windows_summary_and_shared_verifier) ... ok
+test_numeric_threshold_invalid_counts_and_irregular_grid (test_pipeline.PipelineTests.test_numeric_threshold_invalid_counts_and_irregular_grid) ... ok
+test_origin_boundary_sensitivity_and_disagreement_retained (test_pipeline.PipelineTests.test_origin_boundary_sensitivity_and_disagreement_retained) ... ok
+test_verified_partial_acquisition_is_preserved_in_failed_attempt (test_pipeline.PipelineTests.test_verified_partial_acquisition_is_preserved_in_failed_attempt) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.951s
+
+OK

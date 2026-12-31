@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "status": "diagnosed_transport_timeout; benchmark_not_executed",
+  "scope": "Read-only original failure metadata and frozen code/manifest inspection; no physiological analysis or payload acquisition",
+  "run": {
+    "id": 52747252860,
+    "attempt": 1,
+    "url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52747252860",
+    "job_id": 163260641729,
+    "job_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52747252860/job/163260641729",
+    "source_revision": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f"
+  },
+  "artifact": {
+    "id": 18241140741,
+    "bytes": 76477,
+    "sha256": "cd8f65e7a8ad590831591616f7714980112dafc2a84fc53c6c81968c99e45b29",
+    "url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52747252860/artifacts/18241140741",
+    "contents": "Control metadata, frozen configuration, source catalogue and generated failure view; no Bronze/Silver/Gold physiological payload"
+  },
+  "failing_object": {
+    "cached": false,
+    "dataset_id": "physionet:bidmc",
+    "event": "started",
+    "max_attempts": 3,
+    "observed_at": "2026-12-30T12:29:14.525280Z",
+    "path": "LICENSE",
+    "sha256": "76576a17b505dce71773415a18e965982bc8c0c9a60da71f1adb9df7644332a0",
+    "url": "https://physionet.org/files/bidmc/1.0.0/LICENSE"
+  },
+  "request_policy": {
+    "method": "GET",
+    "timeout_seconds": 60,
+    "max_attempts": 3,
+    "backoff_seconds": [
+      2,
+      4
+    ],
+    "transient_http_retry_codes": [
+      502,
+      503,
+      504
+    ],
+    "user_agent": "physiology-medallion-research-intake/1",
+    "redirects_allowed": false,
+    "sha256_required": true,
+    "max_file_bytes": 8000000,
+    "max_total_bytes": 250000000
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "observed_event": "retrying",
+      "event_at": "2026-12-30T12:30:14.719253Z",
+      "interval_since_prior_event_seconds": 60.193973,
+      "preceding_declared_backoff_seconds": 0,
+      "approx_request_elapsed_seconds": 60.193973,
+      "duration_caveat": "Derived from journal event timestamps minus declared preceding backoff; not instrumented request-start or socket timing.",
+      "http_status": null,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "attempt": 2,
+      "observed_event": "retrying",
+      "event_at": "2026-12-30T12:31:16.774155Z",
+      "interval_since_prior_event_seconds": 62.054902,
+      "preceding_declared_backoff_seconds": 2,
+      "approx_request_elapsed_seconds": 60.054902,
+      "duration_caveat": "Derived from journal event timestamps minus declared preceding backoff; not instrumented request-start or socket timing.",
+      "http_status": null,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "attempt": 3,
+      "observed_event": "failed",
+      "event_at": "2026-12-30T12:32:20.849269Z",
+      "interval_since_prior_event_seconds": 64.075114,
+      "preceding_declared_backoff_seconds": 4,
+      "approx_request_elapsed_seconds": 60.075114,
+      "duration_caveat": "Derived from journal event timestamps minus declared preceding backoff; not instrumented request-start or socket timing.",
+      "http_status": null,
+      "error_type": "AcquisitionError",
+      "error": "LICENSE failed after 3 download attempt(s): URLError: <urlopen error timed out>"
+    }
+  ],
+  "result": {
+    "verified_objects": 0,
+    "verified_bytes": 0,
+    "records_processed": 0,
+    "comparison_rows": 0,
+    "journal_duration_seconds": 186.323989,
+    "execution_duration_seconds": 186.463746924,
+    "source_acquisition_completed": false,
+    "scientific_status": "not_assessed"
+  },
+  "attribution": {
+    "established": "Transport timeout while opening the first approved metadata object in the hosted job. Retry limit and backoff operated as implemented.",
+    "http_status": "No HTTP status was emitted; all caught errors identify URLError timeout. This is not evidence of HTTP 403/429, a 5xx response, or an explicit access block.",
+    "server_vs_network": "Unresolved: the journal has no DNS/connect/TLS/server-response phase timing. Do not attribute specifically to PhysioNet, the runner, DNS, TLS or an intermediary.",
+    "code": "Frozen intake and pipeline hashes match pinned b4b9dce source. Current be9eec intake is byte-identical. No implementation defect is established by these timeouts.",
+    "admission": "Frozen acquisition admission is true, required analytical disposition matched, source URL/path/hash checks passed far enough to begin LICENSE. No admission exception occurred.",
+    "data": "No verified source bytes and no waveform requests; format, timing, participant linkage, QC and numerical analyses were not reached.",
+    "cache": "Restore was a miss; save action succeeded with a 261-byte cache archive. With zero verified objects, this does not demonstrate verified-object cache recovery.",
+    "separate_artifact_defect": "18 of 19 manifest entries are present and hash/size correct; frozen/.python-version is absent. Four control receipt hashes match. The upload log explicitly used include-hidden-files:false. This is separate from acquisition and cannot be counted as complete bundle replay."
+  },
+  "current_head": {
+    "sha": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+    "intake_identical": true,
+    "hidden_file_fix_note": "Parent reports the hidden-upload declaration correction is present at this head; complete new artifact readback remains required."
+  },
+  "recommendation": [
+    "No speculative source, hash, rights, endpoint, credential, retry-limit or timeout change is justified by this evidence.",
+    "Use an already-running current-head attempt before dispatching duplicates. If no diagnostic attempt is active, make one bounded documentation-only hosted check of the same pinned LICENSE and README URLs using the unchanged download guards; preserve whether failure occurs before an HTTP response.",
+    "Resume the benchmark only when that path can retrieve and verify the approved documentation. If the transport failure persists, record the hosted source-access dependency as blocked and continue independent eligible work.",
+    "Preserve this original failure ZIP unchanged. Verify the complete declared inventory on the next corrected upload; receiving an exact ZIP is not equivalent to complete bundle replay."
+  ],
+  "actions": {
+    "repository_modified": false,
+    "tests_executed": 0,
+    "physiological_payload_downloaded": false,
+    "physiological_analysis_executed": false,
+    "provider_probe_performed": false,
+    "remote_write_performed": false,
+    "workflow_dispatched": false
+  }
+}

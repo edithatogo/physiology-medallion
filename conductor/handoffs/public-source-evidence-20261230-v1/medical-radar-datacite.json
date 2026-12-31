@@ -1,0 +1,152 @@
+{
+  "data": {
+    "id": "10.17632/6rp6wrd2pr.2",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.17632/6rp6wrd2pr.2",
+      "prefix": "10.17632",
+      "suffix": "6rp6wrd2pr.2",
+      "identifiers": [],
+      "alternateIdentifiers": [],
+      "creators": [
+        {
+          "name": "Keisuke Edanami",
+          "affiliation": [],
+          "nameIdentifiers": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "Medical radar signal dataset"
+        }
+      ],
+      "publisher": "Mendeley",
+      "container": {},
+      "publicationYear": 2021,
+      "subjects": [],
+      "contributors": [
+        {
+          "name": "Keisuke Edanami",
+          "contributorType": "Other",
+          "affiliation": [],
+          "nameIdentifiers": []
+        }
+      ],
+      "dates": [
+        {
+          "date": "2021-11-29T13:52:47.535",
+          "dateType": "Issued"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.17632/6rp6wrd2pr",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "Data information\nSubjects : 9 subjects (5 males, 4 females, mean age 24\u00b15 years)\nData format : raw signals (.lvm & .csv files.)\nFile structure : The first 22 lines comprised a header. The variable names were displayed on line 23 in each column. After line 24, the signals were displayed. The information stored in each column was as follows: column 1: time; column 2: 24 GHz radar I-channel; column 3: 24 GHz radar Q-channel; column 4: 10 GHz radar I-channel; column 5: respiratory band signal; and column 6: ECG signal.\nSampling rate : 1000 Hz\nMeasurement time : 10 min\n\nAlso refer to the MATLAB code that pre-processes the signals and calculates the respiration rate and heart rates.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMTc2MzIvNlJQNldSRDJQUi4yPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+S2Vpc3VrZSBFZGFuYW1pPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+TWVkaWNhbCByYWRhciBzaWduYWwgZGF0YXNldDwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5NZW5kZWxleTwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyMTwvcHVibGljYXRpb25ZZWFyPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iRGF0YXNldCI+RGF0YXNldDwvcmVzb3VyY2VUeXBlPgogIDxjb250cmlidXRvcnM+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJPdGhlciI+CiAgICAgIDxjb250cmlidXRvck5hbWU+S2Vpc3VrZSBFZGFuYW1pPC9jb250cmlidXRvck5hbWU+CiAgICA8L2NvbnRyaWJ1dG9yPgogIDwvY29udHJpYnV0b3JzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJJc3N1ZWQiPjIwMjEtMTEtMjlUMTM6NTI6NDcuNTM1PC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuMTc2MzIvNnJwNndyZDJwcjwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHNpemVzLz4KICA8Zm9ybWF0cy8+CiAgPHZlcnNpb24vPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cz5DcmVhdGl2ZSBDb21tb25zIEF0dHJpYnV0aW9uIDQuMCBJbnRlcm5hdGlvbmFsPC9yaWdodHM+CiAgICA8cmlnaHRzLz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5EYXRhIGluZm9ybWF0aW9uClN1YmplY3RzIDogOSBzdWJqZWN0cyAoNSBtYWxlcywgNCBmZW1hbGVzLCBtZWFuIGFnZSAyNMKxNSB5ZWFycykKRGF0YSBmb3JtYXQgOiByYXcgc2lnbmFscyAoLmx2bSAmYW1wOyAuY3N2IGZpbGVzLikKRmlsZSBzdHJ1Y3R1cmUgOiBUaGUgZmlyc3QgMjIgbGluZXMgY29tcHJpc2VkIGEgaGVhZGVyLiBUaGUgdmFyaWFibGUgbmFtZXMgd2VyZSBkaXNwbGF5ZWQgb24gbGluZSAyMyBpbiBlYWNoIGNvbHVtbi4gQWZ0ZXIgbGluZSAyNCwgdGhlIHNpZ25hbHMgd2VyZSBkaXNwbGF5ZWQuIFRoZSBpbmZvcm1hdGlvbiBzdG9yZWQgaW4gZWFjaCBjb2x1bW4gd2FzIGFzIGZvbGxvd3M6IGNvbHVtbiAxOiB0aW1lOyBjb2x1bW4gMjogMjQgR0h6IHJhZGFyIEktY2hhbm5lbDsgY29sdW1uIDM6IDI0IEdIeiByYWRhciBRLWNoYW5uZWw7IGNvbHVtbiA0OiAxMCBHSHogcmFkYXIgSS1jaGFubmVsOyBjb2x1bW4gNTogcmVzcGlyYXRvcnkgYmFuZCBzaWduYWw7IGFuZCBjb2x1bW4gNjogRUNHIHNpZ25hbC4KU2FtcGxpbmcgcmF0ZSA6IDEwMDAgSHoKTWVhc3VyZW1lbnQgdGltZSA6IDEwIG1pbgoKQWxzbyByZWZlciB0byB0aGUgTUFUTEFCIGNvZGUgdGhhdCBwcmUtcHJvY2Vzc2VzIHRoZSBzaWduYWxzIGFuZCBjYWxjdWxhdGVzIHRoZSByZXNwaXJhdGlvbiByYXRlIGFuZCBoZWFydCByYXRlcy48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPgo=",
+      "url": "https://data.mendeley.com/datasets/6rp6wrd2pr/2",
+      "contentUrl": null,
+      "metadataVersion": 2,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "api",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 6,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2024-11",
+          "total": 6
+        }
+      ],
+      "downloadCount": 0,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2024-11",
+          "total": 0
+        }
+      ],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2021-11-29T13:52:49.000Z",
+      "registered": "2021-11-29T13:52:49.000Z",
+      "published": "2021",
+      "updated": "2024-12-01T03:38:02.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "bl.mendeley",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "elsevier",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.17632/6rp6wrd2pr.2",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

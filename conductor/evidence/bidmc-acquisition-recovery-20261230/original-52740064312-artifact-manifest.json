@@ -1,0 +1,99 @@
+{
+  "durable_preservation_verified": false,
+  "files": [
+    {
+      "path": "definition.json",
+      "sha256": "06f8840a32a68d94fcae7e08f6d087ee85c31af4ef8e3c7536b3d93faa7a6eb2",
+      "size_bytes": 2704
+    },
+    {
+      "path": "environment.json",
+      "sha256": "7b10483eb9f19694531c97a94fdbdfb58aa3988c153a3ebf691fb38f786f88d5",
+      "size_bytes": 588
+    },
+    {
+      "path": "execution-receipt.json",
+      "sha256": "04ce411405ec6ac7b839c7e25690e5be92d859f0701aa709fa204033b28db2b5",
+      "size_bytes": 1635
+    },
+    {
+      "path": "frozen/.python-version",
+      "sha256": "a05e0074505ce29f25abf3aebe4f7218d28e98411822f199e3272740be4e363c",
+      "size_bytes": 8
+    },
+    {
+      "path": "frozen/conductor/pipeline.json",
+      "sha256": "c7796862751ecea338323adb5552a630df3b9009df30f7ca57ce9445882ad1f0",
+      "size_bytes": 1936
+    },
+    {
+      "path": "frozen/docs/architecture.mmd",
+      "sha256": "3f492c9fa22a098413137732f2e3aa4958a661b63821c86bcb535eed94faef70",
+      "size_bytes": 936
+    },
+    {
+      "path": "frozen/docs/domain-model.mmd",
+      "sha256": "0825bef50c2c38548e41652edb669ab590e5bbbb570c6df24730bf9a4f1bf3ec",
+      "size_bytes": 1251
+    },
+    {
+      "path": "frozen/docs/pipeline.bpmn",
+      "sha256": "bc0fbd6314b915831b0f7fc2eccb62c9b88a644ca48f678153b46eeeb11b1e18",
+      "size_bytes": 5496
+    },
+    {
+      "path": "frozen/experiments/bidmc-rates-v1/admission.json",
+      "sha256": "f92901b7110a8ea631ccb648b15d76b92923b68f3ba3b33c9fb9fa7f8b74152a",
+      "size_bytes": 1487
+    },
+    {
+      "path": "frozen/experiments/bidmc-rates-v1/inputs.json",
+      "sha256": "d2bcf38570f5866eb30e27b82b01f415ef17a57343ec9ea67e3eb1fbcdd96391",
+      "size_bytes": 83309
+    },
+    {
+      "path": "frozen/experiments/bidmc-rates-v1/parameters.json",
+      "sha256": "26c2ee311e548193e33156320bf5dac29e33c1aabddcafc4643d549b3c7cc641",
+      "size_bytes": 2155
+    },
+    {
+      "path": "frozen/experiments/bidmc-rates-v1/protocol.md",
+      "sha256": "78bcd549a54ba57a709753f8d471fe6a77743ba5603d279c0d0d87ea92fafb09",
+      "size_bytes": 7610
+    },
+    {
+      "path": "frozen/implementation-manifest.json",
+      "sha256": "7ea04c423810923653670ed7e992f7cd673acdb2b9202f771b1cec21f6c9d135",
+      "size_bytes": 887
+    },
+    {
+      "path": "frozen/pyproject.toml",
+      "sha256": "38d12eb80c6bd45cd6c15e1aa80db5881b4e2ef9d99e031f5c0793289fd1a9bf",
+      "size_bytes": 323
+    },
+    {
+      "path": "frozen/requirements.lock",
+      "sha256": "fb23d9e7285de4f51eef987a7993d7fa3e0de582a1292f3c883eed7546747b55",
+      "size_bytes": 15678
+    },
+    {
+      "path": "frozen/schemas/recording.schema.json",
+      "sha256": "dc2f5cfad5a3b75db39ab061259cad8e154835c3ec8ce332415f9d7b77b7837c",
+      "size_bytes": 13030
+    },
+    {
+      "path": "frozen/vendor/repository_standards/provenance.json",
+      "sha256": "acffab54142539706e74297cec61033ad1daae13daf8695142288c509de37b8c",
+      "size_bytes": 2096
+    },
+    {
+      "path": "start-receipt.json",
+      "sha256": "d2b2689d3287434f0a41ab51f3a772abb6b5c77e95731e34d500bdb712e1331b",
+      "size_bytes": 730
+    }
+  ],
+  "retention": "ephemeral",
+  "schema_version": 1,
+  "scope": "Data and prospective inputs; envelope, verification and final execution are separate control receipts.",
+  "total_bytes": 141859
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "0.1.0",
+  "dataset_id": "cora:vitalsense120",
+  "source_version": "1.3",
+  "reviewed_on": "2026-12-30",
+  "status": "documented_mapping_implemented; actual_source_MAT_inspection_pending",
+  "evidence": [
+    {
+      "url": "https://github.com/Rc-W024/VS_DATASET/blob/main/VS_separation.m",
+      "git_blob_sha1": "2803513a3987d7571d5baf25fea86c8d44f2ca11"
+    },
+    {
+      "url": "https://github.com/Rc-W024/VS_DATASET/blob/main/PlotVS.m",
+      "git_blob_sha1": "67f50831a3d86aedfd6461226b0d4246d41cfbf2"
+    },
+    {
+      "url": "https://github.com/Rc-W024/VS_DATASET/blob/main/TechValidation.m",
+      "git_blob_sha1": "c3a62d384570e9b582f275dd78790f12c2db88de"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41597-026-07016-6"
+    }
+  ],
+  "source_documentation": {
+    "url": "https://dataverse.csuc.cat/api/access/datafile/403817",
+    "size_bytes": 8486,
+    "md5": "5bfe5cdf1dbdeb379fde075cd7331ec8",
+    "integrity_verified": true,
+    "rights_basis": "Dataset API licence is authoritative; README license text is an unfilled template."
+  },
+  "radar": {
+    "path": "VSxx/VSxx_{Resting|Apnea}.mat",
+    "value_field": "VitalSig",
+    "unit": "mm",
+    "origin": "author_derived_displacement",
+    "clock_field": "Radar.t_frame",
+    "sample_rate_hz_field": "Radar.fs",
+    "optional_period_seconds_field": "T_frame",
+    "raw_ADC_present_in_human_release": false
+  },
+  "reference": {
+    "path": "VSxx/VSxx_{Resting|Apnea}_Mindray.mat",
+    "channels": {
+      "ecg_lead2": "Fs_ecg",
+      "ecg_lead3": "Fs_ecg",
+      "ecg_leadv1": "Fs_ecg",
+      "respiration": "Fs_resp",
+      "pleth": "Fs_pleth"
+    },
+    "time_convention": "Author PlotVS.m constructs arange(1,n+1)/source_Fs separately for each channel; it is derived relative time, not measured inter-device alignment.",
+    "amplitude_units": "unknown in inspected scripts; no amplitude calibration assumed",
+    "respiration_measurement": "impedance effort, not airflow",
+    "ecg_origin": "author high-pass preprocessing reported in paper"
+  },
+  "workbook": {
+    "file_id": 403509,
+    "original_filename": "Subject Information.xlsx",
+    "original_size_bytes": 35069,
+    "url": "https://dataverse.csuc.cat/api/access/datafile/403509?format=original",
+    "md5": "4c6d26dbdb42c0dac85eeb64a0fcac57",
+    "default_ingested_filename": "Subject Information.tab",
+    "default_ingested_size_bytes": 22189,
+    "selected_representation": "uploaded_original",
+    "downloaded_locally": false
+  },
+  "implementation": {
+    "cli": "python -m physiology_medallion.radar --manifest catalogue/cora120-objects-1.3.json --output <attempt-directory>",
+    "execution_environment": "GitHub Actions only",
+    "scope": "Source acquisition and MAT variable/shape/sampling metadata inspection; no physiological estimates",
+    "dependencies": [
+      "numpy==2.3.5",
+      "scipy==1.17.0"
+    ],
+    "receipt_files": [
+      "acquisition-journal.jsonl",
+      "intake-receipt.json",
+      "mat-inspection.json",
+      "attempt.json"
+    ],
+    "maximum_file_bytes": 2000000,
+    "maximum_total_bytes": 40000000
+  },
+  "benchmark_status": "held",
+  "scientific_qualification": "not_assessed",
+  "waveform_recordings_acquired_locally": 0,
+  "unresolved": [
+    "Actual per-record file encodings, array shapes, sampling metadata and consistency await Actions execution.",
+    "No task-specific timing qualification, participant-split protocol or baseline comparison is established.",
+    "Published post-hoc correlation lag is not an independent device timing accuracy bound."
+  ]
+}

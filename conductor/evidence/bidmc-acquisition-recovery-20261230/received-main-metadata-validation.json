@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1.0",
+  "executed_at_utc": "2026-12-30T12:10:11.900844Z",
+  "source_assessed_on": "2026-12-30",
+  "activity": "metadata_schema_scope_and_hash_verification_only",
+  "passed": true,
+  "source_count": 12,
+  "query_count": 40,
+  "preserved_original_metadata_receipts": 14,
+  "manifest_objects_verified": 23,
+  "catalogue_sha256": "2497bb1773f81ae1e3e014436e5bf130765c093da5bcd62eea7eb9f2c8b3b807",
+  "schema_sha256": "0dfbb1b3e83f60eb5c1918a37414021a861433a87f63e8bc88f6312d1efaddfc",
+  "manifest_sha256": "991d427da7567ae804e3704427fd1641ce9ac6302accf7bfb10f7d1168191f6e",
+  "validator_sha256": "54f5981bf0825540ccbf51e8c08d6d000592f8813a16c8c14c4c6cc9f6611a11",
+  "schema_validator": "fastjsonschema==2.21.2",
+  "physical_source_objects_acquired_by_package": 0,
+  "physiological_analysis": "not_executed",
+  "scientific_qualification": "none",
+  "receiving_ci": "not_established_by_this_receipt",
+  "durable_preservation": "not_established_by_this_receipt"
+}

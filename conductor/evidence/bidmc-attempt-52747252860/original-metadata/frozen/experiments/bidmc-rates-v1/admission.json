@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "dataset_id": "physionet:bidmc",
+  "source_version": "1.0.0",
+  "source_doi": "10.13026/C2208R",
+  "acquisition": true,
+  "analysis": "conditional_on_verified_bytes_participant_linkage_and_qc",
+  "scope": "BIDMC reference-only non-fitted descriptive rate benchmark",
+  "database_license": "ODC-By-1.0",
+  "source_terms": [
+    "https://physionet.org/content/bidmc/1.0.0/",
+    "https://physionet.org/content/bidmc/view-license/1.0.0/",
+    "https://physionet.org/files/bidmc/1.0.0/LICENSE",
+    "https://archive.physionet.org/copying.shtml#data"
+  ],
+  "disposition_basis": "Public open release; database attribution licence plus original PhysioNet source-copying conditions reviewed against primary source metadata on 2026-12-30.",
+  "redistribution": "Original unmodified release objects with source attribution and LICENSE; derivatives use distinct names and modification notice.",
+  "publication": "Research outputs require independent result review; acquisition is not scientific admission or publication approval.",
+  "model_weights": "Not admitted in this slice; no model training occurs.",
+  "privacy": "Released deidentified public data only; no reidentification or cross-dataset person linking.",
+  "required_attribution": "Pimentel MAF et al. (2016), BIDMC PPG and Respiration Dataset (v1.0.0), PhysioNet, doi:10.13026/C2208R; original source notices retained.",
+  "review": "Agent source-rights review; not institutional or legal certification."
+}

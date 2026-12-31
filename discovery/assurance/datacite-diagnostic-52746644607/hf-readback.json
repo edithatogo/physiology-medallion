@@ -1,0 +1,38 @@
+{
+  "activity": "Independent immutable-revision full byte readback of public discovery metadata only",
+  "readback_started_at_utc": "2026-12-30T12:42:22.488064Z",
+  "readback_completed_at_utc": "2026-12-30T12:42:32.141523Z",
+  "repository": "datasets/edithatogo/physiology-medallion",
+  "revision": "35a693e46ae13d62764e27045ec5070b5e634499",
+  "files": [
+    {
+      "path": "discovery/runs/52746644607/attempt-1/README.md",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/README.md",
+      "size_bytes": 791,
+      "sha256": "f9bfdbd6f7058bec7b7f3b6bef0008c38168a4f99f28e8c13003f999611c55df",
+      "expected_git_blob_oid": "51af8193af6e4cb7fc2cc95551e804204ccef07d",
+      "git_blob_oid_verified": true
+    },
+    {
+      "path": "discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/datacite-diagnostic-52746644607.zip",
+      "size_bytes": 17050,
+      "sha256": "425392e6b08c592a8f8386a35d0357a7afdc16280b824ef29af493f922ee7833",
+      "expected_git_blob_oid": null,
+      "git_blob_oid_verified": null
+    },
+    {
+      "path": "discovery/runs/52746644607/attempt-1/preservation-manifest.json",
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/35a693e46ae13d62764e27045ec5070b5e634499/discovery/runs/52746644607/attempt-1/preservation-manifest.json",
+      "size_bytes": 2578,
+      "sha256": "1f36c933917e6516551bc0bbd1efe62ddf3989a8e68fba3d86b90c981a7b8112",
+      "expected_git_blob_oid": "56ab90aef31c15517111a551159ef46d05cc8cde",
+      "git_blob_oid_verified": true
+    }
+  ],
+  "original_actions_zip_bytes_equal": true,
+  "original_zip_sha256": "425392e6b08c592a8f8386a35d0357a7afdc16280b824ef29af493f922ee7833",
+  "admissions_granted": false,
+  "new_queries_executed": false,
+  "physiological_data_acquired": false
+}

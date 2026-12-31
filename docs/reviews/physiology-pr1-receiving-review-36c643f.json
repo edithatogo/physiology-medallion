@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "review_type": "independent_agent_receiving_readiness_review",
+  "reviewed_at_utc": "2026-12-30T12:03:17.292011Z",
+  "repository": "https://github.com/edithatogo/physiology-medallion",
+  "pull_request": "https://github.com/edithatogo/physiology-medallion/pull/1",
+  "candidate_head": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+  "observed_base": "731ae18a658877f236f7c71dbe3153b82eeb2ef8",
+  "pr_metadata_observed_at_utc": "2026-12-30T12:02:06.676Z",
+  "observed_pr_state": "open",
+  "observed_mergeable_state": "blocked",
+  "scope": "Additional software/integration blockers in current PR1, using source, metadata, original receipts and existing test evidence only. No source signal arrays loaded or physiological analyses executed.",
+  "excluded_owned_work": [
+    "BIDMC transient acquisition recovery",
+    "Census branch integration",
+    "Durable source preservation mechanism"
+  ],
+  "reviewed_file_sha256": {
+    "AGENTS.md": "d446f75287ad7bca965987ed7c6a384f289deaf3c2624f74ec69721938384425",
+    "conductor/README.md": "667673a021a5e7ae2cb1cbcec8e9dbe7e3c715c7a7b1d38caa4ca63761da87a3",
+    "conductor/readiness.json": "8a4bacfbf9a711aa0e00ba5e06b59f667cde76dcb2cb3272c6c51b626961f86b",
+    ".github/workflows/research.yml": "f144ee600925e831857199292ef9a93a8f9ec25b2258a87ff358058f85a15f3c",
+    "src/physiology_medallion/pipeline.py": "2d671d349bd64e9d45cd474fd3aa6ca86072330a4fce1040afc16a70c185c941",
+    "src/physiology_medallion/intake.py": "38f9d87462d0b7d4fb4e695374b1d8f5cc3ab2316398c5c217f6bf442b2b508a",
+    "src/physiology_medallion/baselines.py": "13038e97bcac62d1dc42ecee6ca0897863288425ec8310457bb170dcc3c4b998",
+    "src/physiology_medallion/radar.py": "3b5ef8e2a6209c047bd2e3edb3e882269b6a5bd225dcd37e332606429368f759",
+    "scripts/build_site.py": "167dce8282f6e931c1de9c61f8aea51cc4cbdb70a4b728d3fe28d38c6bb55cb9",
+    "tests/test_pipeline.py": "fcc9770b7bb5f80fff0b5baf43e0ff240f800ad7d10cb531063d76b1c213f792",
+    "tests/test_radar.py": "c4ad47de2d98c1272f0810700daa7e5b64974cc6babb05373afd56fd4c851ce8",
+    "tests/test_baselines.py": "9db72bb8848fa098353cc4d0237b129e8af0185d98465829e564032f68ec48fa",
+    "tests/test_site.py": "53b2f5b940d5120562e3e1a52b92bac792e894248d1cb4ff6857847a8e04e79d",
+    "docs/reviews/pipeline-review.md": "a0ac0bfe6cd55df132751f459912d03261e4ee525d3ab7d55388606c53014559",
+    "docs/reviews/intake-ci-review.md": "8c9525ffd6c0e3013d83314487b100ba846c6efdf376ebf297d1ec06560e2900",
+    "docs/reviews/baseline-followup-review.md": "b3ffbeecd37b47d2e410cc35a5b1fb1677d985ffe94c4e8f2cf0c4a464ec9dca",
+    "experiments/bidmc-rates-v1/protocol.md": "78bcd549a54ba57a709753f8d471fe6a77743ba5603d279c0d0d87ea92fafb09",
+    "experiments/bidmc-rates-v1/parameters.json": "26c2ee311e548193e33156320bf5dac29e33c1aabddcafc4643d549b3c7cc641"
+  },
+  "conclusion": "One additional artifact-completeness blocker identified at the reviewed head; repair assigned to the existing recovery work package. No other additional blocking software or integration defect was identified within this scope.",
+  "findings": [
+    {
+      "id": "PR1-ARTIFACT-01",
+      "priority": "P1",
+      "status_at_reviewed_head": "open_repair_assigned",
+      "title": "Uploaded BIDMC bundle omits a frozen input named by its own inventory",
+      "affected_path": ".github/workflows/research.yml",
+      "affected_path_sha256": "f144ee600925e831857199292ef9a93a8f9ec25b2258a87ff358058f85a15f3c",
+      "evidence": {
+        "workflow_run": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312",
+        "attempt_id": "gh-52740064312-1-266d990b",
+        "original_zip_sha256": "3d18dcfc202136fc72591274d10975e0acaa453c7d47769d40306af0874ffaed",
+        "artifact_manifest_sha256": "a0cfc1e3b5181be253c84252d87762a8a0ee014df9a8c083051d518c13039419",
+        "inventory_entries": 18,
+        "present_entries_verified": 17,
+        "missing_entries": [
+          {
+            "path": "frozen/.python-version",
+            "sha256": "a05e0074505ce29f25abf3aebe4f7218d28e98411822f199e3272740be4e363c",
+            "size_bytes": 8
+          }
+        ],
+        "mismatched_present_entries": 0,
+        "pinned_upload_action": "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+        "upstream_action_definition_url": "https://github.com/actions/upload-artifact/blob/cf430e030ddbb5b0abf93d22962f4752f3646cd9/action.yml",
+        "upstream_action_definition_blob": "7cb4d1e81db55320b41217e1a78a1a46e3d2baef",
+        "documented_include_hidden_files_default": false
+      },
+      "mechanism": "The pipeline freezes .python-version under frozen/.python-version and includes it in the integrity inventory. The bounded outputs/bidmc upload does not enable hidden files; the pinned action excludes them by default. The observed downloaded ZIP is missing that sole inventory member.",
+      "required_action": "Enable inclusion of the declared hidden frozen input within the bounded BIDMC output upload, or preserve it through equivalently explicit packaging; keep original failed ZIP bytes unchanged.",
+      "acceptance": "Download a newly executed Actions artifact and verify every declared artifact-manifest member exists with the exact size and SHA-256. New acquisition/benchmark success and scientific interpretation remain separate gates.",
+      "historical_evidence_limit": "The original ZIP can be byte-preserved exactly while still lacking one declared input. Its successful archive readback must not be described as complete bundle replay. Record any correction or completeness addendum separately."
+    }
+  ],
+  "observed_existing_evidence": {
+    "run_id": 52740064312,
+    "checked_out_source": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+    "trigger_merge_commit": "d800471674597d61945b217b97b7e8a79dac221e",
+    "software_job": {
+      "id": 163230751010,
+      "conclusion": "success",
+      "tests_run": 41,
+      "test_summary": "Ran 41 tests in 1.050s; OK",
+      "infrastructure_check": "passed",
+      "catalogue_check": "passed",
+      "source_entries": 30
+    },
+    "cora120_job": {
+      "id": 163230996655,
+      "conclusion": "success",
+      "original_objects": 98,
+      "native_bytes": 32448215,
+      "mat_metadata_inspections": 96,
+      "reported_metadata_issues": 0,
+      "benchmark_status": "held",
+      "scientific_qualification": "not_assessed",
+      "original_metadata_receipt_sha256": {
+        "freeze.json": "d032588a6068f7af04e1dc1dcf6fc09cd8a4bc65142c267141b0ea95d2343c10",
+        "attempt.json": "d88e44dd99093dbb4250596add9dfc6634b6317c181a83a3cc0a6425c1e2a14d",
+        "intake-receipt.json": "803c7a46d107196105ae24c87927dba32dc9875f8658d910b0abb6f9b2a1c2d1",
+        "mat-inspection.json": "41235da762e716bae18c67f4dcf52e07af11a29c170d61dffdc6e951bddd2c6e"
+      }
+    },
+    "bidmc_job": {
+      "id": 163230996658,
+      "conclusion": "failure",
+      "stage": "acquisition",
+      "error": "HTTP Error 502: Bad Gateway",
+      "records_processed": 0,
+      "comparison_rows": 0,
+      "failure_envelope_status": "valid_at_producer",
+      "uploaded_bundle_replay_status": "incomplete_missing_declared_hidden_input"
+    }
+  },
+  "nonduplicated_resolved_issues": [
+    "Workflow YAML scalar quoting was corrected before the observed run.",
+    "Per-record Gold windows are retained on a later-record failure in the exact previously reviewed pipeline bytes.",
+    "PLETH semantics and dashboard output_availability key match prior reviewed corrections.",
+    "Baseline finite-value, amplitude-scaling and quality-tie fixes match the already reviewed hashes."
+  ],
+  "receiving_limits": [
+    "Recovery author/reviewer are incorporating PR1-ARTIFACT-01; this review does not verify their later candidate.",
+    "Current source is the exact observed PR head; census integration and subsequent head changes require applicable current receiving checks.",
+    "CORA120 metadata inspection does not qualify timebases, independent target references, rate accuracy or clinical events.",
+    "No successful BIDMC physiological benchmark result exists in the reviewed failed attempt.",
+    "No broad or clinical qualification is inferred from 41 passing synthetic software tests."
+  ],
+  "repository_edits": false,
+  "physiological_analysis_executed_locally": false,
+  "remote_mutations": []
+}

@@ -1,0 +1,22 @@
+%% Generated from conductor/pipeline.json sha256:c7796862751ecea338323adb5552a630df3b9009df30f7ca57ce9445882ad1f0; descriptive, not executed.
+flowchart TD
+    Start([Start])
+    Admission["Verify source edition rights and participant identity"]
+    Bronze["Verify immutable Bronze source bytes"]
+    Silver["Parse typed channels clocks and QC"]
+    Gold["Execute frozen HR and RR benchmark in Actions"]
+    Evidence["Retain results limits and original attempt receipt"]
+    Review["Independent review and ordinary receiving checks"]
+    Preservation["Verify permitted durable objects or record hold"]
+    Readiness["Reconcile observed readiness and generated views"]
+    Finish([Finish])
+    Start --> Admission
+    Admission --> Bronze
+    Bronze --> Silver
+    Silver --> Gold
+    Gold --> Evidence
+    Evidence --> Review
+    Evidence --> Preservation
+    Review --> Readiness
+    Preservation --> Readiness
+    Readiness --> Finish

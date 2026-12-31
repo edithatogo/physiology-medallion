@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "assessed_on": "2026-12-30",
+  "timezone": "Australia/Brisbane",
+  "execution_environment": "local",
+  "scope": "Synthetic software correctness and existing public metadata consistency only",
+  "command": "PYTHONPATH=src python -m unittest discover -s tests -p test_radar.py -v",
+  "exit_code": 0,
+  "status": "passed",
+  "test_count": 13,
+  "python_version": "3.12.16",
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.17.0",
+  "input_sha256": {
+    "src/physiology_medallion/radar.py": "5840075a9fb242653f59c3fa4a36c4f81abdf02ccce06c06fb40b563d34b8886",
+    "tests/test_radar.py": "c4ad47de2d98c1272f0810700daa7e5b64974cc6babb05373afd56fd4c851ce8",
+    "catalogue/cora120-objects-1.3.json": "2ceca481ed5ab36dee8c1ead4eb26faae8f1f02e320a4b26cb2430280326b436",
+    "catalogue/cora120-primary-metadata-1.3.json": "2130c3c40a112f4fed094ea98a6cbdb5577dccd7ea491f96f5cd956c95b15b52",
+    "catalogue/cora120-format-contract.json": "9ba4498c800cb411fd0612f2632c071fafe971fcb00f31cfb7470d8d5a7491d0"
+  },
+  "stdout": "",
+  "stderr": "test_actions_and_budget_guards_precede_transport (test_radar.AcquisitionTests.test_actions_and_budget_guards_precede_transport) ... ok\ntest_cli_local_guard_and_failed_attempt_receipt (test_radar.AcquisitionTests.test_cli_local_guard_and_failed_attempt_receipt) ... ok\ntest_corrupt_cached_object_is_never_replaced (test_radar.AcquisitionTests.test_corrupt_cached_object_is_never_replaced) ... ok\ntest_download_size_hash_and_redirect_contracts (test_radar.AcquisitionTests.test_download_size_hash_and_redirect_contracts) ... ok\ntest_intake_preserves_originals_records_hashes_and_reuses_cache (test_radar.AcquisitionTests.test_intake_preserves_originals_records_hashes_and_reuses_cache) ... ok\ntest_partial_failure_retains_success_journal_and_no_partial_source (test_radar.AcquisitionTests.test_partial_failure_retains_success_journal_and_no_partial_source) ... ok\ntest_storage_symlink_rejected (test_radar.AcquisitionTests.test_storage_symlink_rejected) ... ok\ntest_actual_metadata_manifest_binds_original_workbook (test_radar.ManifestTests.test_actual_metadata_manifest_binds_original_workbook) ... ok\ntest_altered_identity_path_hash_or_rights_rejected (test_radar.ManifestTests.test_altered_identity_path_hash_or_rights_rejected) ... ok\ntest_inspection_exports_only_names_shapes_and_sampling (test_radar.MatTests.test_inspection_exports_only_names_shapes_and_sampling) ... ok\ntest_invalid_sampling_and_non_mat_input_hold (test_radar.MatTests.test_invalid_sampling_and_non_mat_input_hold) ... ok\ntest_reader_retains_arrays_and_separate_clocks_with_shared_participant (test_radar.MatTests.test_reader_retains_arrays_and_separate_clocks_with_shared_participant) ... ok\ntest_undocumented_alias_missing_sampling_and_bad_clock_hold (test_radar.MatTests.test_undocumented_alias_missing_sampling_and_bad_clock_hold) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.143s\n\nOK\n",
+  "real_physiological_recordings_acquired": 0,
+  "scientific_qualification": "not_assessed",
+  "independent_review": "pending_root_review",
+  "actions_execution": "not_run_by_this_workstream",
+  "hold_semantics": {
+    "intake_cli_exit_0": "All98 original objects verified, and all96 MAT metadata inspections complete; no physiological qualification implied",
+    "intake_cli_exit_2": "Objects acquired but one or more MAT format/field/sampling metadata issues remain; benchmark held",
+    "intake_cli_exit_1": "Acquisition/manifest/other execution failure; partial journal and attempt failure retained where possible",
+    "benchmark_status": "held in every current CLI outcome",
+    "publication_status": "not_admitted in every current CLI outcome",
+    "durable_preservation_status": "not_received; Actions artifacts and local source objects are not an independent preservation receipt"
+  }
+}

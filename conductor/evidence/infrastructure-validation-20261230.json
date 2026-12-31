@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "checks": [
+    "three_original_vendor_objects_equal_pinned_blobs",
+    "unchanged_shared_envelope_accepts_40_and_64_rejects_unbound_definition",
+    "synthetic_recording_rejects_observed_origin_nonpositive_sampling_and_unnamespaced_identity",
+    "unknown_clock_uncertainty_is_not_zero_and_documented_uncertainty_is_numeric",
+    "programme_dependencies_are_acyclic_and_readiness_has_matching_package_ids",
+    "diagrams_match_canonical_stage_graph_and_bpmn_is_nonexecutable"
+  ],
+  "scope": "Local synthetic software and source-identity verification only",
+  "research_execution": false,
+  "scientific_qualification": false,
+  "schema_version": 1,
+  "observed_date": "2026-12-30",
+  "timezone": "Australia/Brisbane",
+  "python": "3.12.16",
+  "fastjsonschema": "2.21.2",
+  "command": "python conductor/verify_infrastructure.py",
+  "source_revision": null,
+  "source_identity_limitation": "Pre-repository local candidate files; no commit or hosted execution claimed.",
+  "files": [
+    {
+      "path": "conductor/verify_infrastructure.py",
+      "bytes": 7594,
+      "sha256": "7afc4cecc57843c0fc7910bbf12957e966011f3a11aff25f9676b4803eef4c15"
+    },
+    {
+      "path": "conductor/render_diagrams.py",
+      "bytes": 2601,
+      "sha256": "1a388ef5471450ba14de886ff4c890dddbde5e268b1a2bf95d1cb5e7bf1b1cee"
+    },
+    {
+      "path": "conductor/work-packages.json",
+      "bytes": 7631,
+      "sha256": "a6598311b4dd58fd337ba5781e4f6fc2f040545fe84be70c2c067260e51a2c7e"
+    },
+    {
+      "path": "conductor/pipeline.json",
+      "bytes": 1936,
+      "sha256": "c7796862751ecea338323adb5552a630df3b9009df30f7ca57ce9445882ad1f0"
+    },
+    {
+      "path": "schemas/recording.schema.json",
+      "bytes": 12962,
+      "sha256": "c8596c94e5c3de69744ad6663aef02ad85a92bba9852a112a15fee50c89ced67"
+    },
+    {
+      "path": "docs/architecture.mmd",
+      "bytes": 936,
+      "sha256": "3f492c9fa22a098413137732f2e3aa4958a661b63821c86bcb535eed94faef70"
+    },
+    {
+      "path": "docs/domain-model.mmd",
+      "bytes": 1251,
+      "sha256": "0825bef50c2c38548e41652edb669ab590e5bbbb570c6df24730bf9a4f1bf3ec"
+    },
+    {
+      "path": "docs/pipeline.bpmn",
+      "bytes": 5496,
+      "sha256": "bc0fbd6314b915831b0f7fc2eccb62c9b88a644ca48f678153b46eeeb11b1e18"
+    },
+    {
+      "path": "vendor/repository_standards/provenance.json",
+      "bytes": 2096,
+      "sha256": "acffab54142539706e74297cec61033ad1daae13daf8695142288c509de37b8c"
+    },
+    {
+      "path": "vendor/repository_standards/scripts/research_evidence.py",
+      "bytes": 15402,
+      "sha256": "d6dd54b2a2b57b4cf359c558fc6498cbfc1e760f94430db5179d31fb49129cbb"
+    },
+    {
+      "path": "vendor/repository_standards/schemas/research-evidence-run.schema.json",
+      "bytes": 3592,
+      "sha256": "f731085fe2c57238276938f5ff61f25b0d0ed732d589683deb21f56dc507085e"
+    },
+    {
+      "path": "vendor/repository_standards/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ]
+}

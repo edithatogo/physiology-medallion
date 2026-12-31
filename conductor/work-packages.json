@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "programme": "public_multimodal_physiology",
+  "readiness_authority": "conductor/readiness.json",
+  "integrator": "root",
+  "delivery_rule": "One compatible candidate for each coherent receiving/rollback boundary; do not create PRs per receipt.",
+  "current_package": "WP-P0-FIRST-SLICE",
+  "work_packages": [
+    {
+      "id": "WP-P0-FIRST-SLICE",
+      "priority": "P0",
+      "title": "BIDMC source-to-reference benchmark",
+      "depends_on": [],
+      "acceptance": [
+        "BIDMC 1.0.0 source objects and source-specific rights verified",
+        "Participant groups linked to source subject identifiers before windows",
+        "Immutable Bronze, typed Silver/QC and frozen HR/RR Gold pipeline implemented",
+        "Actual Actions attempts and original output receipts retained",
+        "Eligible objects durably preserved with remote readback or explicit hold",
+        "Independent review, receiving CI and protected integration observed"
+      ]
+    },
+    {
+      "id": "WP-P0-CENSUS",
+      "priority": "P0",
+      "title": "Public source census and admission",
+      "depends_on": [],
+      "acceptance": [
+        "Reproducible query and pagination log",
+        "Primary evidence for source objects, cohort, pairing and rights",
+        "Metadata/acquisition/analysis/publication dispositions separate",
+        "Negative searches and unresolved sources preserved"
+      ]
+    },
+    {
+      "id": "WP-P1-MEASUREMENT",
+      "priority": "P1",
+      "title": "Contactless measurement and reliability",
+      "depends_on": [
+        "WP-P0-FIRST-SLICE",
+        "WP-P0-CENSUS"
+      ],
+      "acceptance": [
+        "One eligible paired contactless dataset admitted",
+        "Frozen conventional baselines and participant-separated evaluation",
+        "Bias, tail error, coverage and participant-level uncertainty reported",
+        "External validation and limits distinct"
+      ]
+    },
+    {
+      "id": "WP-P1-TRANSFER",
+      "priority": "P1",
+      "title": "Cross-domain learning",
+      "depends_on": [
+        "WP-P1-MEASUREMENT"
+      ],
+      "acceptance": [
+        "Declared transferable target and compatible measurements",
+        "Frozen scratch/pretrained/simple comparisons",
+        "Leave-one-dataset-out where eligible",
+        "No causal frequency interpretation from between-dataset differences"
+      ]
+    },
+    {
+      "id": "WP-P1-FUSION",
+      "priority": "P1",
+      "title": "Adaptive paired sensor fusion",
+      "depends_on": [
+        "WP-P1-MEASUREMENT"
+      ],
+      "acceptance": [
+        "Genuine paired sensors and timing admitted",
+        "Identical participant intervals for fusion and unimodal comparisons",
+        "Dropout and correlated-failure evaluation",
+        "Oracle selection explicitly labelled upper bound"
+      ]
+    },
+    {
+      "id": "WP-P1-DASHBOARD",
+      "priority": "P1",
+      "title": "Generated research outputs",
+      "depends_on": [
+        "WP-P0-FIRST-SLICE"
+      ],
+      "acceptance": [
+        "Catalogue/readiness and actual results generated from canonical records",
+        "Empty or held states visible",
+        "No hand-maintained numerical claims",
+        "Accessible tables and evidence-linked figures"
+      ]
+    },
+    {
+      "id": "WP-P2-DISCOVERY",
+      "priority": "P2",
+      "title": "Physiological discovery",
+      "depends_on": [
+        "WP-P1-MEASUREMENT"
+      ],
+      "acceptance": [
+        "Exploratory and confirmatory protocols distinct",
+        "Multiplicity and domain confounding addressed",
+        "Candidate features independently replicated before biomarker claims"
+      ]
+    },
+    {
+      "id": "WP-P2-VIRTUAL",
+      "priority": "P2",
+      "title": "Virtual sensing",
+      "depends_on": [
+        "WP-P1-MEASUREMENT"
+      ],
+      "acceptance": [
+        "Generated channels labelled as estimated",
+        "Task-specific information retention and identifiability evaluated",
+        "Measured reference remains measured",
+        "Out-of-domain failures and uncertainty reported"
+      ]
+    },
+    {
+      "id": "WP-P2-CLINICAL",
+      "priority": "P2",
+      "title": "Bounded clinical translation",
+      "depends_on": [
+        "WP-P0-FIRST-SLICE"
+      ],
+      "acceptance": [
+        "Endpoint observable from actual measurements",
+        "Reference-only and contactless pathways kept separate",
+        "Research-only outputs",
+        "Prospective/institutional/regulatory gates remain separate"
+      ]
+    },
+    {
+      "id": "WP-P2-SENSORS",
+      "priority": "P2",
+      "title": "Sensor optimisation and information value",
+      "depends_on": [
+        "WP-P1-FUSION"
+      ],
+      "acceptance": [
+        "Incremental information, error/coverage, resource and privacy criteria declared",
+        "Pareto analysis uses comparable paired data",
+        "Economic VOI requires explicit decision utility",
+        "Reuse Voiage with consumer qualification when appropriate"
+      ]
+    },
+    {
+      "id": "WP-P3-SIMULATION",
+      "priority": "P3",
+      "title": "Synthetic observation models",
+      "depends_on": [
+        "WP-P1-MEASUREMENT"
+      ],
+      "acceptance": [
+        "Synthetic origin and model assumptions explicit",
+        "Observed-distribution comparisons",
+        "Reuse Kairos where simulation mechanisms are needed",
+        "No validated digital-twin claim without corresponding evidence"
+      ]
+    },
+    {
+      "id": "WP-P3-PLATINUM",
+      "priority": "P3",
+      "title": "Qualified capability registry",
+      "depends_on": [
+        "WP-P1-MEASUREMENT"
+      ],
+      "acceptance": [
+        "Declared scope and model/capability cards",
+        "Independent numerical and scientific review",
+        "Failure and uncertainty profiles",
+        "No clinical approval implication"
+      ]
+    },
+    {
+      "id": "WP-P3-PROSPECTIVE",
+      "priority": "P3",
+      "title": "ICU shadow study and publication programme",
+      "depends_on": [
+        "WP-P2-SENSORS",
+        "WP-P3-PLATINUM"
+      ],
+      "acceptance": [
+        "Separate adult/paediatric/neonatal protocol needs",
+        "Research-only shadow acquisition design",
+        "No recording without external approvals",
+        "Coherent manuscripts with claim-to-result lineage and contemporary novelty review"
+      ]
+    }
+  ],
+  "path_ownership": [
+    {
+      "writer": "root",
+      "paths": [
+        "AGENTS.md",
+        "README.md",
+        "pyproject.toml",
+        ".github/",
+        "src/physiology_medallion/__init__.py",
+        "src/physiology_medallion/__main__.py",
+        "src/physiology_medallion/benchmark.py",
+        "src/physiology_medallion/report.py",
+        "src/physiology_medallion/cli.py",
+        "tests/test_benchmark.py",
+        "tests/test_report.py",
+        "catalogue/",
+        "experiments/",
+        "src/physiology_medallion/pipeline.py",
+        "tests/test_pipeline.py",
+        "docs/reviews/",
+        "scripts/build_site.py"
+      ],
+      "note": "Integrator coordinates additional explicit paths; no root directory-wide reservation overlaps the assigned intake writer."
+    },
+    {
+      "writer": "root",
+      "paths": [
+        "conductor/",
+        "schemas/",
+        "vendor/repository_standards/",
+        "docs/standards.md",
+        "docs/architecture.mmd",
+        "docs/domain-model.mmd",
+        "docs/pipeline.bpmn"
+      ],
+      "note": "Bounded standards_recon contribution returned to the integrator after local source and synthetic contract verification."
+    },
+    {
+      "writer": "reference_benchmark",
+      "paths": [
+        "src/physiology_medallion/intake.py",
+        "tests/test_intake.py"
+      ],
+      "note": "Assigned intake files only; root receives after explicit handoff."
+    }
+  ]
+}

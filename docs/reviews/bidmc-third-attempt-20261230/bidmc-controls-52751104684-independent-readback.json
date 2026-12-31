@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "review_type": "independent_original_control_evidence_and_immutable_remote_readback",
+  "reviewed_at_utc": "2026-12-30T13:16:46.068970+00:00",
+  "verdict": "passed_with_declared_control_only_and_scientific_limits",
+  "hf": {
+    "repository": "edithatogo/physiology-medallion",
+    "revision": "58d8b9f98a93d264bec0401f0804a11695c75dd8",
+    "prefix": "research/bidmc/52751104684/attempt-1/control-evidence",
+    "complete_prefix_listing": true,
+    "files_read_back": 11,
+    "total_bytes_read_back": 234276,
+    "readbacks": [
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/README.md",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/README.md",
+        "bytes": 757,
+        "sha256": "0b002dabb005e81fd90cde003131ba61714d9f16d6fa8a9510499be4781563d3",
+        "git_blob_oid": "8d10f436618c86665241f6f44298897e74f1644c",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "preservation_companion",
+        "request_started_at_utc": "2026-12-30T13:16:16.239128+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:26.477558+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/acquisition-events.jsonl",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/acquisition-events.jsonl",
+        "bytes": 165828,
+        "sha256": "1c085d03d179d4c871332be680912d8ac2ae34900910f2e3c7c01fe5f9b5925a",
+        "git_blob_oid": "c36fe767fdcc952a90952081e7def7e9aaab66bd",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "original_actions_control_file",
+        "request_started_at_utc": "2026-12-30T13:16:16.240118+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:26.550322+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/artifact-manifest.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/artifact-manifest.json",
+        "bytes": 46686,
+        "sha256": "929207a3292a2dce9e7d8180aa5bda03cd6297c48820ea64003349dc5e677658",
+        "git_blob_oid": "0fae0700cfbb062459d53af11c4751f6a3c4db87",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "original_actions_control_file",
+        "request_started_at_utc": "2026-12-30T13:16:16.240734+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:26.528343+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/definition.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/definition.json",
+        "bytes": 2704,
+        "sha256": "208a5ef9d1caee1548cc6c14f7aa7483979628833576593f21f178822c13481d",
+        "git_blob_oid": "031734e65ea30a5d797d9b7d107aa18d43ce293e",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "original_actions_control_file",
+        "request_started_at_utc": "2026-12-30T13:16:16.241362+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:26.470910+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/envelope.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/envelope.json",
+        "bytes": 6348,
+        "sha256": "8bd5ac0b0049cebb1e4f6cb3070f1aac26e851ed2fc9f239cf796bdf54dfc21c",
+        "git_blob_oid": "8340c74a546c2e6f28fada321913fb9087932888",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "original_actions_control_file",
+        "request_started_at_utc": "2026-12-30T13:16:26.471064+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:36.423456+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/environment.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/environment.json",
+        "bytes": 588,
+        "sha256": "7b10483eb9f19694531c97a94fdbdfb58aa3988c153a3ebf691fb38f786f88d5",
+        "git_blob_oid": "6a8cf8ca81ec8ad658b3053b0cb1e1a525ec23ce",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "original_actions_control_file",
+        "request_started_at_utc": "2026-12-30T13:16:26.477640+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:36.421399+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/execution-receipt.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/execution-receipt.json",
+        "bytes": 1698,
+        "sha256": "885534261208160e77f92306bd1847401a39f8e139144df466e2856220dee58f",
+        "git_blob_oid": "3852ca6e4166ad4f1763a62cc4b0407833d71274",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "original_actions_control_file",
+        "request_started_at_utc": "2026-12-30T13:16:26.528447+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:36.427705+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/execution.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/execution.json",
+        "bytes": 2206,
+        "sha256": "994e53350daca0ca09a11233e0cb644155284963f2ca73b8dec8ea8a8ae319ed",
+        "git_blob_oid": "52c0cbe9df940642f827b1f84db7b0642b487319",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "original_actions_control_file",
+        "request_started_at_utc": "2026-12-30T13:16:26.550419+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:36.416906+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/preservation-manifest.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/preservation-manifest.json",
+        "bytes": 2923,
+        "sha256": "9606a5c36aa2d171758740b2076b8956ee17d89be17483c94e71ccb3d9c9a998",
+        "git_blob_oid": "f6492c37bd7e31bd26a512ab6bffb20e626899cf",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "preservation_companion",
+        "request_started_at_utc": "2026-12-30T13:16:36.417011+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:46.013950+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/start-receipt.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/start-receipt.json",
+        "bytes": 730,
+        "sha256": "e5c1a3300a472bb1418ffcafb77d789b30e12eae818f9e3d3ea08f42c31fe29a",
+        "git_blob_oid": "0b799e273cb3649a2ea64d02f01366cd162b46b5",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "original_actions_control_file",
+        "request_started_at_utc": "2026-12-30T13:16:36.421435+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:46.062943+00:00",
+        "http_status": 200
+      },
+      {
+        "path": "research/bidmc/52751104684/attempt-1/control-evidence/verification.json",
+        "immutable_url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/58d8b9f98a93d264bec0401f0804a11695c75dd8/research/bidmc/52751104684/attempt-1/control-evidence/verification.json",
+        "bytes": 3808,
+        "sha256": "c765eceb085bb91866c02cc7f7f227a5058d9756ea4192d7fc0ed2447c360b32",
+        "git_blob_oid": "c06ee38a8e9cc3ccffe8dc08e799c370f2bfae46",
+        "git_blob_oid_verified": true,
+        "exact_local_byte_match": true,
+        "kind": "original_actions_control_file",
+        "request_started_at_utc": "2026-12-30T13:16:36.423501+00:00",
+        "readback_completed_at_utc": "2026-12-30T13:16:46.026669+00:00",
+        "http_status": 200
+      }
+    ]
+  },
+  "original_actions_archive": {
+    "run_id": 52751104684,
+    "run_attempt": 1,
+    "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52751104684/attempts/1",
+    "source_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+    "event": "pull_request",
+    "head_branch": "intake/bidmc-first-slice",
+    "run_conclusion": "failure",
+    "artifact_id": 18242723885,
+    "artifact_api_url": "https://api.github.com/repos/edithatogo/physiology-medallion/actions/artifacts/18242723885",
+    "filename": "bidmc-52751104684-1.zip",
+    "bytes": 39722456,
+    "sha256": "9b8e37f1ab66b4e5471e9c850f151e3649733934a6635bf843a15f6920d38bc8",
+    "github_api_digest": "sha256:9b8e37f1ab66b4e5471e9c850f151e3649733934a6635bf843a15f6920d38bc8",
+    "local_compressed_zip_hash_matches_api_digest": true,
+    "artifact_expires_at": "2027-03-30T12:35:12Z",
+    "remote_full_zip_readback_performed": false,
+    "durable_full_zip_preservation": "not_established_by_this_control_only_preservation"
+  },
+  "control_identity": {
+    "original_control_files": 9,
+    "all_original_controls_equal_local_zip_members": true,
+    "all_manifest_control_hashes_verified": true,
+    "preservation_companions": [
+      "README.md",
+      "preservation-manifest.json"
+    ],
+    "final_execution_control_hashes_match": true,
+    "run_id": "sha256:dc0ed11fa7214423cfb25fd9e133c2a2903750299be3edfdbd8f4722f8bbe8fe",
+    "attempt_id": "gh-52751104684-1-873e5792"
+  },
+  "acquisition_evidence": {
+    "origin": "Original Actions journal, frozen source-object manifest, original inventory and execution receipts; native values were not parsed or independently rehashed in this review.",
+    "journal_events": 438,
+    "event_counts": {
+      "started": 218,
+      "verified": 218,
+      "retrying": 2
+    },
+    "verified_unique_source_objects": 218,
+    "verified_source_bytes": 153419014,
+    "expected_source_paths_and_sha256_labels_match_frozen_manifest": true,
+    "journal_cumulative_counts_and_bytes_consistent": true,
+    "source_inventory_paths_sizes_and_sha256_labels_match_journal": true,
+    "released_waveform_record_files": 53,
+    "record_ids_match_frozen_manifest": true,
+    "record_count_is_not_an_independent_participant_count": true,
+    "source_acquisition_completed": true,
+    "recovered_retry_events": [
+      {
+        "path": "bidmc_csv/bidmc_21_Fix.txt",
+        "attempt": 1,
+        "error_type": "HTTPError",
+        "error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "path": "bidmc_csv/bidmc_37_Fix.txt",
+        "attempt": 1,
+        "error_type": "HTTPError",
+        "error": "HTTP Error 502: Bad Gateway"
+      }
+    ]
+  },
+  "zip_inventory_presence": {
+    "zip_members": 245,
+    "declared_inventory_entries": 237,
+    "all_declared_members_present": true,
+    "all_declared_sizes_match_zip_directory": true,
+    "missing": [],
+    "size_mismatches": [],
+    "native_member_byte_hashes_independently_recomputed": false,
+    "full_member_byte_inventory_verification": "not_performed"
+  },
+  "frozen_runtime": {
+    "zip_member": "frozen/.python-version",
+    "present": true,
+    "bytes": 8,
+    "sha256": "a05e0074505ce29f25abf3aebe4f7218d28e98411822f199e3272740be4e363c",
+    "text": "3.12.16",
+    "matches_original_inventory_and_preservation_manifest": true,
+    "remote_file_copy_present_in_control_prefix": false,
+    "interpretation": "The formerly omitted hidden runtime file is present and hash verified in this original ZIP. Its individual bytes are not one of the eleven remotely archived control files."
+  },
+  "observed_execution": {
+    "status": "failed",
+    "data_execution_status": "failed",
+    "failure": {
+      "message": "waveform timestamps must be strictly increasing",
+      "stage": "silver_and_gold",
+      "type": "IntegrityError"
+    },
+    "records_processed": 0,
+    "comparison_rows": 0,
+    "scientific_status": "not_assessed",
+    "publication_status": "not_published",
+    "durable_preservation_verified_in_original_receipt": false,
+    "interpretation": "Source acquisition completed; the Silver/Gold stage stopped at the strictly increasing waveform timestamp contract before any record was processed. The metadata does not identify the underlying timestamp cause or support a rounding exception."
+  },
+  "original_software_envelope_verification": {
+    "status": "passed",
+    "envelope_valid": true,
+    "definition_identity_verified": true,
+    "scientific_status_verified": false,
+    "producer_authentication_verified": false,
+    "atomic_bundle_snapshot_verified": false,
+    "durable_retention_verified": false
+  },
+  "contrary_findings": [],
+  "limits": [
+    "Only the eleven control/companion files have been independently read back remotely in this review.",
+    "The original ZIP transport digest matches GitHub metadata, but physiological member values and their individual byte hashes were not read or recomputed locally.",
+    "Inventory presence and central-directory size matching are not full payload integrity verification.",
+    "Successful software envelope checks do not establish scientific qualification.",
+    "No physiological result, contactless performance, clinical accuracy or harmless timestamp rounding is demonstrated.",
+    "The full archive and source-payload durable preservation remain separate gates."
+  ],
+  "actions": {
+    "remote_writes": false,
+    "archive_mutations": false,
+    "physiological_payload_downloads": 0,
+    "physiological_payload_parsing": 0,
+    "physiological_analyses": 0
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-30",
+  "timezone": "Australia/Brisbane",
+  "authority": "Single mutable research and delivery readiness register; derived views must read this file.",
+  "research_only": true,
+  "initial_source": {
+    "dataset_id": "physionet:bidmc",
+    "version": "1.0.0",
+    "source_role": "clinical_reference_only",
+    "declared_record_count": 53,
+    "observed_acquired_record_count": null,
+    "participant_group_basis": "Original MIMIC-II subject identifier; record ID is not presumed unique participant."
+  },
+  "work_packages": [
+    {
+      "id": "WP-P0-FIRST-SLICE",
+      "status": "blocked",
+      "implementation": "implemented_pending_integration",
+      "execution": "failed_during_acquisition_before_analysis",
+      "technical_qualification": "hosted_software_contracts_passed; acquisition_and_replay_completeness_pending_new_attempt",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "recovery_technical_and_methodological_reviews_passed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [
+        "experiments/bidmc-rates-v1/protocol.md",
+        "experiments/bidmc-rates-v1/inputs.json",
+        "experiments/bidmc-rates-v1/admission.json",
+        "conductor/evidence/bidmc-acquisition-recovery-20261230/recovery-record-v1.json",
+        "conductor/evidence/bidmc-attempt-52747252860/diagnosis.json",
+        "conductor/evidence/bidmc-attempt-52747252860/preservation-index.json",
+        "docs/reviews/hf-preservation-056a039f/independent-review.json"
+      ],
+      "open_gates": [
+        "Complete source acquisition in Actions with exact object verification",
+        "Qualify actual released CSV timing and reference conventions without silent time reconstruction",
+        "Execute frozen reference-only benchmark and preserve original partial/failed results",
+        "Durable source/results archive plus independent exact-byte readback",
+        "Independent result review, current receiving CI and ordinary protected merge"
+      ],
+      "latest_attempt": {
+        "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52747252860/attempts/1",
+        "source_revision": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+        "verified_source_objects": 0,
+        "records_processed": 0,
+        "comparison_rows": 0,
+        "verification": "18_of_19_original_inventory_members_present_and_matching; missing_frozen/.python-version",
+        "failure": "First LICENSE object timed out on all three bounded attempts; no HTTP status recorded",
+        "immutable_failure_archive": "056a039f4be2a2c71fc4791e222904b55d057015",
+        "scientific_qualification": "not_assessed",
+        "failure_archive_readback": "independent_full_byte_match; original inventory incomplete"
+      },
+      "previous_attempts": [
+        {
+          "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312/attempts/1",
+          "source_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+          "records_processed": 0,
+          "verification": "structural_envelope_passed",
+          "failure": "upstream HTTP 502 during acquisition"
+        }
+      ],
+      "current_attempt_observation": {
+        "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52751104684",
+        "source_revision": "be9eec1ac675b56d8c57081d5f2b82351daa1a2a",
+        "status": "in_progress_when_observed",
+        "software_contracts": "passed",
+        "scientific_outcome": "not_yet_observed",
+        "observation_utc": "2026-12-30 12:59:13 UTC",
+        "evidence": "conductor/evidence/current-receiving-20261230/observation-receipt.json"
+      }
+    },
+    {
+      "id": "WP-P0-CENSUS",
+      "status": "implemented",
+      "implementation": "implemented",
+      "execution": "bounded_search_executed",
+      "technical_qualification": "catalogue_contract_passed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "primary_evidence_reconciled",
+      "receiving": "searchright_discovery_received_in_pr_2; initial_catalogue_pending_pr_1",
+      "operational": "not_operational",
+      "evidence": [
+        "catalogue/sources.json",
+        "catalogue/search-log.json",
+        "catalogue/validation-receipt.json",
+        "docs/source-census.md",
+        "conductor/tracks/public-source-discovery_20261230/index.md",
+        "discovery/assurance/source-census-hf-independent-readback.json",
+        "catalogue/primary-evidence-integration-20261230.json",
+        "discovery/assurance/datacite-diagnostic-52746644607/independent-review.json",
+        "discovery/assurance/datacite-diagnostic-52746644607/hf-readback.json"
+      ],
+      "open_gates": [
+        "Census is ongoing; search coverage is bounded rather than exhaustive",
+        "Source-specific acquisition, analytical and publication gates remain separate",
+        "Changed source editions require explicit reconciliation without rewriting historical rights"
+      ],
+      "catalogue_snapshot": {
+        "entries": 42,
+        "dataset_descriptions": 39,
+        "publication_only_entries": 3,
+        "counts_are_not_independent_participants_or_acquired_datasets": true,
+        "new_source_admissions": "12 metadata-only additions; 8 acquisition-conditional, 4 acquisition-blocked; none analytically or publication admitted"
+      },
+      "latest_discovery_diagnostic": {
+        "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52746644607",
+        "source_revision": "8cd55fc30834c3a49b0ada436793eca26ea48bf2",
+        "execution": "failed_positive_control; radar_failed; optical_partial",
+        "physiological_sources_admitted": 0,
+        "scientific_qualification": "not_assessed",
+        "known_source_recall": "not_qualified",
+        "immutable_archive_revision": "35a693e46ae13d62764e27045ec5070b5e634499",
+        "archive_readback": "root_and_independent_exact_byte_match",
+        "interpretation": "Five retained optical-query titles are climate-model outputs, not admitted physiological datasets; no request-construction defect or timeout cause established."
+      }
+    },
+    {
+      "id": "WP-P1-MEASUREMENT",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "One eligible paired contactless dataset admitted",
+        "Frozen conventional baselines and participant-separated evaluation",
+        "Bias, tail error, coverage and participant-level uncertainty reported",
+        "External validation and limits distinct"
+      ]
+    },
+    {
+      "id": "WP-P1-TRANSFER",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "Declared transferable target and compatible measurements",
+        "Frozen scratch/pretrained/simple comparisons",
+        "Leave-one-dataset-out where eligible",
+        "No causal frequency interpretation from between-dataset differences"
+      ]
+    },
+    {
+      "id": "WP-P1-FUSION",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "Genuine paired sensors and timing admitted",
+        "Identical participant intervals for fusion and unimodal comparisons",
+        "Dropout and correlated-failure evaluation",
+        "Oracle selection explicitly labelled upper bound"
+      ]
+    },
+    {
+      "id": "WP-P1-DASHBOARD",
+      "status": "implemented",
+      "implementation": "implemented",
+      "execution": "hosted_metadata_views_generated; no_successful_BIDMC_result_view",
+      "technical_qualification": "synthetic_presentation_contract_passed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [
+        "scripts/build_site.py",
+        "tests/test_site.py"
+      ],
+      "open_gates": [
+        "Catalogue/readiness and actual results generated from canonical records",
+        "Empty or held states visible",
+        "No hand-maintained numerical claims",
+        "Accessible tables and evidence-linked figures",
+        "Public website deployment has not occurred; generated previews remain workflow artifacts"
+      ]
+    },
+    {
+      "id": "WP-P2-DISCOVERY",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "Exploratory and confirmatory protocols distinct",
+        "Multiplicity and domain confounding addressed",
+        "Candidate features independently replicated before biomarker claims"
+      ]
+    },
+    {
+      "id": "WP-P2-VIRTUAL",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "Generated channels labelled as estimated",
+        "Task-specific information retention and identifiability evaluated",
+        "Measured reference remains measured",
+        "Out-of-domain failures and uncertainty reported"
+      ]
+    },
+    {
+      "id": "WP-P2-CLINICAL",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "Endpoint observable from actual measurements",
+        "Reference-only and contactless pathways kept separate",
+        "Research-only outputs",
+        "Prospective/institutional/regulatory gates remain separate"
+      ]
+    },
+    {
+      "id": "WP-P2-SENSORS",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "Incremental information, error/coverage, resource and privacy criteria declared",
+        "Pareto analysis uses comparable paired data",
+        "Economic VOI requires explicit decision utility",
+        "Reuse Voiage with consumer qualification when appropriate"
+      ]
+    },
+    {
+      "id": "WP-P3-SIMULATION",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "Synthetic origin and model assumptions explicit",
+        "Observed-distribution comparisons",
+        "Reuse Kairos where simulation mechanisms are needed",
+        "No validated digital-twin claim without corresponding evidence"
+      ]
+    },
+    {
+      "id": "WP-P3-PLATINUM",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "Declared scope and model/capability cards",
+        "Independent numerical and scientific review",
+        "Failure and uncertainty profiles",
+        "No clinical approval implication"
+      ]
+    },
+    {
+      "id": "WP-P3-PROSPECTIVE",
+      "status": "proposed",
+      "implementation": "not_started",
+      "execution": "not_run",
+      "technical_qualification": "not_assessed",
+      "scientific_qualification": "not_assessed",
+      "independent_review": "not_reviewed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [],
+      "open_gates": [
+        "Separate adult/paediatric/neonatal protocol needs",
+        "Research-only shadow acquisition design",
+        "No recording without external approvals",
+        "Coherent manuscripts with claim-to-result lineage and contemporary novelty review"
+      ]
+    }
+  ],
+  "infrastructure": {
+    "status": "implemented",
+    "evidence": [
+      "vendor/repository_standards/provenance.json",
+      "schemas/recording.schema.json",
+      "conductor/work-packages.json",
+      "conductor/pipeline.json"
+    ],
+    "qualification": "Local synthetic/source checks passed; hosted CI, independent review, scientific execution and receiving remain separate.",
+    "local_validation": {
+      "status": "passed",
+      "receipt": "conductor/evidence/infrastructure-validation-20261230.json",
+      "sha256": "ef1f09ed3f42b113b78ac0c5320e5f33b99bbc10ef60a2d3b4ca3e5f343c27b9",
+      "scope": "Local synthetic software and source-identity checks; no clinical or research execution"
+    },
+    "archive_receiving": {
+      "status": "implemented",
+      "implementation": "implemented_pending_integration",
+      "scope": "Original archive byte, inventory and provenance verification only; metadata-only outputs",
+      "supports_work_package": "WP-P0-FIRST-SLICE",
+      "pipeline_stage": "Preservation",
+      "execution": "not_run",
+      "execution_scope": "Actual archive verification in trusted-main GitHub Actions",
+      "synthetic_execution": {
+        "status": "passed",
+        "provided_fixture_tests": 13,
+        "independent_cli_tests": 2,
+        "evidence": [
+          "docs/reviews/research-preservation-independent-test-execution.json",
+          "docs/reviews/research-preservation-independent-cli-execution.json"
+        ]
+      },
+      "technical_qualification": "local_synthetic_contracts_passed_pending_hosted_receiving",
+      "independent_review": "completed_within_verification_only_scope",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "scientific_qualification": "not_assessed",
+      "publication": "held",
+      "durable_preservation": "not_performed",
+      "evidence": [
+        "scripts/research_preservation.py",
+        ".github/workflows/preserve-research.yml",
+        "tests/test_research_preservation.py",
+        "docs/reviews/research-preservation-validation.json",
+        "docs/reviews/research-preservation-independent-review.json"
+      ],
+      "open_gates": [
+        "Receiving CI and ordinary protected integration of the reviewed implementation",
+        "Manual trusted-main Actions execution using exact historical run, attempt, artifact, source revision and API archive digest",
+        "Independent review of original metadata-only receiving receipt and its success or failure",
+        "Separate exact-archive source/privacy/result disposition, reviewed publishing implementation and immutable remote readback before any durable-publication claim"
+      ]
+    },
+    "protected_receiving": {
+      "observation_date": "2026-12-30",
+      "observation_method": "Authenticated GitHub branch-protection UI; settings-saved confirmation",
+      "branch": "main",
+      "required_checks": [
+        "Census contracts",
+        "Software contracts"
+      ],
+      "check_provider": "GitHub Actions",
+      "up_to_date_required": true,
+      "pull_request_required": true,
+      "conversation_resolution_required": true,
+      "admin_enforced": true,
+      "bypass": false,
+      "protected_merge_observed_for_core_pr": false,
+      "evidence": [
+        "conductor/evidence/current-receiving-20261230/observation-receipt.json"
+      ]
+    }
+  },
+  "status_vocabulary": [
+    "proposed",
+    "implemented",
+    "executed",
+    "technically_qualified",
+    "scientifically_qualified",
+    "independently_reviewed",
+    "received",
+    "operational",
+    "blocked",
+    "unsupported"
+  ],
+  "limitations": [
+    "Census remains in progress",
+    "Initial reference-only benchmark cannot demonstrate contactless measurement performance",
+    "No research execution, durable waveform preservation or protected receipt claimed by source presence"
+  ],
+  "repository": {
+    "github": "https://github.com/edithatogo/physiology-medallion",
+    "git_hash_algorithm": "sha1",
+    "archive": "https://huggingface.co/datasets/edithatogo/physiology-medallion",
+    "archive_status": "Failed metadata/control attempts preserved and independently read back; partial CORA native entries observed but independent byte preservation not established.",
+    "archive_observation": {
+      "revision": "056a039f4be2a2c71fc4791e222904b55d057015",
+      "cora_native_entries": 4,
+      "cora_listed_bytes": 697316,
+      "cora_source_byte_readback": "not_observed",
+      "complete_cora_preservation": "not_established",
+      "review": "docs/reviews/hf-preservation-056a039f/independent-review.json",
+      "duplicate_original_failure_paths": "Older BIDMC artifact18237346150 appears at two paths and counts as one failed attempt."
+    }
+  },
+  "source_intakes": {
+    "vitalsense_120ghz": {
+      "source_version": "1.3",
+      "status": "executed",
+      "acquisition": "98 original objects verified in GitHub Actions; 96 MAT objects and 2 documentation/workbook objects",
+      "verified_native_bytes": 32448215,
+      "observed_run": "https://github.com/edithatogo/physiology-medallion/actions/runs/52740064312",
+      "source_revision": "36c643f254608abc9daac1ea901b36a2dc9e5916",
+      "analysis": "not_admitted",
+      "publication": "not_admitted",
+      "scientific_qualification": "not_assessed",
+      "genuine_pairing": "48 radar/reference filename pairs; timing/reference qualification remains open",
+      "limits": [
+        "Healthy adult voluntary breath holds are not clinical apnoea.",
+        "VS24 resting respiration has a shorter released array; preserve actual duration.",
+        "Author maxCorr output stores lag and cannot be interpreted as correlation or quality.",
+        "Retrospective full-record alignment is not prospective clock qualification."
+      ],
+      "evidence": [
+        "docs/reviews/cora120-intake-source-review.json"
+      ]
+    }
+  }
+}

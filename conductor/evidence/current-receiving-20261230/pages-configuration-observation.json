@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-30T13:21:56.037946+00:00",
+  "repository": "edithatogo/physiology-medallion",
+  "observation_method": "Authenticated GitHub UI; live Pages source selection and environment settings with saved confirmations",
+  "pages_source": "GitHub Actions",
+  "pages_source_confirmation": "GitHub Pages source saved.",
+  "environment": "github-pages",
+  "environment_id": 32658030074,
+  "environment_url": "https://github.com/edithatogo/physiology-medallion/settings/environments/32658030074/edit",
+  "deployment_branch_policy": "Selected branches and tags",
+  "allowed_branches": [
+    "main"
+  ],
+  "allowed_tags": [],
+  "administrator_bypass": false,
+  "required_reviewers": false,
+  "wait_timer": false,
+  "environment_confirmation": "Environment \"github-pages\" updated.",
+  "secrets_present": false,
+  "variables_present": false,
+  "deployment": "not_observed",
+  "public_receipt_readback": "not_performed",
+  "scope": "Configuration observation only; does not establish CI, protected integration, successful publication or scientific qualification."
+}

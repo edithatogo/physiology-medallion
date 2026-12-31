@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "repository": "edithatogo/repository-standards",
+  "revision": "6874349bd7089e488f40b107d9d3417fb01d1788",
+  "license": "Apache-2.0",
+  "purpose": "Unmodified common research-evidence envelope, offline verifier and non-executable diagram renderer",
+  "files": [
+    {
+      "path": "scripts/research_evidence.py",
+      "upstream_url": "https://github.com/edithatogo/repository-standards/blob/6874349bd7089e488f40b107d9d3417fb01d1788/scripts/research_evidence.py",
+      "git_blob_sha1": "1496481f9ade33d3f4d44450e02ff1949cfa620a",
+      "sha256": "d6dd54b2a2b57b4cf359c558fc6498cbfc1e760f94430db5179d31fb49129cbb",
+      "bytes": 15402,
+      "modified": false
+    },
+    {
+      "path": "schemas/research-evidence-run.schema.json",
+      "upstream_url": "https://github.com/edithatogo/repository-standards/blob/6874349bd7089e488f40b107d9d3417fb01d1788/schemas/research-evidence-run.schema.json",
+      "git_blob_sha1": "2ff1768199004e1eed3ec912cf796f32fe82ea83",
+      "sha256": "f731085fe2c57238276938f5ff61f25b0d0ed732d589683deb21f56dc507085e",
+      "bytes": 3592,
+      "modified": false
+    },
+    {
+      "path": "LICENSE",
+      "upstream_url": "https://github.com/edithatogo/repository-standards/blob/6874349bd7089e488f40b107d9d3417fb01d1788/LICENSE",
+      "git_blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "modified": false
+    }
+  ],
+  "runtime": {
+    "python": "3.12.16 consumer candidate; original byte compatibility requires consumer tests",
+    "dependencies": [
+      "fastjsonschema"
+    ]
+  },
+  "qualification": "Source identity verified; consumer hosted execution and receiving tracked in conductor/readiness.json",
+  "limits": [
+    "Structural checks do not establish source authenticity, durable retention or scientific validity",
+    "No original top-level NOTICE file was present in the inspected upstream tree",
+    "Source revision accepts 40- or 64-character hexadecimal identifiers through unchanged schema"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-30T13:35:43.248041+00:00",
+  "source_revision": "f844d1ead963643f83c7dff59c3fc9e5c3f03aa1",
+  "observation_method": "GitHub run API followed by authenticated GitHub workflow-annotation UI because connector does not expose check-suite/check-run annotations",
+  "original_failures": [
+    {
+      "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52760346127",
+      "workflow": ".github/workflows/pages.yml",
+      "stage": "workflow_validation_before_job_execution",
+      "annotation": "(Line: 26, Col: 19): Unrecognized named-value: 'runner'. Located at position 1 within expression: runner.temp",
+      "correction": "Use a static, workspace-relative metadata output directory; existing publication allowlist, deployment gate and permissions unchanged."
+    },
+    {
+      "run_url": "https://github.com/edithatogo/physiology-medallion/actions/runs/52760343662",
+      "workflow": ".github/workflows/bidmc-timestamp-diagnostic.yml",
+      "stage": "workflow_validation_before_job_execution",
+      "annotation": "You have an error in your yaml syntax on line 44",
+      "correction": "Quote the pip command containing colon-space syntax; command semantics unchanged."
+    }
+  ],
+  "corrected_file_hashes": {
+    ".github/workflows/pages.yml": {
+      "sha256": "c7730ec9657629c8895a26758447d8b3b8f08681b7826ff03717ab350c33962b",
+      "bytes": 6153
+    },
+    ".github/workflows/bidmc-timestamp-diagnostic.yml": {
+      "sha256": "d68d7647b332bdba93e33a1f2035dccf7e3e63e3ead8735c18ec5b7cce1e447f",
+      "bytes": 2921
+    }
+  },
+  "local_validation": {
+    "all_six_workflow_yaml_documents_parse": true,
+    "job_env_unsupported_runner_context_absent": true,
+    "existing_pages_boundary_synthetic_tests_passed": 6
+  },
+  "scientific_execution": "not_performed_by_these_startup_attempts",
+  "scientific_qualification": "not_assessed",
+  "hosted_corrected_startup": "not_yet_observed",
+  "original_evidence_note": "Earlier local software/presentation tests did not establish GitHub workflow startup validity; original review/test receipts remain unchanged."
+}

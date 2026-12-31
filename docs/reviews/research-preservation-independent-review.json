@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "review_id": "research-preservation-independent-review-20261230",
+  "reviewed_at_utc": "2026-12-30T12:44:48.938706+00:00",
+  "reviewer": "Independent scientific_review agent; not candidate author",
+  "repository": "edithatogo/physiology-medallion",
+  "base_commit": "b4b9dce9a770d6c58e1376cd503f6fd2a2b5525f",
+  "candidate_form": "Five-file frozen uncommitted patch",
+  "patch_sha256": "73a9f279bfa9b707833960f3c9d5c8dad74f6521c503a7706a6b793c44f57909",
+  "reviewed_files": [
+    {
+      "path": ".github/workflows/preserve-research.yml",
+      "sha256": "a0dc0908fbc6b2d9a555aae575cda4aaadf09f8b690acfc89cc8ef4424ab79bb",
+      "bytes": 3846
+    },
+    {
+      "path": "docs/reviews/research-preservation-validation.json",
+      "sha256": "00c89bd42117d2e6d5aa0fc67219831cbc25e90b63cd7bc4278cf5861480e873",
+      "bytes": 4502
+    },
+    {
+      "path": "docs/reviews/research-preservation.md",
+      "sha256": "9a685b13eb184ced8c3daf5d72154175f005b23f9f77e5898609b11269a0c536",
+      "bytes": 6361
+    },
+    {
+      "path": "scripts/research_preservation.py",
+      "sha256": "880bfdb1509fbb27ec82a1c6651c6bf09d56672a03578d6a54d4489bda62e6c5",
+      "bytes": 23820
+    },
+    {
+      "path": "tests/test_research_preservation.py",
+      "sha256": "baf9d2ec8763a19274f06067f7f9702c917fbe431af68dd9f4ab1b899dde3b57",
+      "bytes": 17176
+    }
+  ],
+  "context_contracts_sha256": {
+    "catalogue/sources.json": "d0bca918ed53622c52edd8605927f96ff5490a224e83c2684bed87aa9bf67e2d",
+    "experiments/bidmc-rates-v1/inputs.json": "d2bcf38570f5866eb30e27b82b01f415ef17a57343ec9ea67e3eb1fbcdd96391",
+    "catalogue/cora120-objects-1.3.json": "2ceca481ed5ab36dee8c1ead4eb26faae8f1f02e320a4b26cb2430280326b436"
+  },
+  "verdict": "accepted_for_protected_receiving_CI_and_trusted_main_Actions_archive_verification_only",
+  "blocking_findings": [],
+  "scope": "Read-only review and synthetic software execution. No real waveform archive opened, no source payload acquired or published, no physiological values parsed, no candidate edits, no remote mutation. This is not a source-rights, clinical, institutional or regulatory review.",
+  "verified_properties": [
+    "Workflow receiving job requires the canonical repository, manual dispatch and refs/heads/main; permissions are contents:read and actions:read.",
+    "Only three receiving JSON metadata files match the upload glob; the original ZIP remains transient and is not uploaded, extracted, repacked or published.",
+    "Run/attempt/artifact/name/repository/workflow/head/digest/size identities are checked. The historical API head is distinct from the recorded PR triggering merge revision and the receiver revision.",
+    "ZIP bytes are hash-checked before bounded member streaming; duplicate/ambiguous paths, nonregular entries, unsupported encoding and size/count breaches refuse verification.",
+    "BIDMC declared inventory, control receipts, frozen definition/attempt identifiers and native source hashes are checked. Missing hidden frozen inputs are failures; nothing is reconstructed.",
+    "Supported post-inventory site output has explicit member and input-hash bindings; external site-generator digest is labelled not reverified.",
+    "CORA manifest/primary metadata, source identity, journal and intake count/bytes are checked; both native-name and SHA-256 object copies must match expected native MD5 and computed SHA-256.",
+    "Source-level publication remains not_admitted for both current canonical rows. Publication remains held even with a synthetic admitted source-level gate because exact-archive review is absent.",
+    "Original execution/scientific/publication states are reported separately from byte verification; no scientific qualification or durable preservation is granted."
+  ],
+  "tests_actually_executed": [
+    {
+      "kind": "provided synthetic ZIP/API fixtures",
+      "tests": 13,
+      "result": "passed",
+      "execution_receipt": {
+        "path": "research-preservation-independent-test-execution.json",
+        "sha256": "303cd5b513c54cdf73182e36e2d92493cf25261454e30c2c73ba593437c63811",
+        "bytes": 1766
+      },
+      "original_output": {
+        "path": "research-preservation-independent-synthetic-output.txt",
+        "sha256": "38c682343f7f986aff62cef390b47ca94909ccee13cf1ca0448880001f938d09",
+        "bytes": 2571
+      }
+    },
+    {
+      "kind": "independently authored synthetic CLI probes",
+      "tests": 2,
+      "result": "passed",
+      "coverage": "Successful CORA fixture preserves distinct source/trigger/receiver revisions while denying publication. Missing BIDMC hidden input produces failed receiving while retaining exact original synthetic ZIP bytes and metadata receipts. Remote calls mocked in both cases.",
+      "script": {
+        "path": "research-preservation-independent-cli-probes.py",
+        "sha256": "b492c0891d8cd018801d5748877ee746b8ce104c5fe367f86086b778b50a8409",
+        "bytes": 4634
+      },
+      "execution_receipt": {
+        "path": "research-preservation-independent-cli-execution.json",
+        "sha256": "6c3e50ca9365603eea08745900b2461716f4fb044ed6ff35581101c336ec6a9a",
+        "bytes": 1042
+      },
+      "original_output": {
+        "path": "research-preservation-independent-cli-output.txt",
+        "sha256": "9f0e2e57b41a21af008d32f324287196e89817e5558ec7c460df9c09d1b60c0d",
+        "bytes": 450
+      }
+    }
+  ],
+  "static_checks": {
+    "workflow_permissions_triggers_metadata_upload_and_action_pins": "passed",
+    "stdlib_only_imports": [
+      "argparse",
+      "datetime",
+      "hashlib",
+      "json",
+      "os",
+      "pathlib",
+      "re",
+      "stat",
+      "subprocess",
+      "tempfile",
+      "threading",
+      "zipfile"
+    ],
+    "candidate_hashes_unchanged_before_after": "passed",
+    "git_diff_check": "passed"
+  },
+  "canonical_publication_dispositions": [
+    {
+      "source_id": "physionet-bidmc",
+      "publication": {
+        "status": "not_admitted",
+        "reason": "Source-specific rights, privacy and scientific receiving gate"
+      }
+    },
+    {
+      "source_id": "vitalsense_120ghz",
+      "publication": {
+        "status": "not_admitted",
+        "reason": "Source-specific privacy, rights and scientific review not completed"
+      }
+    }
+  ],
+  "qualification_limits": [
+    "The receiver is byte/inventory/provenance verification infrastructure, not a durable archive or publication mechanism. No workflow grants contents:write or creates a release.",
+    "Original BIDMC run 52740064312 remains 17-of-18 in its existing ZIP; the receiver should reject complete-inventory verification for that ZIP while retaining a metadata failure receipt.",
+    "No real source archive, GitHub artifact transfer, hosted receiver or new receiving CI was executed by this reviewer.",
+    "The source-manifest expectation comes from the trusted receiving checkout. A different historical manifest edition will fail closed until explicitly reconciled.",
+    "PR trigger merge parentage is reported as not independently verified. Current PR metadata must not replace the historical run head.",
+    "The shared scientific envelope validator is not rerun; external implementation/site-code references are not independently fetched or executed here.",
+    "Archive verification does not admit publication of raw or derived physiological material; exact archive rights/privacy/result disposition remains absent."
+  ],
+  "required_next_observations": [
+    "Receiving CI and ordinary protected integration of the exact reviewed patch",
+    "Manual trusted-main Actions receiver run with exact historical run/attempt/artifact/source SHA/API archive digest",
+    "Review original metadata-only receiving receipt and failure or success state; do not promote historical failed execution",
+    "Obtain separate exact-archive eligibility, reviewed publishing implementation and immutable remote readback before durable-publication claims"
+  ],
+  "status_separation": {
+    "implementation": "independently reviewed",
+    "synthetic_execution": "passed",
+    "receiving_ci": "not observed by this review",
+    "real_archive_verification": "not executed by this reviewer",
+    "publication": "held",
+    "durable_preservation": "not performed",
+    "scientific_qualification": "not granted"
+  }
+}

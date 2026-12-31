@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "scope": "synthetic metadata contracts only",
+  "network_requests": 0,
+  "adapter_sha256": "00a505d50942b836fa59075b2e88a23848131b5a39bb6447b522953600eb0930",
+  "query_config_sha256": "b249c7cde2304729fb98dc55279795fafbc4448087d7670bcd3508b3346af25a",
+  "contracts": [
+    "bounded config",
+    "exact DOI deduplication",
+    "query-preserving URL identity",
+    "candidate-only admission",
+    "bounded response prefix and receipt",
+    "request budget",
+    "pinned metadata reconciliation without promotion"
+  ],
+  "assessed_on": "2026-12-30",
+  "timezone": "Australia/Brisbane",
+  "command": "python scripts/discover_sources.py --self-test",
+  "exit_code": 0,
+  "workflow_action_pins_match_research": true,
+  "workflow_sha256": "deb35e5028de80ffe7e729260c862165032caac54914d1b1cb97e873bbec4eab",
+  "stdout": "{\n  \"status\": \"passed\",\n  \"scope\": \"synthetic metadata contracts only\",\n  \"network_requests\": 0,\n  \"adapter_sha256\": \"00a505d50942b836fa59075b2e88a23848131b5a39bb6447b522953600eb0930\",\n  \"query_config_sha256\": \"b249c7cde2304729fb98dc55279795fafbc4448087d7670bcd3508b3346af25a\",\n  \"contracts\": [\n    \"bounded config\",\n    \"exact DOI deduplication\",\n    \"query-preserving URL identity\",\n    \"candidate-only admission\",\n    \"bounded response prefix and receipt\",\n    \"request budget\",\n    \"pinned metadata reconciliation without promotion\"\n  ]\n}\n",
+  "stderr": "",
+  "actions_execution": "not_run_by_this_workstream",
+  "searchright_execution": "not_executed",
+  "scientific_qualification": "not_assessed"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-30T11:53:32.209389+00:00",
+  "immutable_revision": "717be67eb01967116ed954fc2b54f16c21b91220",
+  "original_archive_verified": true,
+  "files": [
+    {
+      "path": "bidmc-failed-run-52740064312.zip",
+      "sha256": "3d18dcfc202136fc72591274d10975e0acaa453c7d47769d40306af0874ffaed",
+      "bytes": 75407,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/717be67eb01967116ed954fc2b54f16c21b91220/receiving/original-failures/bidmc-52740064312-attempt-1/bidmc-failed-run-52740064312.zip"
+    },
+    {
+      "path": "preservation-manifest.json",
+      "sha256": "c5055977edf7efda6a11928c8c6482cfa0c3dd04d9026592d7f2a1460ce530f1",
+      "bytes": 632,
+      "url": "https://huggingface.co/datasets/edithatogo/physiology-medallion/resolve/717be67eb01967116ed954fc2b54f16c21b91220/receiving/original-failures/bidmc-52740064312-attempt-1/preservation-manifest.json"
+    }
+  ]
+}
