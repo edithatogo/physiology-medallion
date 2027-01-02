@@ -1,5 +1,7 @@
 # Physiological medallion research
 
+[![fair-software.eu](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B-yellow)](https://fair-software.eu)
+
 A public-data research programme for physiological measurement, contactless
 sensing and carefully qualified clinical translation. **Research only.**
 
