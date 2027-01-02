@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Rights-aware public physiological research pipelines; research only"
 requires-python = ">=3.12,<3.13"
 license = "Apache-2.0"
-dependencies = ["numpy==2.3.5", "scipy==1.17.0", "pyarrow==25.0.1", "fastjsonschema==2.21.2"]
+dependencies = ["numpy==2.3.5", "scipy==1.17.0", "pyarrow==26.0.1", "fastjsonschema==2.21.2"]
 
 [tool.ruff]
 line-length = 100
