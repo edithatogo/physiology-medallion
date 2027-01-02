@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-30",
+  "as_of": "2027-01-02",
   "timezone": "Australia/Brisbane",
   "authority": "Single mutable research and delivery readiness register; derived views must read this file.",
   "research_only": true,
@@ -432,6 +432,33 @@
       "evidence": [
         "conductor/evidence/current-receiving-20261230/observation-receipt.json"
       ]
+    },
+    "agent_setup_preview": {
+      "status": "proposed",
+      "implementation": "pinned_producer_candidate_pending_consumer_receiving",
+      "scope": "Manual setup-validator preview only; no scientific execution or qualification",
+      "producer_repository": "edithatogo/repository-standards",
+      "producer_revision": "2b9f58832fdabc7f410259fba491d1ca44498788",
+      "workflow": ".github/workflows/agent-fleet-caller.yml",
+      "dry_run": true,
+      "automatic_wakeups_enabled": false,
+      "mutation_publication_enabled": false,
+      "credential_scope": "Reusable interface requests contents/pull-requests write; preview passes no GH_PAT",
+      "existing_conflict_owner": ".github/workflows/merge-conflict-reconcile.yml",
+      "execution": "not_run",
+      "technical_qualification": "92 local software tests passed; hosted consumer checks and live preview pending",
+      "scientific_qualification": "not_assessed",
+      "receiving": "not_received",
+      "operational": "not_operational",
+      "evidence": [
+        ".github/workflows/agent-fleet-caller.yml"
+      ],
+      "open_gates": [
+        "Observe current Census contracts and Software contracts plus ordinary protected integration",
+        "Dispatch the trusted-main fixed-dry-run preview and independently read its exact-source execution receipt",
+        "Keep schedules, mutation publishers and fleet expansion disabled until their separate qualification and receiving gates pass"
+      ],
+      "producer_receiving": "https://github.com/edithatogo/repository-standards/pull/919"
     }
   },
   "status_vocabulary": [
