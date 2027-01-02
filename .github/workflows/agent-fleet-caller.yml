@@ -31,7 +31,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: edithatogo/repository-standards/.github/workflows/agent-setup-validator.yml@140603e19205565021386f3ed6bf581a90c4c210
+    uses: edithatogo/repository-standards/.github/workflows/agent-setup-validator.yml@940471a887956d4a1ea82f262316c93eef486956
     with:
       dry_run: true
 

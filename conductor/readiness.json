@@ -434,22 +434,22 @@
       ]
     },
     "agent_setup_preview": {
-      "status": "received",
-      "implementation": "received_pinned_producer",
+      "status": "producer_received_caller_pin_candidate",
+      "implementation": "received_producer_with_updated_caller_pin_pending_receiving",
       "scope": "Manual setup-validator and bounded docs-repair previews only; no scientific execution or qualification",
       "producer_repository": "edithatogo/repository-standards",
-      "producer_revision": "140603e19205565021386f3ed6bf581a90c4c210",
+      "producer_revision": "940471a887956d4a1ea82f262316c93eef486956",
       "workflow": ".github/workflows/agent-fleet-caller.yml",
       "dry_run": true,
       "automatic_wakeups_enabled": false,
       "mutation_publication_enabled": false,
       "credential_scope": "Setup preview interface requests contents/pull-requests write; docs-repair interface requests contents write plus issues/pull-requests read. Both modes fix dry_run true, pass no GH_PAT, and enable no publication.",
       "existing_conflict_owner": ".github/workflows/merge-conflict-reconcile.yml",
-      "execution": "executed_unsuccessfully_LimitsExceeded",
-      "technical_qualification": "Received producer/caller passed Software (92 tests) and Census contracts. Actual setup run 53253521430 failed at 12/12 calls with its report hook enabled; why it never submitted is unestablished. Separate local-maintenance docs run 53253736748 submitted at 6/12 calls and passed trusted native post-validation. Independent review accepted the actual 94-word append-only documentation patch; protected receiving is resolved from its linked PR.",
+      "execution": "not_run_for_updated_producer",
+      "technical_qualification": "Producer PR959 was received normally at 940471a887956d4a1ea82f262316c93eef486956 with the reviewed tree preserved. This updated consumer setup pin awaits normal protected receiving and an actual default-main setup-preview run. Historical qualification remains distinct: Received producer/caller passed Software (92 tests) and Census contracts. Actual setup run 53253521430 failed at 12/12 calls with its report hook enabled; why it never submitted is unestablished. Separate local-maintenance docs run 53253736748 submitted at 6/12 calls and passed trusted native post-validation. Independent review accepted the actual 94-word append-only documentation patch; protected receiving is resolved from its linked PR.",
       "scientific_qualification": "not_assessed",
-      "receiving": "protected_integration_verified",
-      "operational": "bounded_documentation_candidate_qualified_setup_completion_and_wider_rollout_gates_open",
+      "receiving": "pending_protected_caller_pin_integration",
+      "operational": "setup_completion_pending_for_updated_producer_automatic_wakeups_and_publication_disabled",
       "evidence": [
         ".github/workflows/agent-fleet-caller.yml",
         "https://github.com/edithatogo/physiology-medallion/pull/6",
@@ -460,13 +460,17 @@
         "https://github.com/edithatogo/physiology-medallion/actions/runs/53253521430/artifacts/18447129769",
         "https://github.com/edithatogo/physiology-medallion/actions/runs/53253736748",
         "https://github.com/edithatogo/physiology-medallion/actions/runs/53253736748/artifacts/18449212693",
-        "https://github.com/edithatogo/physiology-medallion/pull/9"
+        "https://github.com/edithatogo/physiology-medallion/pull/9",
+        "https://github.com/edithatogo/repository-standards/pull/930",
+        "https://github.com/edithatogo/repository-standards/pull/959",
+        "https://github.com/edithatogo/repository-standards/blob/940471a887956d4a1ea82f262316c93eef486956/config/mini-swe-agent/setup-validator.yaml"
       ],
       "open_gates": [
-        "Qualify successful bounded setup completion; retain unsuccessful runs 53239502065 and 53253521430 and diagnose from admissible evidence without inventing a historical cause.",
-        "Keep automatic wakeups and mutation publication disabled until their separate receiving, idempotence, rollback and recurrence gates pass; one accepted documentation repair does not establish arbitrary repair correctness or scientific qualification."
+        "Receive this updated consumer pin normally, then perform at most one manual setup-preview event on the default branch using the received producer. Qualify successful bounded setup completion; retain unsuccessful runs 53239502065 and 53253521430 and diagnose from admissible evidence without inventing a historical cause.",
+        "Keep automatic wakeups and mutation publication disabled until their separate receiving, idempotence, rollback and recurrence gates pass; one accepted documentation repair does not establish arbitrary repair correctness or scientific qualification.",
+        "Retain the execution-summary artifact and actual native job summary. Clean submission and a valid report do not establish an independently correct edited repair, 9B edit/PR acceptance, ordinary signing or operational readiness; any edited candidate requires its exact bytes and independent native validation."
       ],
-      "producer_receiving": "https://github.com/edithatogo/repository-standards/pull/930",
+      "producer_receiving": "https://github.com/edithatogo/repository-standards/pull/959",
       "prior_execution_observations": [
         {
           "schema_version": 1,
@@ -497,6 +501,36 @@
           "receiving_verified": false,
           "artifact_id": 18441319459,
           "artifact_sha256": "ea3060e22b3293e672c102c551e687320633b8f478359e74e9bace372e346bc4"
+        },
+        {
+          "schema_version": 1,
+          "scope": "execution_only",
+          "repository": "edithatogo/physiology-medallion",
+          "repository_id": 1517958168,
+          "workflow_repository": "edithatogo/repository-standards",
+          "workflow_sha": "140603e19205565021386f3ed6bf581a90c4c210",
+          "workflow_file_path": ".github/workflows/agent-setup-validator.yml",
+          "initial_checkout_head": "a6036d3cb169a908a7bf26295ffff23addf6bd53",
+          "run_id": 53253521430,
+          "run_attempt": 1,
+          "agent_outcome": "failure",
+          "publish_outcome": "skipped",
+          "dry_run": true,
+          "raw_receipt_state": "valid",
+          "agent": {
+            "status": "LimitsExceeded",
+            "completed_cleanly": false,
+            "submission_check_enabled": true,
+            "submission_check_passed": false,
+            "max_steps": 12,
+            "steps_used": 12,
+            "guardrail_block_count": 0,
+            "submission_rejection_count": 0
+          },
+          "repair_verified": false,
+          "receiving_verified": false,
+          "artifact_id": 18447129769,
+          "artifact_sha256": "7270131ed858de5fc58fd624d69f8539e98aa4552b360a955b22ebe97092ed8c"
         }
       ],
       "prior_receiving_observations": [
@@ -505,6 +539,13 @@
           "reviewed_head": "eb5f323626d1827094850c250a2c79084156fd2d",
           "received_commit": "ebf93b828680e5c49974e779b31fb1ed09e63467",
           "received_tree": "9d38e0c37e4f02ecf0928a89cee079010c645b92",
+          "tree_equality_verified": true
+        },
+        {
+          "pull_request": 8,
+          "reviewed_head": "48ddcb172f8c4b5add44560339ab03b72fa303ba",
+          "received_commit": "a6036d3cb169a908a7bf26295ffff23addf6bd53",
+          "received_tree": "076ee3a34ca0bc810d3af84c4584320e708d2ff3",
           "tree_equality_verified": true
         }
       ],
@@ -564,42 +605,29 @@
           "record": "The linked exact-head checks, merge state and received tree readback are authoritative; this candidate does not cache its own future merge result. Root-owned readiness reconciliation is separate from the unchanged model documentation blob."
         }
       },
-      "receiving_observation": {
-        "pull_request": 8,
-        "reviewed_head": "48ddcb172f8c4b5add44560339ab03b72fa303ba",
-        "received_commit": "a6036d3cb169a908a7bf26295ffff23addf6bd53",
-        "received_tree": "076ee3a34ca0bc810d3af84c4584320e708d2ff3",
-        "tree_equality_verified": true
+      "producer_update_observation": {
+        "pull_request": 959,
+        "reviewed_head": "e3eef60fe36533c58766dc07e7775752d855d2f1",
+        "received_commit": "940471a887956d4a1ea82f262316c93eef486956",
+        "received_tree": "fa34e78635693e61419c2db88df853fafe33833f",
+        "tree_equality_verified": true,
+        "signature_verified": true,
+        "received_at_utc": "2027-01-02T11:30:12Z",
+        "previous_producer_revision": "140603e19205565021386f3ed6bf581a90c4c210",
+        "previous_producer_receiving": "https://github.com/edithatogo/repository-standards/pull/930",
+        "workflow_sha256": "b122d0949749c2280c15d6b167558a39fc0fb724de3bb9f978f8e68a6701a42e",
+        "configuration_sha256": "d71dc30ef43b7ebc34b4e08990a3a66a1b7a48eadbaf53301b2dd03487756a90",
+        "scope": "Received bounded setup completion wording and execution observations; historical non-submission cause remains unknown and ordinary publisher admission is unchanged."
       },
-      "execution_observation": {
-        "schema_version": 1,
-        "scope": "execution_only",
-        "repository": "edithatogo/physiology-medallion",
-        "repository_id": 1517958168,
-        "workflow_repository": "edithatogo/repository-standards",
-        "workflow_sha": "140603e19205565021386f3ed6bf581a90c4c210",
-        "workflow_file_path": ".github/workflows/agent-setup-validator.yml",
-        "initial_checkout_head": "a6036d3cb169a908a7bf26295ffff23addf6bd53",
-        "run_id": 53253521430,
-        "run_attempt": 1,
-        "agent_outcome": "failure",
-        "publish_outcome": "skipped",
-        "dry_run": true,
-        "raw_receipt_state": "valid",
-        "agent": {
-          "status": "LimitsExceeded",
-          "completed_cleanly": false,
-          "submission_check_enabled": true,
-          "submission_check_passed": false,
-          "max_steps": 12,
-          "steps_used": 12,
-          "guardrail_block_count": 0,
-          "submission_rejection_count": 0
-        },
-        "repair_verified": false,
-        "receiving_verified": false,
-        "artifact_id": 18447129769,
-        "artifact_sha256": "7270131ed858de5fc58fd624d69f8539e98aa4552b360a955b22ebe97092ed8c"
+      "setup_completion_bounds": {
+        "model_alias": "qwen3.5-4b-mtp",
+        "max_model_calls": 12,
+        "native_wall_time_limit_seconds": 900,
+        "native_wall_time_limit_semantics": "Cooperative checks between calls; not an in-call hard timeout.",
+        "workflow_hard_cap_minutes": 25,
+        "budgets_or_provider_changed": false,
+        "no_confirmed_defect": "Leave tracked files unchanged and submit a truthful unverified or no-confirmed-defect report; changed files require relevant validation.",
+        "research_acquisition_or_scientific_analysis_allowed": false
       }
     }
   },
