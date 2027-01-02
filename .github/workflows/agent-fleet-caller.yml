@@ -4,7 +4,16 @@
 name: Agent fleet setup preview
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Fixed manual qualification task; neither mode publishes changes
+        required: true
+        type: choice
+        default: setup-preview
+        options:
+          - setup-preview
+          - docs-repair-preview
 
 permissions: {}
 
@@ -15,12 +24,72 @@ concurrency:
 jobs:
   setup-validator:
     if: >-
+      (inputs.mode == 'setup-preview' || inputs.mode == '') &&
       github.repository == 'edithatogo/physiology-medallion' &&
       github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     # Required by the reusable interface; dry_run is fixed and no PAT is passed.
     permissions:
       contents: write
       pull-requests: write
-    uses: edithatogo/repository-standards/.github/workflows/agent-setup-validator.yml@2b9f58832fdabc7f410259fba491d1ca44498788
+    uses: edithatogo/repository-standards/.github/workflows/agent-setup-validator.yml@140603e19205565021386f3ed6bf581a90c4c210
     with:
       dry_run: true
+
+  docs-repair-preview:
+    if: >-
+      inputs.mode == 'docs-repair-preview' &&
+      github.repository == 'edithatogo/physiology-medallion' &&
+      github.actor_id == github.repository_owner_id &&
+      github.triggering_actor == github.repository_owner &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    # Required by the reusable interface; both candidate publication modes stay off.
+    permissions:
+      contents: write
+      issues: read
+      pull-requests: read
+    uses: edithatogo/repository-standards/.github/workflows/local-agent-maintenance.yml@140603e19205565021386f3ed6bf581a90c4c210
+    with:
+      standards_ref: 140603e19205565021386f3ed6bf581a90c4c210
+      task_type: docs
+      task_prompt: |
+        Repair one confirmed documentation gap in docs/standards.md: the received manual agent setup preview is undocumented. Read .github/workflows/agent-fleet-caller.yml and only infrastructure.agent_setup_preview in conductor/readiness.json, then append one concise section headed '## Manual agent setup preview' (at most 180 words). Link the caller as ../.github/workflows/agent-fleet-caller.yml and the readiness register as ../conductor/readiness.json. Explain workflow_dispatch on the default branch, fixed dry_run: true, disabled automatic wakeups and mutation publication, the actual contents: write and pull-requests: write interface permissions despite dry-run, and that no GH_PAT is passed. Identify infrastructure.agent_setup_preview as the canonical execution/qualification record. State that this preview does not establish scientific qualification or independently accepted repairs; describe current status only as supported by that record. Preserve all existing guide text and modify only docs/standards.md. Do not run research, acquire data, alter readiness, dependencies, workflows, source, or tests. Keep this to a focused read, append, and diff review, then submit; the trusted post-validation runs all existing synthetic/software and census metadata checks.
+      precheck_command: |
+        set -euo pipefail
+        test "$(python3 --version)" = "Python $(cat .python-version)"
+        python3 -m venv "$RUNNER_TEMP/consumer-validation"
+        QUAL_PY="$RUNNER_TEMP/consumer-validation/bin/python"
+        "$QUAL_PY" -m pip install --disable-pip-version-check --only-binary=:all: --require-hashes -r requirements.lock
+        PYTHONPATH=src "$QUAL_PY" -m unittest discover -s tests -v
+        "$QUAL_PY" conductor/verify_infrastructure.py
+        "$QUAL_PY" scripts/validate_catalogue.py
+        cp -R discovery/primary-evidence "$RUNNER_TEMP/consumer-primary-evidence-before"
+        "$QUAL_PY" "$RUNNER_TEMP/consumer-primary-evidence-before/validate.py"
+        "$QUAL_PY" scripts/build_site.py --output "$RUNNER_TEMP/consumer-site-before"
+        grep -Fq '## Manual agent setup preview' docs/standards.md || { echo "Confirmed documentation gap: manual setup-preview section is missing from docs/standards.md" >&2; exit 1; }
+      validate_command: |
+        set -euo pipefail
+        QUAL_PY="$RUNNER_TEMP/consumer-validation/bin/python"
+        test -x "$QUAL_PY"
+        git diff --check HEAD
+        test "$(git diff --name-only HEAD)" = docs/standards.md
+        test -z "$(git ls-files --others --exclude-standard)"
+        python3 -c 'from pathlib import Path; import subprocess; original=subprocess.check_output(["git","show","HEAD:docs/standards.md"]).decode(); current=Path("docs/standards.md").read_text(); assert current.startswith(original), "Existing guide changed"; addition=current[len(original):]; assert 0 < len(addition.split()) <= 190, "Section must remain bounded"'
+        grep -Fq '## Manual agent setup preview' docs/standards.md
+        grep -Fq '(../.github/workflows/agent-fleet-caller.yml)' docs/standards.md
+        grep -Fq '(../conductor/readiness.json)' docs/standards.md
+        grep -Fq 'infrastructure.agent_setup_preview' docs/standards.md
+        grep -Fq 'workflow_dispatch' docs/standards.md
+        grep -Fq 'dry_run: true' docs/standards.md
+        grep -Fq 'contents: write' docs/standards.md
+        grep -Fq 'pull-requests: write' docs/standards.md
+        grep -Fq 'GH_PAT' docs/standards.md
+        PYTHONPATH=src "$QUAL_PY" -m unittest discover -s tests -v
+        "$QUAL_PY" conductor/verify_infrastructure.py
+        "$QUAL_PY" scripts/validate_catalogue.py
+        cp -R discovery/primary-evidence "$RUNNER_TEMP/consumer-primary-evidence-after"
+        "$QUAL_PY" "$RUNNER_TEMP/consumer-primary-evidence-after/validate.py"
+        "$QUAL_PY" scripts/build_site.py --output "$RUNNER_TEMP/consumer-site-after"
+      dry_run: true
+      allow_write_branch: false
+      allow_write_pr: false
+      enabled: false
