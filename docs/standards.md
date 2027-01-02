@@ -78,3 +78,8 @@ Hub metadata inspection. A new canonical destination, if created, must preserve
 eligible bytes and source rights; an OIDC configuration for the separate registry
 does not confer publishing authority here. Use immutable revisions, expected
 parents and verified readback; keep preservation held until actual receipts exist.
+## Manual agent setup preview
+
+The [`agent-fleet-caller.yml`](../.github/workflows/agent-fleet-caller.yml) workflow runs on `workflow_dispatch` in the default branch. Both modes (`setup-preview` and `docs-repair-preview`) fix `dry_run: true`, disable automatic wakeups, and disable mutation publication. The setup-preview mode requests `contents: write` and `pull-requests: write` interface permissions despite the dry-run flag; the docs-repair-preview mode similarly requests `contents: write` plus `issues: read` and `pull-requests: read`. No `GH_PAT` is passed to either mode.
+
+The canonical execution/qualification record is `infrastructure.agent_setup_preview` in [`../conductor/readiness.json`](../conductor/readiness.json). This preview does not establish scientific qualification or independently accepted repairs. Current status is supported only by the record in readiness.json.
