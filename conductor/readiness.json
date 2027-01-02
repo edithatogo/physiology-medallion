@@ -434,8 +434,8 @@
       ]
     },
     "agent_setup_preview": {
-      "status": "proposed",
-      "implementation": "pinned_producer_candidate_pending_consumer_receiving",
+      "status": "received",
+      "implementation": "received_pinned_producer",
       "scope": "Manual setup-validator preview only; no scientific execution or qualification",
       "producer_repository": "edithatogo/repository-standards",
       "producer_revision": "2b9f58832fdabc7f410259fba491d1ca44498788",
@@ -445,20 +445,59 @@
       "mutation_publication_enabled": false,
       "credential_scope": "Reusable interface requests contents/pull-requests write; preview passes no GH_PAT",
       "existing_conflict_owner": ".github/workflows/merge-conflict-reconcile.yml",
-      "execution": "not_run",
-      "technical_qualification": "92 local software tests passed; hosted consumer checks and live preview pending",
+      "execution": "executed_unsuccessfully_LimitsExceeded",
+      "technical_qualification": "92 local software tests and hosted Census/Software contracts passed; producer delivery and execution-summary retention verified; bounded agent completion did not pass",
       "scientific_qualification": "not_assessed",
-      "receiving": "not_received",
-      "operational": "not_operational",
+      "receiving": "protected_integration_verified",
+      "operational": "blocked_on_successful_bounded_agent_completion_and_independent_repair_acceptance",
       "evidence": [
-        ".github/workflows/agent-fleet-caller.yml"
+        ".github/workflows/agent-fleet-caller.yml",
+        "https://github.com/edithatogo/physiology-medallion/pull/6",
+        "https://github.com/edithatogo/physiology-medallion/actions/runs/53239502065",
+        "https://github.com/edithatogo/physiology-medallion/actions/runs/53239502065/artifacts/18441319459"
       ],
       "open_gates": [
-        "Observe current Census contracts and Software contracts plus ordinary protected integration",
-        "Dispatch the trusted-main fixed-dry-run preview and independently read its exact-source execution receipt",
-        "Keep schedules, mutation publishers and fleet expansion disabled until their separate qualification and receiving gates pass"
+        "Qualify successful bounded agent completion; retain run 53239502065 as the unsuccessful 12-step LimitsExceeded attempt",
+        "Independently qualify and receive correct repairs before enabling mutation publishers, schedules or wider fleet rollout"
       ],
-      "producer_receiving": "https://github.com/edithatogo/repository-standards/pull/919"
+      "producer_receiving": "https://github.com/edithatogo/repository-standards/pull/919",
+      "receiving_observation": {
+        "pull_request": 6,
+        "reviewed_head": "eb5f323626d1827094850c250a2c79084156fd2d",
+        "received_commit": "ebf93b828680e5c49974e779b31fb1ed09e63467",
+        "received_tree": "9d38e0c37e4f02ecf0928a89cee079010c645b92",
+        "tree_equality_verified": true
+      },
+      "execution_observation": {
+        "schema_version": 1,
+        "scope": "execution_only",
+        "repository": "edithatogo/physiology-medallion",
+        "repository_id": 1517958168,
+        "workflow_repository": "edithatogo/repository-standards",
+        "workflow_sha": "2b9f58832fdabc7f410259fba491d1ca44498788",
+        "workflow_file_path": ".github/workflows/agent-setup-validator.yml",
+        "initial_checkout_head": "ebf93b828680e5c49974e779b31fb1ed09e63467",
+        "run_id": 53239502065,
+        "run_attempt": 1,
+        "agent_outcome": "failure",
+        "publish_outcome": "skipped",
+        "dry_run": true,
+        "raw_receipt_state": "valid",
+        "agent": {
+          "status": "LimitsExceeded",
+          "completed_cleanly": false,
+          "submission_check_enabled": false,
+          "submission_check_passed": false,
+          "max_steps": 12,
+          "steps_used": 12,
+          "guardrail_block_count": 0,
+          "submission_rejection_count": 0
+        },
+        "repair_verified": false,
+        "receiving_verified": false,
+        "artifact_id": 18441319459,
+        "artifact_sha256": "ea3060e22b3293e672c102c551e687320633b8f478359e74e9bace372e346bc4"
+      }
     }
   },
   "status_vocabulary": [
